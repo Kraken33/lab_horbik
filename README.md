@@ -11,13 +11,14 @@
 - `lab1/` — Лабораторна робота № 1: класичні моделі представлення знань (продукційна, фреймова, семантична мережа), звіт `.docx`, шпаргалка до захисту.
 - `lab2/` — Лабораторна робота № 2: проєктування таксономії та онтології в Protégé (`build_ontology_v2.py`, звіт `.docx`, шпаргалка до захисту).
 - `lab3/` — Лабораторна робота № 3: формалізація онтології мовою OWL 2 DL (`build_ontology_v3.py`, перевірка HermiT, звіт `.docx`, шпаргалка до захисту).
+- `lab4/` — Лабораторна робота № 4: гібридна база знань (OWL + SWRL без/з `swrlb:` + продукційний рушій `kb_engine.py`, `kb_cinema.py`, тести `test_kb_cinema.py`, звіт `.docx`, шпаргалка).
 - `ontology/` — послідовні версії онтології OWL (`cinema_v2.owl` → `cinema_v8.owl`).
 
 ## Прогрес виконання
 - [x] Лабораторна робота № 1 — Класичні моделі представлення знань (`lab1/`)
 - [x] Лабораторна робота № 2 — Проєктування таксономії та онтології в Protégé (`lab2/`, `ontology/cinema_v2.owl`)
 - [x] Лабораторна робота № 3 — Формалізація онтології мовою OWL (`lab3/`, `ontology/cinema_v3.owl`)
-- [ ] Лабораторна робота № 4 — Гібридна база знань і механізм виведення (SWRL + Python)
+- [x] Лабораторна робота № 4 — Гібридна база знань і механізм виведення (SWRL + Python) (`lab4/`, `ontology/cinema_v4.owl`, `ontology/cinema_rules.swrl`)
 - [ ] Лабораторна робота № 5 — Перевірка й налагодження онтології reasoner-ами
 - [ ] Лабораторна робота № 6 — Граф знань у Neo4j
 - [ ] Лабораторна робота № 7 — Семантичний пошук (GraphDB + SPARQL + векторний/гібридний пошук)
@@ -39,4 +40,10 @@ python3 -m venv .venv
 # Лаб. 3
 .venv/bin/python lab3/build_ontology_v3.py
 .venv/bin/python lab3/build_report.py
+
+# Лаб. 4
+.venv/bin/python lab4/build_ontology_v4.py
+.venv/bin/python lab4/kb_cinema.py
+.venv/bin/python lab4/test_kb_cinema.py
+.venv/bin/python lab4/build_report.py
 ```

@@ -1,0 +1,4 @@
+# Правила SWRL з вбудованими предикатами для ПО «cinema» (виконуються лише в Pellet).
+# Синтаксис Protégé SWRLTab: атоми через ^, змінні з ?, вбудовані предикати з префіксом swrlb:.
+WatchSession(?s) ^ sessionUser(?s, ?u) ^ sessionContent(?s, ?f) ^ userAge(?u, ?ua) ^ ageLimit(?f, ?al) ^ swrlb:lessThan(?ua, ?al) -> AgeViolationSession(?s)
+WatchSession(?s) ^ sessionContent(?s, ?f) ^ watchedMinutes(?s, ?wm) ^ durationMin(?f, ?dm) ^ swrlb:greaterThanOrEqual(?wm, ?dm) -> CompletedSession(?s)
