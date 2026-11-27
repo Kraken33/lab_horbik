@@ -34,7 +34,9 @@ from build_ontology_v2 import (
 )
 
 STUDENT_NAME = "Горбик Станіслав Олегович"
-OUTPUT_PATH = Path(__file__).resolve().parent / "Звіт_Лаб_2.docx"
+BASE_DIR = Path(__file__).resolve().parent
+SCREENSHOTS_DIR = BASE_DIR / "screenshots"
+OUTPUT_PATH = BASE_DIR / "Звіт_Лаб_2.docx"
 
 
 def set_cell_shading(cell, fill_hex: str) -> None:
@@ -154,25 +156,26 @@ def add_code_block(doc: Document, code_text: str) -> None:
     doc.add_paragraph().paragraph_format.space_after = Pt(2)
 
 
-def add_screenshot_placeholder(doc: Document, title: str, hint: str) -> None:
-    tbl = doc.add_table(rows=1, cols=1)
-    tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
-    cell = tbl.cell(0, 0)
-    set_cell_shading(cell, "FFF8E1")
-    set_table_borders(tbl, "FFB300")
-    p = cell.paragraphs[0]
-    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.space_before = Pt(8)
-    p.paragraph_format.space_after = Pt(8)
-    r1 = p.add_run(f"[Місце для скриншота: {title}]\n")
-    r1.bold = True
-    r1.font.name = "Times New Roman"
-    r1.font.size = Pt(11)
-    r2 = p.add_run(hint)
-    r2.italic = True
-    r2.font.name = "Times New Roman"
-    r2.font.size = Pt(10)
-    doc.add_paragraph().paragraph_format.space_after = Pt(2)
+def add_screenshot(
+    doc: Document,
+    img_path: Path,
+    caption: str,
+    width_cm: float = 16.0,
+) -> None:
+    p_img = doc.add_paragraph()
+    p_img.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_img.paragraph_format.space_before = Pt(4)
+    p_img.paragraph_format.space_after = Pt(2)
+    p_img.paragraph_format.keep_with_next = True
+    p_img.add_run().add_picture(str(img_path), width=Cm(width_cm))
+
+    p_cap = doc.add_paragraph()
+    p_cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_cap.paragraph_format.space_after = Pt(6)
+    rc = p_cap.add_run(caption)
+    rc.italic = True
+    rc.font.name = "Times New Roman"
+    rc.font.size = Pt(10.5)
 
 
 def add_styled_table(
@@ -386,14 +389,16 @@ def build_report() -> Path:
         f"властивостей, {stats['data_properties']} властивостей даних і {stats['individuals']} "
         f"індивідів (серед них {stats['films']} фільмів і {stats['users']} користувачі).",
     )
+    add_screenshot(
+        doc,
+        SCREENSHOTS_DIR / "01_protege_metrics.png",
+        "Рис. 1. Відкрита онтологія cinema_v2.owl у редакторі Protégé 5.6.9 "
+        "(вкладка Active ontology та Ontology metrics: 20 класів, 8 об'єктних властивостей, "
+        "9 властивостей даних, 51 індивід)",
+    )
 
     add_heading_2(doc, "3.1. Таксономія класів (4 рівні вкладеності)")
     add_code_block(doc, render_class_tree())
-    add_screenshot_placeholder(
-        doc,
-        "Вкладка Entities → Classes у Protégé 5.6.9",
-        "Відкрийте ontology/cinema_v2.owl у Protégé, розгорніть дерево Class hierarchy (Content → VideoContent → FeatureFilm → ClassicFilm) і замініть цю рамку на скриншот.",
-    )
 
     add_heading_2(doc, "3.2. Об'єктні властивості та властивості даних")
     obj_rows = [
@@ -439,11 +444,6 @@ def build_report() -> Path:
         ["Індивід", "Клас", "Заповнені властивості даних", "Ключові об'єктні властивості"],
         ind_rows,
         [3.4, 2.8, 5.6, 5.2],
-    )
-    add_screenshot_placeholder(
-        doc,
-        "Вкладка Entities → Individuals (фільм Interstellar) у Protégé 5.6.9",
-        "Оберіть індивід Interstellar, покажіть заповнені Object property assertions і Data property assertions та вставте скриншот сюди.",
     )
 
     add_heading_2(doc, "3.4. Дослідницьке обґрунтування ключових структурних рішень")
