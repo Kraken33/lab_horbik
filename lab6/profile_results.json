@@ -1,0 +1,148 @@
+{
+  "volumes": [
+    {
+      "n_events": 10000,
+      "n_nodes": 13000,
+      "model1_runs": [
+        101740,
+        101740,
+        101740
+      ],
+      "model1_avg": 101740.0,
+      "model2_runs": [
+        35170,
+        35170,
+        35170
+      ],
+      "model2_avg": 35170.0,
+      "title_no_index_runs": [
+        4026,
+        4026,
+        4026
+      ],
+      "title_no_index_avg": 4026.0,
+      "title_with_index_runs": [
+        3,
+        3,
+        3
+      ],
+      "title_with_index_avg": 3.0,
+      "top_model1": [
+        [
+          "syn_i0",
+          513
+        ],
+        [
+          "syn_i1",
+          310
+        ],
+        [
+          "syn_i2",
+          225
+        ],
+        [
+          "syn_i3",
+          179
+        ],
+        [
+          "syn_i4",
+          143
+        ]
+      ],
+      "top_model2": [
+        [
+          "syn_i0",
+          513
+        ],
+        [
+          "syn_i1",
+          234
+        ],
+        [
+          "syn_i2",
+          201
+        ],
+        [
+          "syn_i3",
+          179
+        ],
+        [
+          "syn_i5",
+          138
+        ]
+      ]
+    },
+    {
+      "n_events": 25000,
+      "n_nodes": 28000,
+      "model1_runs": [
+        2972564,
+        2972564,
+        2972564
+      ],
+      "model1_avg": 2972564.0,
+      "model2_runs": [
+        269303,
+        269303,
+        269303
+      ],
+      "model2_avg": 269303.0,
+      "title_no_index_runs": [
+        4026,
+        4026,
+        4026
+      ],
+      "title_no_index_avg": 4026.0,
+      "title_with_index_runs": [
+        3,
+        3,
+        3
+      ],
+      "title_with_index_avg": 3.0,
+      "top_model1": [
+        [
+          "syn_i0",
+          955
+        ],
+        [
+          "syn_i1",
+          803
+        ],
+        [
+          "syn_i2",
+          623
+        ],
+        [
+          "syn_i3",
+          509
+        ],
+        [
+          "syn_i4",
+          459
+        ]
+      ],
+      "top_model2": [
+        [
+          "syn_i0",
+          950
+        ],
+        [
+          "syn_i1",
+          803
+        ],
+        [
+          "syn_i2",
+          623
+        ],
+        [
+          "syn_i3",
+          509
+        ],
+        [
+          "syn_i4",
+          459
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+Вузлів: 57, зв'язків: 129 (виведено: 6)
+ The_Green_Mile :ClassicFilm:Content:FeatureFilm:PremiumFilm:TopRatedFilm:VideoContent виведено: ['ClassicFilm', 'PremiumFilm', 'TopRatedFilm']
+      {"releaseYear": 1999, "ageLimit": 16, "durationMin": 189, "isPremiumOnly": true, "imdbRating": 8.6, "hasTitle": "Зелена миля"}
+ Frank_Darabont :Creator:Director:Person виведено: []
+      {"fullName": "Френк Дарабонт"}
+ Tim_Robbins :Actor:Creator:Person виведено: []
+      {"fullName": "Тім Роббінс"}
+ Genre_Drama :Genre виведено: []
+      {}
+ Genre_Crime :Genre виведено: []
+      {}
+ Theme_SocialInequality :Theme виведено: []
+      {}
+ Mood_Atmospheric :Mood виведено: []
+      {}
+ Mood_Philosophical :Mood виведено: []
+      {}
+ Country_USA :Country виведено: []
+      {}
+ User_Olena :LoyalUser:MatchedPreferenceUser:Person:PremiumContentRequester:PremiumUser:User виведено: ['LoyalUser', 'MatchedPreferenceUser', 'PremiumContentRequester']
+      {"activeStreams": 2, "watchedCount": 65, "userAge": 26, "fullName": "Олена Ковальчук"}
+ Genre_SciFi :Genre виведено: []
+      {}
+ Interstellar :Content:FeatureFilm:TopRatedFilm:VideoContent виведено: ['TopRatedFilm']
+      {"releaseYear": 2014, "ageLimit": 12, "durationMin": 169, "isPremiumOnly": false, "imdbRating": 8.7, "hasTitle": "Інтерстеллар"}
+ Christopher_Nolan :Creator:Director:Person виведено: []
+      {"fullName": "Крістофер Нолан"}
+ Matthew_McConaughey :Actor:Creator:Person виведено: []
+      {"fullName": "Меттью Макконагі"}
+ Theme_SpaceTime :Theme виведено: []
+      {}
+ Mood_Epic :Mood виведено: []
+      {}
+ Country_UK :Country виведено: []
+      {}
+ Leonardo_DiCaprio :Actor:Creator:Person виведено: []
+      {"fullName": "Леонардо Ді Капріо"}
+ Christian_Bale :Actor:Creator:Person виведено: []
+      {"fullName": "Крістіан Бейл"}
+ Arrival :Content:FeatureFilm:VideoContent виведено: []
+      {"releaseYear": 2016, "ageLimit": 12, "durationMin": 116, "isPremiumOnly": false, "imdbRating": 7.9, "hasTitle": "Прибуття"}
+ Denis_Villeneuve :Creator:Director:Person виведено: []
+      {"fullName": "Дені Вільньов"}
+ Country_Canada :Country виведено: []
+      {}
+ Parasite :Content:FeatureFilm:PremiumFilm:TopRatedFilm:VideoContent виведено: ['PremiumFilm', 'TopRatedFilm']
+      {"releaseYear": 2019, "ageLimit": 18, "durationMin": 132, "isPremiumOnly": true, "imdbRating": 8.5, "hasTitle": "Паразити"}
+ Bong_Joon_Ho :Creator:Director:Person виведено: []
+      {"fullName": "Пон Джун Хо"}
+ Genre_Thriller :Genre виведено: []
+      {}
+ Mood_Tense :Mood виведено: []
+      {}
+ Country_SouthKorea :Country виведено: []
+      {}
+ Pulp_Fiction :ClassicFilm:Content:FeatureFilm:TopRatedFilm:VideoContent виведено: ['TopRatedFilm']
+      {"releaseYear": 1994, "ageLimit": 18, "durationMin": 154, "isPremiumOnly": false, "imdbRating": 8.9, "hasTitle": "Кримінальне чтиво"}
+ Quentin_Tarantino :Creator:Director:Person виведено: []
+      {"fullName": "Квентін Тарантіно"}
+ Theme_FamilyHonor :Theme виведено: []
+      {}
+ User_Maria :ClassicViewer:FreeUser:MatchedPreferenceUser:Person:User виведено: ['ClassicViewer', 'MatchedPreferenceUser']
+      {"activeStreams": 1, "watchedCount": 20, "userAge": 30, "fullName": "Марія Савченко"}
+ The_Dark_Knight :Content:FeatureFilm:TopRatedFilm:VideoContent виведено: ['TopRatedFilm']
+      {"releaseYear": 2008, "ageLimit": 13, "durationMin": 152, "isPremiumOnly": false, "imdbRating": 9.0, "hasTitle": "Темний лицар"}
+ Genre_Action :Genre виведено: []
+      {}
+ Spirited_Away :AnimatedFilm:Content:VideoContent виведено: []
+      {"releaseYear": 2001, "ageLimit": 6, "durationMin": 125, "isPremiumOnly": false, "imdbRating": 8.6, "hasTitle": "Віднесені привидами"}
+ Hayao_Miyazaki :Creator:Director:Person виведено: []
+      {"fullName": "Хаяо Міядзакі"}
+ Genre_Animation :Genre виведено: []
+      {}
+ Theme_ComingOfAge :Theme виведено: []
+      {}
+ Country_Japan :Country виведено: []
+      {}
+ The_Godfather :ClassicFilm:Content:FeatureFilm:TopRatedFilm:VideoContent виведено: ['TopRatedFilm']
+      {"releaseYear": 1972, "ageLimit": 18, "durationMin": 175, "isPremiumOnly": false, "imdbRating": 9.2, "hasTitle": "Хрещений батько"}
+ Francis_Ford_Coppola :Creator:Director:Person виведено: []
+      {"fullName": "Френсіс Форд Коппола"}
+ Al_Pacino :Actor:Creator:Person виведено: []
+      {"fullName": "Аль Пачіно"}
+ Blade_Runner_2049 :Content:FeatureFilm:PremiumFilm:VideoContent виведено: ['PremiumFilm']
+      {"releaseYear": 2017, "ageLimit": 18, "durationMin": 164, "isPremiumOnly": true, "imdbRating": 8.0, "hasTitle": "Той, хто біжить по лезу 2049"}
+ Theme_SimulatedReality :Theme виведено: []
+      {}
+ Inception :Content:FeatureFilm:PremiumFilm:TopRatedFilm:VideoContent виведено: ['PremiumFilm', 'TopRatedFilm']
+      {"releaseYear": 2010, "ageLimit": 12, "durationMin": 148, "isPremiumOnly": true, "imdbRating": 8.8, "hasTitle": "Початок"}
+ Theme_Dreams :Theme виведено: []
+      {}
+ The_Matrix :ClassicFilm:Content:FeatureFilm:TopRatedFilm:VideoContent виведено: ['ClassicFilm', 'TopRatedFilm']
+      {"releaseYear": 1999, "ageLimit": 16, "durationMin": 136, "isPremiumOnly": false, "imdbRating": 8.7, "hasTitle": "Матриця"}
+ Lana_Wachowski :Creator:Director:Person виведено: []
+      {"fullName": "Лана Вачовські"}
+ Keanu_Reeves :Actor:Creator:Person виведено: []
+      {"fullName": "Кіану Рівз"}
+ User_Taras :AgePolicyViolator:ClassicViewer:MatchedPreferenceUser:MinorUser:Person:PremiumContentRequester:User виведено: ['AgePolicyViolator', 'ClassicViewer', 'MatchedPreferenceUser', 'PremiumContentRequester']
+      {"activeStreams": 1, "watchedCount": 12, "userAge": 16, "fullName": "Тарас Мельник"}
+ The_Truman_Show :ClassicFilm:Content:FeatureFilm:VideoContent виведено: ['ClassicFilm']
+      {"releaseYear": 1998, "ageLimit": 12, "durationMin": 103, "isPremiumOnly": false, "imdbRating": 8.2, "hasTitle": "Шоу Трумена"}
+ Peter_Weir :Creator:Director:Person виведено: []
+      {"fullName": "Пітер Вір"}
+ User_Ivan :FreeUser:Person:PremiumContentRequester:User виведено: ['PremiumContentRequester']
+      {"activeStreams": 2, "watchedCount": 30, "userAge": 22, "fullName": "Іван Бондаренко"}
+ Session_1 :CompletedSession:WatchSession виведено: ['CompletedSession']
+      {"watchedMinutes": 148}
+ Session_2 :AgeViolationSession:WatchSession виведено: ['AgeViolationSession']
+      {"watchedMinutes": 10}
+ Session_3 :CompletedSession:WatchSession виведено: ['CompletedSession']
+      {"watchedMinutes": 136}
+ Session_4 :CompletedSession:WatchSession виведено: ['CompletedSession']
+      {"watchedMinutes": 175}
+ Session_5 :WatchSession виведено: []
+      {"watchedMinutes": 40}
+ (The_Green_Mile)-[:DIRECTED_BY]->(Frank_Darabont)
+ (The_Green_Mile)-[:HAS_GENRE]->(Genre_Drama)
+ (The_Green_Mile)-[:HAS_GENRE]->(Genre_Crime)
+ (The_Green_Mile)-[:HAS_MOOD]->(Mood_Atmospheric)
+ (The_Green_Mile)-[:HAS_MOOD]->(Mood_Philosophical)
+ (The_Green_Mile)-[:HAS_THEME]->(Theme_SocialInequality)
+ (The_Green_Mile)-[:PRODUCED_IN]->(Country_USA)
+ (The_Green_Mile)-[:STARS_ACTOR]->(Tim_Robbins)
+ (User_Olena)-[:ACCESSED_CONTENT]->(Inception) (виведено)
+ (User_Olena)-[:PREFERS_GENRE]->(Genre_SciFi)
+ (User_Olena)-[:PREFERS_GENRE]->(Genre_Drama)
+ (User_Olena)-[:WATCHED_CONTENT]->(Interstellar)
+ (Interstellar)-[:DIRECTED_BY]->(Christopher_Nolan)
+ (Interstellar)-[:HAS_GENRE]->(Genre_SciFi)
+ (Interstellar)-[:HAS_GENRE]->(Genre_Drama)
+ (Interstellar)-[:HAS_MOOD]->(Mood_Epic)
+ (Interstellar)-[:HAS_MOOD]->(Mood_Philosophical)
+ (Interstellar)-[:HAS_THEME]->(Theme_SpaceTime)
+ (Interstellar)-[:PRODUCED_IN]->(Country_USA)
+ (Interstellar)-[:PRODUCED_IN]->(Country_UK)
+ (Interstellar)-[:STARS_ACTOR]->(Matthew_McConaughey)
+ (Christopher_Nolan)-[:COLLABORATED_WITH]->(Matthew_McConaughey)
+ (Christopher_Nolan)-[:COLLABORATED_WITH]->(Leonardo_DiCaprio)
+ (Christopher_Nolan)-[:COLLABORATED_WITH]->(Christian_Bale)
+ (Matthew_McConaughey)-[:COLLABORATED_WITH]->(Christopher_Nolan)
+ (Leonardo_DiCaprio)-[:COLLABORATED_WITH]->(Christopher_Nolan)
+ (Christian_Bale)-[:COLLABORATED_WITH]->(Christopher_Nolan)
+ (Arrival)-[:DIRECTED_BY]->(Denis_Villeneuve)
+ (Arrival)-[:HAS_GENRE]->(Genre_SciFi)
+ (Arrival)-[:HAS_GENRE]->(Genre_Drama)
+ (Arrival)-[:HAS_MOOD]->(Mood_Philosophical)
+ (Arrival)-[:HAS_MOOD]->(Mood_Atmospheric)
+ (Arrival)-[:HAS_THEME]->(Theme_SpaceTime)
+ (Arrival)-[:PRODUCED_IN]->(Country_USA)
+ (Arrival)-[:PRODUCED_IN]->(Country_Canada)
+ (Parasite)-[:DIRECTED_BY]->(Bong_Joon_Ho)
+ (Parasite)-[:HAS_GENRE]->(Genre_Thriller)
+ (Parasite)-[:HAS_GENRE]->(Genre_Drama)
+ (Parasite)-[:HAS_MOOD]->(Mood_Tense)
+ (Parasite)-[:HAS_MOOD]->(Mood_Atmospheric)
+ (Parasite)-[:HAS_THEME]->(Theme_SocialInequality)
+ (Parasite)-[:PRODUCED_IN]->(Country_SouthKorea)
+ (Pulp_Fiction)-[:DIRECTED_BY]->(Quentin_Tarantino)
+ (Pulp_Fiction)-[:HAS_GENRE]->(Genre_Crime)
+ (Pulp_Fiction)-[:HAS_GENRE]->(Genre_Drama)
+ (Pulp_Fiction)-[:HAS_MOOD]->(Mood_Tense)
+ (Pulp_Fiction)-[:HAS_THEME]->(Theme_FamilyHonor)
+ (Pulp_Fiction)-[:PRODUCED_IN]->(Country_USA)
+ (User_Maria)-[:ACCESSED_CONTENT]->(The_Godfather) (виведено)
+ (User_Maria)-[:PREFERS_GENRE]->(Genre_Thriller)
+ (User_Maria)-[:PREFERS_GENRE]->(Genre_Crime)
+ (User_Maria)-[:WATCHED_CONTENT]->(The_Dark_Knight)
+ (The_Dark_Knight)-[:DIRECTED_BY]->(Christopher_Nolan)
+ (The_Dark_Knight)-[:HAS_GENRE]->(Genre_Action)
+ (The_Dark_Knight)-[:HAS_GENRE]->(Genre_Crime)
+ (The_Dark_Knight)-[:HAS_GENRE]->(Genre_Drama)
+ (The_Dark_Knight)-[:HAS_MOOD]->(Mood_Tense)
+ (The_Dark_Knight)-[:HAS_MOOD]->(Mood_Epic)
+ (The_Dark_Knight)-[:HAS_THEME]->(Theme_SocialInequality)
+ (The_Dark_Knight)-[:PRODUCED_IN]->(Country_USA)
+ (The_Dark_Knight)-[:PRODUCED_IN]->(Country_UK)
+ (The_Dark_Knight)-[:STARS_ACTOR]->(Christian_Bale)
+ (Spirited_Away)-[:DIRECTED_BY]->(Hayao_Miyazaki)
+ (Spirited_Away)-[:HAS_GENRE]->(Genre_Animation)
+ (Spirited_Away)-[:HAS_GENRE]->(Genre_Drama)
+ (Spirited_Away)-[:HAS_MOOD]->(Mood_Atmospheric)
+ (Spirited_Away)-[:HAS_MOOD]->(Mood_Philosophical)
+ (Spirited_Away)-[:HAS_THEME]->(Theme_ComingOfAge)
+ (Spirited_Away)-[:PRODUCED_IN]->(Country_Japan)
+ (The_Godfather)-[:DIRECTED_BY]->(Francis_Ford_Coppola)
+ (The_Godfather)-[:HAS_GENRE]->(Genre_Crime)
+ (The_Godfather)-[:HAS_GENRE]->(Genre_Drama)
+ (The_Godfather)-[:HAS_MOOD]->(Mood_Epic)
+ (The_Godfather)-[:HAS_MOOD]->(Mood_Tense)
+ (The_Godfather)-[:HAS_THEME]->(Theme_FamilyHonor)
+ (The_Godfather)-[:PRODUCED_IN]->(Country_USA)
+ (The_Godfather)-[:STARS_ACTOR]->(Al_Pacino)
+ (Blade_Runner_2049)-[:DIRECTED_BY]->(Denis_Villeneuve)
+ (Blade_Runner_2049)-[:HAS_GENRE]->(Genre_SciFi)
+ (Blade_Runner_2049)-[:HAS_GENRE]->(Genre_Drama)
+ (Blade_Runner_2049)-[:HAS_MOOD]->(Mood_Atmospheric)
+ (Blade_Runner_2049)-[:HAS_MOOD]->(Mood_Philosophical)
+ (Blade_Runner_2049)-[:HAS_THEME]->(Theme_SimulatedReality)
+ (Blade_Runner_2049)-[:INFLUENCED_BY]->(Inception)
+ (Blade_Runner_2049)-[:INFLUENCED_BY]->(The_Matrix) (виведено)
+ (Blade_Runner_2049)-[:PRODUCED_IN]->(Country_USA)
+ (Blade_Runner_2049)-[:PRODUCED_IN]->(Country_Canada)
+ (Inception)-[:DIRECTED_BY]->(Christopher_Nolan)
+ (Inception)-[:HAS_GENRE]->(Genre_SciFi)
+ (Inception)-[:HAS_GENRE]->(Genre_Action)
+ (Inception)-[:HAS_GENRE]->(Genre_Thriller)
+ (Inception)-[:HAS_MOOD]->(Mood_Tense)
+ (Inception)-[:HAS_MOOD]->(Mood_Philosophical)
+ (Inception)-[:HAS_THEME]->(Theme_Dreams)
+ (Inception)-[:INFLUENCED_BY]->(The_Matrix)
+ (Inception)-[:PRODUCED_IN]->(Country_USA)
+ (Inception)-[:PRODUCED_IN]->(Country_UK)
+ (Inception)-[:STARS_ACTOR]->(Leonardo_DiCaprio)
+ (The_Matrix)-[:DIRECTED_BY]->(Lana_Wachowski)
+ (The_Matrix)-[:HAS_GENRE]->(Genre_SciFi)
+ (The_Matrix)-[:HAS_GENRE]->(Genre_Action)
+ (The_Matrix)-[:HAS_MOOD]->(Mood_Philosophical)
+ (The_Matrix)-[:HAS_MOOD]->(Mood_Tense)
+ (The_Matrix)-[:HAS_THEME]->(Theme_SimulatedReality)
+ (The_Matrix)-[:PRODUCED_IN]->(Country_USA)
+ (The_Matrix)-[:STARS_ACTOR]->(Keanu_Reeves)
+ (User_Taras)-[:ACCESSED_CONTENT]->(Blade_Runner_2049) (виведено)
+ (User_Taras)-[:ACCESSED_CONTENT]->(The_Matrix) (виведено)
+ (User_Taras)-[:PREFERS_GENRE]->(Genre_SciFi)
+ (User_Taras)-[:PREFERS_GENRE]->(Genre_Animation)
+ (User_Taras)-[:WATCHED_CONTENT]->(The_Matrix)
+ (The_Truman_Show)-[:DIRECTED_BY]->(Peter_Weir)
+ (The_Truman_Show)-[:HAS_GENRE]->(Genre_Drama)
+ (The_Truman_Show)-[:HAS_GENRE]->(Genre_SciFi)
+ (The_Truman_Show)-[:HAS_MOOD]->(Mood_Philosophical)
+ (The_Truman_Show)-[:HAS_THEME]->(Theme_SimulatedReality)
+ (The_Truman_Show)-[:PRODUCED_IN]->(Country_USA)
+ (User_Ivan)-[:ACCESSED_CONTENT]->(Parasite) (виведено)
+ (User_Ivan)-[:PREFERS_GENRE]->(Genre_Thriller)
+ (Session_1)-[:SESSION_USER]->(User_Olena)
+ (Session_1)-[:SESSION_CONTENT]->(Inception)
+ (Session_2)-[:SESSION_USER]->(User_Taras)
+ (Session_2)-[:SESSION_CONTENT]->(Blade_Runner_2049)
+ (Session_3)-[:SESSION_USER]->(User_Taras)
+ (Session_3)-[:SESSION_CONTENT]->(The_Matrix)
+ (Session_4)-[:SESSION_USER]->(User_Maria)
+ (Session_4)-[:SESSION_CONTENT]->(The_Godfather)
+ (Session_5)-[:SESSION_USER]->(User_Ivan)
+ (Session_5)-[:SESSION_CONTENT]->(Parasite)

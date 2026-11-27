@@ -1,0 +1,19 @@
+Schema labels: ['Actor', 'AgePolicyViolator', 'AgeViolationSession', 'AnimatedFilm', 'ClassicFilm', 'ClassicViewer', 'CompletedSession', 'Content', 'Country', 'Creator', 'Director', 'FeatureFilm', 'FreeUser', 'Genre', 'LoyalUser', 'MatchedPreferenceUser', 'MinorUser', 'Mood', 'Person', 'PremiumContentRequester', 'PremiumFilm', 'PremiumUser', 'Resource', 'Theme', 'TopRatedFilm', 'User', 'VideoContent', 'WatchSession']
+Schema rel types: ['ACCESSED_CONTENT', 'COLLABORATED_WITH', 'DIRECTED_BY', 'HAS_GENRE', 'HAS_MOOD', 'HAS_THEME', 'INFLUENCED_BY', 'PREFERS_GENRE', 'PRODUCED_IN', 'SESSION_CONTENT', 'SESSION_USER', 'STARS_ACTOR', 'WATCHED_CONTENT']
+
+[Утверджений факт (Interstellar)]
+  {'film': 'Interstellar', 'director': 'Christopher_Nolan'}
+
+[Виведений клас (User_Olena)]
+  {'user': 'User_Olena', 'inferredLabels': ['LoyalUser', 'MatchedPreferenceUser', 'PremiumContentRequester']}
+
+[Виведений зв'язок (inferred=true)]
+  {'src': 'Blade_Runner_2049', 'rel': 'INFLUENCED_BY', 'dst': 'The_Matrix'}
+  {'src': 'User_Ivan', 'rel': 'ACCESSED_CONTENT', 'dst': 'Parasite'}
+  {'src': 'User_Maria', 'rel': 'ACCESSED_CONTENT', 'dst': 'The_Godfather'}
+  {'src': 'User_Olena', 'rel': 'ACCESSED_CONTENT', 'dst': 'Inception'}
+  {'src': 'User_Taras', 'rel': 'ACCESSED_CONTENT', 'dst': 'Blade_Runner_2049'}
+  {'src': 'User_Taras', 'rel': 'ACCESSED_CONTENT', 'dst': 'The_Matrix'}
+
+[Властивість даних (imdbRating)]
+  {'film': 'The_Godfather', 'year': 1972, 'rating': 9.2}

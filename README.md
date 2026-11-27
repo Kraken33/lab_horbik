@@ -13,6 +13,8 @@
 - `lab3/` — Лабораторна робота № 3: формалізація онтології мовою OWL 2 DL (`build_ontology_v3.py`, перевірка HermiT, звіт `.docx`, шпаргалка до захисту).
 - `lab4/` — Лабораторна робота № 4: гібридна база знань (OWL + SWRL без/з `swrlb:` + продукційний рушій `kb_engine.py`, `kb_cinema.py`, тести `test_kb_cinema.py`, звіт `.docx`, шпаргалка).
 - `lab5/` — Лабораторна робота № 5: перевірка й налагодження онтології reasoner-ами (`build_ontology_v5.py`, `defects_experiments.py`, `reason_check.py`, `scale_benchmark.py`, `test_onto_cinema.py`, звіт `.docx`, шпаргалка).
+- `lab6/` — Лабораторна робота № 6: граф знань у Neo4j (`onto_to_neo4j.py`, `check_graph.py`, `queries_cinema.cypher`, `run_queries.py`, `scale_graph.py`, звіт `.docx`, шпаргалка).
+- `docker-compose.yml` — контейнер Neo4j 5 Community для Лаб. 6–8.
 - `ontology/` — послідовні версії онтології OWL (`cinema_v2.owl` → `cinema_v8.owl`).
 
 ## Прогрес виконання
@@ -21,7 +23,7 @@
 - [x] Лабораторна робота № 3 — Формалізація онтології мовою OWL (`lab3/`, `ontology/cinema_v3.owl`)
 - [x] Лабораторна робота № 4 — Гібридна база знань і механізм виведення (SWRL + Python) (`lab4/`, `ontology/cinema_v4.owl`, `ontology/cinema_rules.swrl`)
 - [x] Лабораторна робота № 5 — Перевірка й налагодження онтології reasoner-ами (`lab5/`, `ontology/cinema_v5.owl`)
-- [ ] Лабораторна робота № 6 — Граф знань у Neo4j
+- [x] Лабораторна робота № 6 — Граф знань у Neo4j (`lab6/`, `docker-compose.yml`)
 - [ ] Лабораторна робота № 7 — Семантичний пошук (GraphDB + SPARQL + векторний/гібридний пошук)
 - [ ] Лабораторна робота № 8 — Прототип пошукової/рекомендаційної системи + Wikidata
 
@@ -54,4 +56,13 @@ python3 -m venv .venv
 .venv/bin/python lab5/test_onto_cinema.py
 .venv/bin/python lab5/reason_check.py ontology/cinema_v5.owl ontology/cinema_rules.swrl 5
 .venv/bin/python lab5/build_report.py
+
+# Лаб. 6 (Neo4j у Docker)
+NEO4J_PASSWORD=cinema_lab_2026 docker compose up -d neo4j
+export NEO4J_URI="neo4j://localhost:7687" NEO4J_USER="neo4j" NEO4J_PASSWORD="cinema_lab_2026"
+.venv/bin/python lab6/onto_to_neo4j.py ontology/cinema_v5.owl ontology/cinema_rules.swrl --clear
+.venv/bin/python lab6/check_graph.py ontology/cinema_v5.owl ontology/cinema_rules.swrl
+.venv/bin/python lab6/run_queries.py lab6/queries_cinema.cypher
+.venv/bin/python lab6/run_profile_experiment.py
+.venv/bin/python lab6/build_report.py
 ```

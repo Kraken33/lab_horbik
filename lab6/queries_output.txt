@@ -1,0 +1,86 @@
+
+--- Запит 1: MATCH (u:User {id: "User_Olena"})
+    id | labels | watchedCount | inferred
+     User_Olena | ['Resource', 'Person', 'User', 'LoyalUser', 'PremiumUser', 'MatchedPreferenceUser', 'PremiumContentRequester'] | 65 | ['LoyalUser', 'MatchedPreferenceUser', 'PremiumContentRequester']
+
+--- Запит 2: MATCH (u:User)<-[:SESSION_USER]-(s:WatchSession)-[:SESSION_CONTENT]->(f:VideoContent)
+    user | session | film
+     User_Olena | Session_1 | Inception
+     User_Taras | Session_2 | Blade_Runner_2049
+     User_Taras | Session_3 | The_Matrix
+     User_Maria | Session_4 | The_Godfather
+     User_Ivan | Session_5 | Parasite
+
+--- Запит 3: MATCH (u:User)<-[:SESSION_USER]-(s:WatchSession)-[:SESSION_CONTENT]->(f:VideoContent)
+    user | session | film | userAge | ageLimit
+     User_Taras | Session_2 | Blade_Runner_2049 | 16 | 18
+
+--- Запит 4: MATCH (s:AgeViolationSession)-[:SESSION_USER]->(u:User),
+    session | user | film
+     Session_2 | User_Taras | Blade_Runner_2049
+
+--- Запит 5: MATCH (f:VideoContent)-[:HAS_GENRE]->(g:Genre)
+    genre | filmsCount | films
+     Genre_Drama | 10 | ['The_Truman_Show', 'Blade_Runner_2049', 'The_Godfather', 'Spirited_Away', 'The_Dark_Knight', 'Pulp_Fiction', 'Parasite', 'Arrival', 'Interstellar', 'The_Green_Mile']
+     Genre_SciFi | 6 | ['The_Matrix', 'The_Truman_Show', 'Inception', 'Blade_Runner_2049', 'Arrival', 'Interstellar']
+     Genre_Crime | 4 | ['The_Godfather', 'The_Dark_Knight', 'Pulp_Fiction', 'The_Green_Mile']
+     Genre_Action | 3 | ['The_Matrix', 'Inception', 'The_Dark_Knight']
+     Genre_Thriller | 2 | ['Inception', 'Parasite']
+     Genre_Animation | 1 | ['Spirited_Away']
+
+--- Запит 6: MATCH (u:User)
+    user | violations
+     User_Ivan | 0
+     User_Maria | 0
+     User_Olena | 0
+     User_Taras | 1
+
+--- Запит 7: MATCH (n:Resource)
+    id | inferredLabels
+     Blade_Runner_2049 | ['PremiumFilm']
+     Inception | ['PremiumFilm', 'TopRatedFilm']
+     Interstellar | ['TopRatedFilm']
+     Parasite | ['PremiumFilm', 'TopRatedFilm']
+     Pulp_Fiction | ['TopRatedFilm']
+     Session_1 | ['CompletedSession']
+     Session_2 | ['AgeViolationSession']
+     Session_3 | ['CompletedSession']
+     Session_4 | ['CompletedSession']
+     The_Dark_Knight | ['TopRatedFilm']
+     The_Godfather | ['TopRatedFilm']
+     The_Green_Mile | ['ClassicFilm', 'PremiumFilm', 'TopRatedFilm']
+     The_Matrix | ['ClassicFilm', 'TopRatedFilm']
+     The_Truman_Show | ['ClassicFilm']
+     User_Ivan | ['PremiumContentRequester']
+     User_Maria | ['ClassicViewer', 'MatchedPreferenceUser']
+     User_Olena | ['LoyalUser', 'MatchedPreferenceUser', 'PremiumContentRequester']
+     User_Taras | ['AgePolicyViolator', 'ClassicViewer', 'MatchedPreferenceUser', 'PremiumContentRequester']
+
+--- Запит 8: MATCH p = shortestPath((a:User {id: "User_Olena"})-[*..6]-(b:User {id: "User_Taras"}))
+    hops | path
+     2 | ['User_Olena', 'Genre_SciFi', 'User_Taras']
+
+--- Запит 9: MATCH (f:VideoContent)-[:DIRECTED_BY]->(d:Director {id: "Christopher_Nolan"})
+    film | year | rating
+     The_Dark_Knight | 2008 | 9.0
+     Inception | 2010 | 8.8
+     Interstellar | 2014 | 8.7
+
+--- Запит 10: MATCH (f:VideoContent)-[:HAS_GENRE]->(:Genre {id: "Genre_SciFi"}),
+    film
+     Arrival
+     Blade_Runner_2049
+     Inception
+     Interstellar
+     The_Matrix
+     The_Truman_Show
+
+--- Запит 11: MATCH (m:VideoContent {id: "The_Matrix"})-[:HAS_THEME]->(t:Theme {id: "Theme_SimulatedReality"})<-[:HAS_THEME]-(other:VideoContent)
+    film
+     Blade_Runner_2049
+     The_Truman_Show
+
+--- Запит 12: MATCH (u:User)
+    user
+     User_Ivan
+     User_Olena
