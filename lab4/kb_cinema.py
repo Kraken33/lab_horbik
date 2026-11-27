@@ -7,6 +7,7 @@
 
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 
@@ -21,7 +22,7 @@ from run_swrl import run
 
 NAME = "cinema"
 ONTOLOGY_DIR = PROJECT_ROOT / "ontology"
-V4_OWL = ONTOLOGY_DIR / f"{NAME}_v4.owl"
+V4_OWL = Path(os.environ.get("CINEMA_OWL", str(ONTOLOGY_DIR / f"{NAME}_v4.owl")))
 RULES_SWRL = ONTOLOGY_DIR / f"{NAME}_rules.swrl"
 INFERRED_OWL = ONTOLOGY_DIR / f"{NAME}_v4_inferred.owl"
 

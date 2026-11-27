@@ -1,0 +1,4 @@
+scaled_10.owl (k=10, 570 індивідів):
+  HermiT: consistent=True, нових типів=240 (очікувано 24*10=240)
+  Pellet: consistent=True, нових типів=240 (очікувано 24*10=240)
+  Pellet+SWRL: consistent=True, нових типів=290 (очікувано 29*10=290)

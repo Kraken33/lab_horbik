@@ -11,5 +11,6 @@ __pycache__/
 # Тимчасові та системні файли
 .DS_Store
 *.npy
+scaled_*.owl
 .idea/
 .vscode/

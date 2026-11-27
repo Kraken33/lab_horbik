@@ -1274,7 +1274,7 @@
     <rdf:Description>
       <rdf:first>
         <swrl:ClassAtom>
-          <swrl:classPredicate rdf:resource="#WatchSession"/>
+          <swrl:classPredicate rdf:resource="#AgeViolationSession"/>
           <swrl:argument1 rdf:resource="urn:swrl#s"/>
         </swrl:ClassAtom>
       </rdf:first>
@@ -1287,26 +1287,53 @@
               <swrl:argument2 rdf:resource="urn:swrl#u"/>
             </swrl:IndividualPropertyAtom>
           </rdf:first>
+          <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+        </rdf:Description>
+      </rdf:rest>
+    </rdf:Description>
+  </swrl:body>
+  <swrl:head>
+    <rdf:Description>
+      <rdf:first>
+        <swrl:ClassAtom>
+          <swrl:classPredicate rdf:resource="#AgePolicyViolator"/>
+          <swrl:argument1 rdf:resource="urn:swrl#u"/>
+        </swrl:ClassAtom>
+      </rdf:first>
+      <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+    </rdf:Description>
+  </swrl:head>
+</swrl:Imp>
+
+<swrl:Imp>
+  <swrl:body>
+    <rdf:Description>
+      <rdf:first>
+        <swrl:IndividualPropertyAtom>
+          <swrl:propertyPredicate rdf:resource="#watchedContent"/>
+          <swrl:argument1 rdf:resource="urn:swrl#u"/>
+          <swrl:argument2 rdf:resource="urn:swrl#f"/>
+        </swrl:IndividualPropertyAtom>
+      </rdf:first>
+      <rdf:rest>
+        <rdf:Description>
+          <rdf:first>
+            <swrl:IndividualPropertyAtom>
+              <swrl:propertyPredicate rdf:resource="#hasGenre"/>
+              <swrl:argument1 rdf:resource="urn:swrl#f"/>
+              <swrl:argument2 rdf:resource="urn:swrl#g"/>
+            </swrl:IndividualPropertyAtom>
+          </rdf:first>
           <rdf:rest>
             <rdf:Description>
               <rdf:first>
                 <swrl:IndividualPropertyAtom>
-                  <swrl:propertyPredicate rdf:resource="#sessionContent"/>
-                  <swrl:argument1 rdf:resource="urn:swrl#s"/>
-                  <swrl:argument2 rdf:resource="urn:swrl#f"/>
+                  <swrl:propertyPredicate rdf:resource="#prefersGenre"/>
+                  <swrl:argument1 rdf:resource="urn:swrl#u"/>
+                  <swrl:argument2 rdf:resource="urn:swrl#g"/>
                 </swrl:IndividualPropertyAtom>
               </rdf:first>
-              <rdf:rest>
-                <rdf:Description>
-                  <rdf:first>
-                    <swrl:ClassAtom>
-                      <swrl:classPredicate rdf:resource="#ClassicFilm"/>
-                      <swrl:argument1 rdf:resource="urn:swrl#f"/>
-                    </swrl:ClassAtom>
-                  </rdf:first>
-                  <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-                </rdf:Description>
-              </rdf:rest>
+              <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
             </rdf:Description>
           </rdf:rest>
         </rdf:Description>
@@ -1317,7 +1344,7 @@
     <rdf:Description>
       <rdf:first>
         <swrl:ClassAtom>
-          <swrl:classPredicate rdf:resource="#ClassicViewer"/>
+          <swrl:classPredicate rdf:resource="#MatchedPreferenceUser"/>
           <swrl:argument1 rdf:resource="urn:swrl#u"/>
         </swrl:ClassAtom>
       </rdf:first>
@@ -1387,56 +1414,8 @@
   <swrl:body>
     <rdf:Description>
       <rdf:first>
-        <swrl:IndividualPropertyAtom>
-          <swrl:propertyPredicate rdf:resource="#watchedContent"/>
-          <swrl:argument1 rdf:resource="urn:swrl#u"/>
-          <swrl:argument2 rdf:resource="urn:swrl#f"/>
-        </swrl:IndividualPropertyAtom>
-      </rdf:first>
-      <rdf:rest>
-        <rdf:Description>
-          <rdf:first>
-            <swrl:IndividualPropertyAtom>
-              <swrl:propertyPredicate rdf:resource="#hasGenre"/>
-              <swrl:argument1 rdf:resource="urn:swrl#f"/>
-              <swrl:argument2 rdf:resource="urn:swrl#g"/>
-            </swrl:IndividualPropertyAtom>
-          </rdf:first>
-          <rdf:rest>
-            <rdf:Description>
-              <rdf:first>
-                <swrl:IndividualPropertyAtom>
-                  <swrl:propertyPredicate rdf:resource="#prefersGenre"/>
-                  <swrl:argument1 rdf:resource="urn:swrl#u"/>
-                  <swrl:argument2 rdf:resource="urn:swrl#g"/>
-                </swrl:IndividualPropertyAtom>
-              </rdf:first>
-              <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-            </rdf:Description>
-          </rdf:rest>
-        </rdf:Description>
-      </rdf:rest>
-    </rdf:Description>
-  </swrl:body>
-  <swrl:head>
-    <rdf:Description>
-      <rdf:first>
         <swrl:ClassAtom>
-          <swrl:classPredicate rdf:resource="#MatchedPreferenceUser"/>
-          <swrl:argument1 rdf:resource="urn:swrl#u"/>
-        </swrl:ClassAtom>
-      </rdf:first>
-      <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-    </rdf:Description>
-  </swrl:head>
-</swrl:Imp>
-
-<swrl:Imp>
-  <swrl:body>
-    <rdf:Description>
-      <rdf:first>
-        <swrl:ClassAtom>
-          <swrl:classPredicate rdf:resource="#AgeViolationSession"/>
+          <swrl:classPredicate rdf:resource="#WatchSession"/>
           <swrl:argument1 rdf:resource="urn:swrl#s"/>
         </swrl:ClassAtom>
       </rdf:first>
@@ -1449,7 +1428,28 @@
               <swrl:argument2 rdf:resource="urn:swrl#u"/>
             </swrl:IndividualPropertyAtom>
           </rdf:first>
-          <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+          <rdf:rest>
+            <rdf:Description>
+              <rdf:first>
+                <swrl:IndividualPropertyAtom>
+                  <swrl:propertyPredicate rdf:resource="#sessionContent"/>
+                  <swrl:argument1 rdf:resource="urn:swrl#s"/>
+                  <swrl:argument2 rdf:resource="urn:swrl#f"/>
+                </swrl:IndividualPropertyAtom>
+              </rdf:first>
+              <rdf:rest>
+                <rdf:Description>
+                  <rdf:first>
+                    <swrl:ClassAtom>
+                      <swrl:classPredicate rdf:resource="#ClassicFilm"/>
+                      <swrl:argument1 rdf:resource="urn:swrl#f"/>
+                    </swrl:ClassAtom>
+                  </rdf:first>
+                  <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                </rdf:Description>
+              </rdf:rest>
+            </rdf:Description>
+          </rdf:rest>
         </rdf:Description>
       </rdf:rest>
     </rdf:Description>
@@ -1458,7 +1458,7 @@
     <rdf:Description>
       <rdf:first>
         <swrl:ClassAtom>
-          <swrl:classPredicate rdf:resource="#AgePolicyViolator"/>
+          <swrl:classPredicate rdf:resource="#ClassicViewer"/>
           <swrl:argument1 rdf:resource="urn:swrl#u"/>
         </swrl:ClassAtom>
       </rdf:first>
@@ -1466,6 +1466,58 @@
     </rdf:Description>
   </swrl:head>
 </swrl:Imp>
+
+<owl:AllDisjointClasses>
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#Content"/>
+    <rdf:Description rdf:about="#Person"/>
+    <rdf:Description rdf:about="#WatchSession"/>
+    <rdf:Description rdf:about="#Genre"/>
+    <rdf:Description rdf:about="#Theme"/>
+    <rdf:Description rdf:about="#Mood"/>
+    <rdf:Description rdf:about="#Country"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+<owl:AllDifferent>
+  <owl:distinctMembers rdf:parseType="Collection">
+    <rdf:Description rdf:about="#Interstellar"/>
+    <rdf:Description rdf:about="#Inception"/>
+    <rdf:Description rdf:about="#The_Matrix"/>
+    <rdf:Description rdf:about="#Blade_Runner_2049"/>
+    <rdf:Description rdf:about="#Arrival"/>
+    <rdf:Description rdf:about="#The_Dark_Knight"/>
+    <rdf:Description rdf:about="#The_Godfather"/>
+    <rdf:Description rdf:about="#Pulp_Fiction"/>
+    <rdf:Description rdf:about="#Parasite"/>
+    <rdf:Description rdf:about="#Spirited_Away"/>
+    <rdf:Description rdf:about="#The_Truman_Show"/>
+    <rdf:Description rdf:about="#The_Green_Mile"/>
+  </owl:distinctMembers>
+</owl:AllDifferent>
+
+<owl:AllDifferent>
+  <owl:distinctMembers rdf:parseType="Collection">
+    <rdf:Description rdf:about="#Christopher_Nolan"/>
+    <rdf:Description rdf:about="#Lana_Wachowski"/>
+    <rdf:Description rdf:about="#Denis_Villeneuve"/>
+    <rdf:Description rdf:about="#Francis_Ford_Coppola"/>
+    <rdf:Description rdf:about="#Quentin_Tarantino"/>
+    <rdf:Description rdf:about="#Bong_Joon_Ho"/>
+    <rdf:Description rdf:about="#Hayao_Miyazaki"/>
+    <rdf:Description rdf:about="#Peter_Weir"/>
+    <rdf:Description rdf:about="#Frank_Darabont"/>
+  </owl:distinctMembers>
+</owl:AllDifferent>
+
+<owl:AllDifferent>
+  <owl:distinctMembers rdf:parseType="Collection">
+    <rdf:Description rdf:about="#User_Olena"/>
+    <rdf:Description rdf:about="#User_Taras"/>
+    <rdf:Description rdf:about="#User_Maria"/>
+    <rdf:Description rdf:about="#User_Ivan"/>
+  </owl:distinctMembers>
+</owl:AllDifferent>
 
 
 </rdf:RDF>

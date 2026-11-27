@@ -12,6 +12,7 @@
 - `lab2/` — Лабораторна робота № 2: проєктування таксономії та онтології в Protégé (`build_ontology_v2.py`, звіт `.docx`, шпаргалка до захисту).
 - `lab3/` — Лабораторна робота № 3: формалізація онтології мовою OWL 2 DL (`build_ontology_v3.py`, перевірка HermiT, звіт `.docx`, шпаргалка до захисту).
 - `lab4/` — Лабораторна робота № 4: гібридна база знань (OWL + SWRL без/з `swrlb:` + продукційний рушій `kb_engine.py`, `kb_cinema.py`, тести `test_kb_cinema.py`, звіт `.docx`, шпаргалка).
+- `lab5/` — Лабораторна робота № 5: перевірка й налагодження онтології reasoner-ами (`build_ontology_v5.py`, `defects_experiments.py`, `reason_check.py`, `scale_benchmark.py`, `test_onto_cinema.py`, звіт `.docx`, шпаргалка).
 - `ontology/` — послідовні версії онтології OWL (`cinema_v2.owl` → `cinema_v8.owl`).
 
 ## Прогрес виконання
@@ -19,7 +20,7 @@
 - [x] Лабораторна робота № 2 — Проєктування таксономії та онтології в Protégé (`lab2/`, `ontology/cinema_v2.owl`)
 - [x] Лабораторна робота № 3 — Формалізація онтології мовою OWL (`lab3/`, `ontology/cinema_v3.owl`)
 - [x] Лабораторна робота № 4 — Гібридна база знань і механізм виведення (SWRL + Python) (`lab4/`, `ontology/cinema_v4.owl`, `ontology/cinema_rules.swrl`)
-- [ ] Лабораторна робота № 5 — Перевірка й налагодження онтології reasoner-ами
+- [x] Лабораторна робота № 5 — Перевірка й налагодження онтології reasoner-ами (`lab5/`, `ontology/cinema_v5.owl`)
 - [ ] Лабораторна робота № 6 — Граф знань у Neo4j
 - [ ] Лабораторна робота № 7 — Семантичний пошук (GraphDB + SPARQL + векторний/гібридний пошук)
 - [ ] Лабораторна робота № 8 — Прототип пошукової/рекомендаційної системи + Wikidata
@@ -46,4 +47,11 @@ python3 -m venv .venv
 .venv/bin/python lab4/kb_cinema.py
 .venv/bin/python lab4/test_kb_cinema.py
 .venv/bin/python lab4/build_report.py
+
+# Лаб. 5
+.venv/bin/python lab5/build_ontology_v5.py
+.venv/bin/python lab5/defects_experiments.py
+.venv/bin/python lab5/test_onto_cinema.py
+.venv/bin/python lab5/reason_check.py ontology/cinema_v5.owl ontology/cinema_rules.swrl 5
+.venv/bin/python lab5/build_report.py
 ```
