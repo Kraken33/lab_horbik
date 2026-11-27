@@ -15,6 +15,7 @@
 - `lab5/` — Лабораторна робота № 5: перевірка й налагодження онтології reasoner-ами (`build_ontology_v5.py`, `defects_experiments.py`, `reason_check.py`, `scale_benchmark.py`, `test_onto_cinema.py`, звіт `.docx`, шпаргалка).
 - `lab6/` — Лабораторна робота № 6: граф знань у Neo4j (`onto_to_neo4j.py`, `check_graph.py`, `queries_cinema.cypher`, `run_queries.py`, `scale_graph.py`, звіт `.docx`, шпаргалка).
 - `lab7/` — Лабораторна робота № 7: семантичний пошук у GraphDB + SPARQL + TF-IDF/BM25/n-грами + векторний (Sentence-BERT) і гібридний пошук RRF (`store.py`, `run_sparql.py`, `add_texts.py`, `search.py`, `queries_cinema.rq`, `gold_cinema.csv`, звіт `.docx`, шпаргалка).
+- `lab8/` — Лабораторна робота № 8: прототип інтелектуальної пошукової та рекомендаційної системи, інтеграція з Wikidata (`skos:exactMatch`, `linked_data.py`), ознаки схожості, персональні рекомендації, консольний прототип `app.py`, оцінювання й ablation study (`add_triples.py`, `recommend.py`, звіт `.docx`, шпаргалка).
 - `docker-compose.yml` — контейнери Neo4j 5 Community та Ontotext GraphDB 10.8.14 Free для Лаб. 6–8.
 - `ontology/` — послідовні версії онтології OWL (`cinema_v2.owl` → `cinema_v8.owl`).
 
@@ -26,7 +27,7 @@
 - [x] Лабораторна робота № 5 — Перевірка й налагодження онтології reasoner-ами (`lab5/`, `ontology/cinema_v5.owl`)
 - [x] Лабораторна робота № 6 — Граф знань у Neo4j (`lab6/`, `docker-compose.yml`)
 - [x] Лабораторна робота № 7 — Семантичний пошук (GraphDB + SPARQL + векторний/гібридний пошук) (`lab7/`, `ontology/cinema_v7.owl`)
-- [ ] Лабораторна робота № 8 — Прототип пошукової/рекомендаційної системи + Wikidata
+- [x] Лабораторна робота № 8 — Прототип пошукової/рекомендаційної системи + Wikidata (`lab8/`, `ontology/cinema_v8.owl`)
 
 ## Швидкий запуск
 ```bash
@@ -77,4 +78,11 @@ export SPARQL_ENDPOINT="http://localhost:7200/repositories/cinema"
 cd lab7 && ../.venv/bin/python search.py search_cinema.json build --vectors
 cd lab7 && ../.venv/bin/python search.py search_cinema.json eval gold_cinema.csv --k 3
 .venv/bin/python lab7/build_report.py
+
+# Лаб. 8 (Wikidata + рекомендації + консольний прототип app.py)
+.venv/bin/python lab8/add_triples.py ontology/cinema_v7.owl lab8/triples_cinema.csv ontology/cinema_v8.owl ontology/cinema_rules.swrl
+cd lab8 && ../.venv/bin/python linked_data.py search_cinema.json links
+cd lab8 && ../.venv/bin/python recommend.py search_cinema.json eval gold_rec_cinema.csv --k 3
+cd lab8 && ../.venv/bin/python app.py search_cinema.json < commands_cinema.txt
+.venv/bin/python lab8/build_report.py
 ```

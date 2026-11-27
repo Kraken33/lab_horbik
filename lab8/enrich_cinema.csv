@@ -1,0 +1,28 @@
+subject;predicate;object
+birthYear;a;DataProperty
+birthYear;domain;Director
+birthYear;range;int
+birthYear;label;рік народження
+citizenship;a;DataProperty
+citizenship;domain;Director
+citizenship;range;str
+citizenship;label;громадянство
+Bong_Joon_Ho;birthYear;1969
+Christopher_Nolan;birthYear;1970
+Denis_Villeneuve;birthYear;1967
+Francis_Ford_Coppola;birthYear;1939
+Frank_Darabont;birthYear;1959
+Hayao_Miyazaki;birthYear;1941
+Lana_Wachowski;birthYear;1965
+Peter_Weir;birthYear;1944
+Quentin_Tarantino;birthYear;1963
+Bong_Joon_Ho;citizenship;Південна Корея
+Christopher_Nolan;citizenship;Сполучене Королівство
+Christopher_Nolan;citizenship;Сполучені Штати Америки
+Denis_Villeneuve;citizenship;Канада
+Francis_Ford_Coppola;citizenship;Сполучені Штати Америки
+Frank_Darabont;citizenship;Сполучені Штати Америки
+Hayao_Miyazaki;citizenship;Японія
+Lana_Wachowski;citizenship;Сполучені Штати Америки
+Peter_Weir;citizenship;Австралія
+Quentin_Tarantino;citizenship;Сполучені Штати Америки

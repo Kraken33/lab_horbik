@@ -1,0 +1,22 @@
+id              назва у Wikidata                 P569
+Bong_Joon_Ho    Пон Чжун Хо                      1969
+Christopher_Nolan Крістофер Нолан                  1970
+Denis_Villeneuve Дені Вільнев                     1967
+Francis_Ford_Coppola Френсіс Форд Коппола             1939
+Frank_Darabont  Френк Дарабонт                   1959
+Hayao_Miyazaki  Хаяо Міядзакі                    1941
+Lana_Wachowski  Лана Вачовскі                    1965
+Peter_Weir      Пітер Вір                        1944
+Quentin_Tarantino Квентін Тарантіно                1963
+Дописано рядків у enrich_cinema.csv: 9
+id              назва у Wikidata                 P27
+Bong_Joon_Ho    Пон Чжун Хо                      Південна Корея
+Christopher_Nolan Крістофер Нолан                  Сполучене Королівство, Сполучені Штати Америки
+Denis_Villeneuve Дені Вільнев                     Канада
+Francis_Ford_Coppola Френсіс Форд Коппола             Сполучені Штати Америки
+Frank_Darabont  Френк Дарабонт                   Сполучені Штати Америки
+Hayao_Miyazaki  Хаяо Міядзакі                    Японія
+Lana_Wachowski  Лана Вачовскі                    Сполучені Штати Америки
+Peter_Weir      Пітер Вір                        Австралія
+Quentin_Tarantino Квентін Тарантіно                Сполучені Штати Америки
+Дописано рядків у enrich_cinema.csv: 10

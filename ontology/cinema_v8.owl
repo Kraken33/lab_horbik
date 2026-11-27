@@ -1,0 +1,1632 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="http://www.hntu.edu.ua/ontologies/cinema.owl#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+   xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Dark_Knight">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm"/>
+    <directedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Christopher_Nolan"/>
+    <starsActor rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Christian_Bale"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Action"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Crime"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Drama"/>
+    <hasTheme rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_SocialInequality"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Tense"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Epic"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_USA"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_UK"/>
+    <rdfs:label xml:lang="uk">Темний лицар</rdfs:label>
+    <hasTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Темний лицар</hasTitle>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2008</releaseYear>
+    <durationMin rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">152</durationMin>
+    <imdbRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9.0</imdbRating>
+    <ageLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</ageLimit>
+    <isPremiumOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isPremiumOnly>
+    <rdfs:comment xml:lang="uk">Похмурий супергеройський екшн про протистояння Бетмена та анархічного лиходія Джокера, який сіє хаос на вулицях Готема і випробовує моральні принципи міста.</rdfs:comment>
+    <studio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Warner Bros.</studio>
+    <boxOfficeMln rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1006</boxOfficeMln>
+    <hasNarrativeStyle rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_DystopianNoir"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_Metropolis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Epic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood"/>
+    <rdfs:label xml:lang="uk">Епічний</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#producedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country"/>
+    <rdfs:label xml:lang="uk">вироблено в країні</rdfs:label>
+    <rdfs:comment xml:lang="uk">Фіксує країну виробництва відеоконтенту</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naa4ba6a11e1f4ed9a021e055091ddb8f">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#LoyalUser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <owl:equivalentClass rdf:nodeID="Ned8b0c0cf5ea49dc9b630f10139666ff"/>
+    <rdfs:label xml:lang="uk">Лояльний користувач</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Blade_Runner_2049">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm"/>
+    <directedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Denis_Villeneuve"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_SciFi"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Drama"/>
+    <hasTheme rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_SimulatedReality"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Atmospheric"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Philosophical"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_USA"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_Canada"/>
+    <influencedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Inception"/>
+    <rdfs:label xml:lang="uk">Той, хто біжить по лезу 2049</rdfs:label>
+    <hasTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Той, хто біжить по лезу 2049</hasTitle>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2017</releaseYear>
+    <durationMin rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">164</durationMin>
+    <imdbRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.0</imdbRating>
+    <ageLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</ageLimit>
+    <isPremiumOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isPremiumOnly>
+    <rdfs:comment xml:lang="uk">Нео-нуарна антиутопія про офіцера-репліканта в Лос-Анджелесі майбутнього, який розслідує давню таємницю штучного життя, здатну зруйнувати крихкий порядок суспільства.</rdfs:comment>
+    <studio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alcon Entertainment</studio>
+    <boxOfficeMln rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">268</boxOfficeMln>
+    <hasNarrativeStyle rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_DystopianNoir"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_FuturisticWorld"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Matrix">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm"/>
+    <directedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Lana_Wachowski"/>
+    <starsActor rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Keanu_Reeves"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_SciFi"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Action"/>
+    <hasTheme rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_SimulatedReality"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Philosophical"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Tense"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_USA"/>
+    <rdfs:label xml:lang="uk">Матриця</rdfs:label>
+    <hasTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Матриця</hasTitle>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1999</releaseYear>
+    <durationMin rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">136</durationMin>
+    <imdbRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.7</imdbRating>
+    <ageLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</ageLimit>
+    <isPremiumOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isPremiumOnly>
+    <rdfs:comment xml:lang="uk">Кіберпанк-бойовик про хакера Нео, який дізнається, що навколишній світ є комп'ютерною симуляцією машин, і приєднується до повстанців заради визволення людей.</rdfs:comment>
+    <studio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Warner Bros.</studio>
+    <boxOfficeMln rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">467</boxOfficeMln>
+    <hasNarrativeStyle rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_DystopianNoir"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_FuturisticWorld"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_SurrealRealm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Inception">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm"/>
+    <directedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Christopher_Nolan"/>
+    <starsActor rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Leonardo_DiCaprio"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_SciFi"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Action"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Thriller"/>
+    <hasTheme rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_Dreams"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Tense"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Philosophical"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_USA"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_UK"/>
+    <influencedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Matrix"/>
+    <rdfs:label xml:lang="uk">Початок</rdfs:label>
+    <hasTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Початок</hasTitle>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2010</releaseYear>
+    <durationMin rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">148</durationMin>
+    <imdbRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.8</imdbRating>
+    <ageLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</ageLimit>
+    <isPremiumOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isPremiumOnly>
+    <rdfs:comment xml:lang="uk">Інтелектуальний трилер про майстра промислового шпигунства, який проникає в підсвідомість людей під час сновидінь задля викрадення та впровадження прихованих ідей.</rdfs:comment>
+    <studio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Warner Bros.</studio>
+    <boxOfficeMln rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">839</boxOfficeMln>
+    <hasNarrativeStyle rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_Nonlinear"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_Metropolis"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_SurrealRealm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#TopRatedFilm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm"/>
+    <owl:equivalentClass rdf:nodeID="N6f52b00758484e0ebf843e0e8976ebe6"/>
+    <rdfs:label xml:lang="uk">Високорейтинговий фільм</rdfs:label>
+    <rdfs:comment xml:lang="uk">Повнометражний фільм із найвищими оцінками глядачів</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Philosophical">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood"/>
+    <rdfs:label xml:lang="uk">Філософський</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#imdbRating">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <rdfs:label xml:lang="uk">рейтинг IMDb</rdfs:label>
+    <rdfs:comment xml:lang="uk">Оцінка контенту за шкалою IMDb</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#hasTheme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Content"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme"/>
+    <rdfs:label xml:lang="uk">має тему</rdfs:label>
+    <rdfs:comment xml:lang="uk">Визначає провідні теми сюжету</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nce474c6cdb234e0aaab9a9460b0169f4">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Francis_Ford_Coppola"/>
+    <rdf:rest rdf:nodeID="N8af55e1aa13c4d2b955a3b80f89acbef"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8de0b6cf1f204f618f469b00b00ff96c">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Inception"/>
+    <rdf:rest rdf:nodeID="Nf2e25ad1b55d4a28bb0313adaae90b96"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Interstellar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm"/>
+    <directedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Christopher_Nolan"/>
+    <starsActor rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Matthew_McConaughey"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_SciFi"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Drama"/>
+    <hasTheme rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_SpaceTime"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Epic"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Philosophical"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_USA"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_UK"/>
+    <rdfs:label xml:lang="uk">Інтерстеллар</rdfs:label>
+    <hasTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Інтерстеллар</hasTitle>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2014</releaseYear>
+    <durationMin rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">169</durationMin>
+    <imdbRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.7</imdbRating>
+    <ageLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</ageLimit>
+    <isPremiumOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isPremiumOnly>
+    <rdfs:comment xml:lang="uk">Науково-фантастична епопея про колишнього пілота НАСА, який вирушає крізь космічну червоточину до далеких галактик, щоб урятувати людство і повернутися до доньки.</rdfs:comment>
+    <studio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Warner Bros.</studio>
+    <boxOfficeMln rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">731</boxOfficeMln>
+    <hasNarrativeStyle rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_Nonlinear"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_FuturisticWorld"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#hasNarrativeStyle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#NarrativeStyle"/>
+    <rdfs:label xml:lang="uk">стиль оповіді</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Green_Mile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm"/>
+    <directedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Frank_Darabont"/>
+    <starsActor rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Tim_Robbins"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Drama"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Crime"/>
+    <hasTheme rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_SocialInequality"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Atmospheric"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Philosophical"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_USA"/>
+    <rdfs:label xml:lang="uk">Зелена миля</rdfs:label>
+    <hasTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Зелена миля</hasTitle>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1999</releaseYear>
+    <durationMin rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">189</durationMin>
+    <imdbRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.6</imdbRating>
+    <ageLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</ageLimit>
+    <isPremiumOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isPremiumOnly>
+    <rdfs:comment xml:lang="uk">Зворушлива тюремна драма часів Великої депресії про наглядача камери смертників і загадкового велетня з надприродним даром зцілення, несправедливо засудженого за злочин.</rdfs:comment>
+    <studio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Castle Rock Entertainment</studio>
+    <boxOfficeMln rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">287</boxOfficeMln>
+    <hasNarrativeStyle rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_ClassicEpic"/>
+    <hasNarrativeStyle rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_MagicalRealism"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_IsolatedSpace"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd607b363c9264dcf96941059861e11c6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#releaseYear"/>
+    <owl:someValuesFrom rdf:nodeID="Nbee41b7f657748f2aa4f001469ec8881"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N55ff2c7ab6ed4a8c83d49b7231f82fa9">
+    <rdf:first rdf:nodeID="N5ab435193bf442e8b4f230af75b0bcd8"/>
+    <rdf:rest rdf:nodeID="N4aa2e8a9de834b7baefb197ab1c3a022"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:subClassOf rdf:nodeID="Nc8d34601c5b54143835b24999b139755"/>
+    <rdfs:subClassOf rdf:nodeID="N5441258a18c642c1ad5b55cf46ea2077"/>
+    <owl:disjointWith rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#AnimatedFilm"/>
+    <owl:disjointWith rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Series"/>
+    <owl:disjointWith rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Documentary"/>
+    <rdfs:label xml:lang="uk">Повнометражний фільм</rdfs:label>
+    <rdfs:comment xml:lang="uk">Ігровий повнометражний кінофільм</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf18a043d8ea445fba17ca7534ce433df">
+    <rdf:first rdf:nodeID="N0bd4186cfc3146beb5580fb808ccbd03"/>
+    <rdf:rest rdf:nodeID="Ne106ff82059a494b9270fcedea3e0f26"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Parasite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm"/>
+    <directedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Bong_Joon_Ho"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Thriller"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Drama"/>
+    <hasTheme rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_SocialInequality"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Tense"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Atmospheric"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_SouthKorea"/>
+    <rdfs:label xml:lang="uk">Паразити</rdfs:label>
+    <hasTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Паразити</hasTitle>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2019</releaseYear>
+    <durationMin rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">132</durationMin>
+    <imdbRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.5</imdbRating>
+    <ageLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</ageLimit>
+    <isPremiumOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isPremiumOnly>
+    <rdfs:comment xml:lang="uk">Гостра соціальна сатира з Південної Кореї про бідну родину, яка хитрістю влаштовується працювати в розкішний маєток заможного бізнесмена, призводячи до трагедії.</rdfs:comment>
+    <studio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CJ Entertainment</studio>
+    <boxOfficeMln rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">258</boxOfficeMln>
+    <hasNarrativeStyle rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_SocialSatire"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_Metropolis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Truman_Show">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm"/>
+    <directedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Peter_Weir"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Drama"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_SciFi"/>
+    <hasTheme rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_SimulatedReality"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Philosophical"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_USA"/>
+    <rdfs:label xml:lang="uk">Шоу Трумена</rdfs:label>
+    <hasTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Шоу Трумена</hasTitle>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1998</releaseYear>
+    <durationMin rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">103</durationMin>
+    <imdbRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.2</imdbRating>
+    <ageLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</ageLimit>
+    <isPremiumOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isPremiumOnly>
+    <rdfs:comment xml:lang="uk">Трагікомедія про добродушного страхового агента, який усе життя живе всередині гігантського телевізійного павільйону під цілодобовим наглядом камер, не підозрюючи про обман.</rdfs:comment>
+    <studio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paramount Pictures</studio>
+    <boxOfficeMln rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">264</boxOfficeMln>
+    <hasNarrativeStyle rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_SocialSatire"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_IsolatedSpace"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Spirited_Away">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#AnimatedFilm"/>
+    <directedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Hayao_Miyazaki"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Animation"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Drama"/>
+    <hasTheme rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_ComingOfAge"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Atmospheric"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Philosophical"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_Japan"/>
+    <rdfs:label xml:lang="uk">Віднесені привидами</rdfs:label>
+    <hasTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Віднесені привидами</hasTitle>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2001</releaseYear>
+    <durationMin rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">125</durationMin>
+    <imdbRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.6</imdbRating>
+    <ageLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</ageLimit>
+    <isPremiumOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isPremiumOnly>
+    <rdfs:comment xml:lang="uk">Чарівне японське аніме про десятирічну дівчинку Тіхіро, яка потрапляє до загадкового світу духів і шукає спосіб зняти закляття зі своїх батьків.</rdfs:comment>
+    <studio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Studio Ghibli</studio>
+    <boxOfficeMln rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">395</boxOfficeMln>
+    <hasNarrativeStyle rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_MagicalRealism"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_SurrealRealm"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_USA">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country"/>
+    <rdfs:label xml:lang="uk">США</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Al_Pacino">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Actor"/>
+    <rdfs:label xml:lang="uk">Аль Пачіно</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Аль Пачіно</fullName>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Content">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:disjointWith rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Person"/>
+    <rdfs:label xml:lang="uk">Контент</rdfs:label>
+    <rdfs:comment xml:lang="uk">Будь-яка одиниця медіаконтенту на стрімінговій платформі</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Action">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre"/>
+    <rdfs:label xml:lang="uk">Бойовик</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4d63940fc6c544838374b499d1e1f9c9">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdf:rest rdf:nodeID="N705d61e2ab8c425dbb0183f10d8e5dcd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#hasSession">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <owl:inverseOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#sessionUser"/>
+    <rdfs:label xml:lang="uk">має сеанс перегляду</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N77aec142d11f46a5a3a74aa8925e423b">
+    <rdf:first rdf:nodeID="N503053a193644caf9edb3071cffe3ea1"/>
+    <rdf:rest rdf:nodeID="N42c4d412658f48dbba12babb206af845"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#sessionUser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <owl:inverseOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#hasSession"/>
+    <rdfs:label xml:lang="uk">користувач сеансу</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#collaboratedWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Creator"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Creator"/>
+    <rdfs:label xml:lang="uk">співпрацював із</rdfs:label>
+    <rdfs:comment xml:lang="uk">Симетричне відношення творчої співпраці між творцями</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#accessedContent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <owl:propertyChainAxiom rdf:nodeID="N8c269849cd8e4ed9a1f5a325d957b21e"/>
+    <rdfs:label xml:lang="uk">отримав доступ до контенту</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Actor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Creator"/>
+    <rdfs:label xml:lang="uk">Актор</rdfs:label>
+    <rdfs:comment xml:lang="uk">Виконавець ролі у відеоконтенті</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd2f1b0f04ff041b0a3b7040cbce36693">
+    <rdf:first rdf:nodeID="Ncdc09e98bad34a669e230e5fcccf4df6"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb2d97a6c62a5456f9798539f04c4f3ce">
+    <rdf:first rdf:nodeID="N75b737e5d61b4ca19196a7df3cf40cd5"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Quentin_Tarantino">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <rdfs:label xml:lang="uk">Квентін Тарантіно</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Квентін Тарантіно</fullName>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q3772"/>
+    <birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1963</birthYear>
+    <citizenship>Сполучені Штати Америки</citizenship>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Denis_Villeneuve">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <rdfs:label xml:lang="uk">Дені Вільньов</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Дені Вільньов</fullName>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q548823"/>
+    <birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1967</birthYear>
+    <citizenship>Канада</citizenship>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_SocialSatire">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#NarrativeStyle"/>
+    <rdfs:label xml:lang="uk">соціальна сатира</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#fullName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Person"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="uk">повне ім'я</rdfs:label>
+    <rdfs:comment xml:lang="uk">Повне ім'я особи</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N87f280e9e30144ff965082fc682df88e">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="Nb2d97a6c62a5456f9798539f04c4f3ce"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#ageLimit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Content"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="uk">віковий ценз</rdfs:label>
+    <rdfs:comment xml:lang="uk">Мінімальний рекомендований вік глядача</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="uk">Онтологія стрімінгової платформи фільмів (v3)</rdfs:label>
+    <rdfs:comment xml:lang="uk">Формалізована OWL 2 DL онтологія для теми № 4: обмеження, означені та несумісні класи, характеристики властивостей (Лаб. 3).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0190beac46274e139f8a27fe92a2327a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#hasGenre"/>
+    <owl:onClass rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Taras">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#MinorUser"/>
+    <prefersGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_SciFi"/>
+    <prefersGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Animation"/>
+    <watchedContent rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Matrix"/>
+    <rdfs:label xml:lang="uk">Тарас Мельник</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Тарас Мельник</fullName>
+    <userAge rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</userAge>
+    <watchedCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</watchedCount>
+    <activeStreams rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</activeStreams>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#AnimatedFilm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:label xml:lang="uk">Анімаційний фільм</rdfs:label>
+    <rdfs:comment xml:lang="uk">Повнометражний мультфільм або аніме</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="uk">Тема</rdfs:label>
+    <rdfs:comment xml:lang="uk">Ключова сюжетна або філософська ідея твору</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7438480a737840f6b66741a502dec7a6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#releaseYear"/>
+    <owl:someValuesFrom rdf:nodeID="N87f280e9e30144ff965082fc682df88e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N286df017c3c34edd9b71604ede96008f">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="N9a9d8796d1644f98923cb3be260d0674"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Drama">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre"/>
+    <rdfs:label xml:lang="uk">Драма</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#CompletedSession">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <rdfs:label xml:lang="uk">Завершений перегляд</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N42c4d412658f48dbba12babb206af845">
+    <rdf:first rdf:nodeID="N111e5a78adc541b98f99e86432fa1ac5"/>
+    <rdf:rest rdf:nodeID="N6ed4680d9c9142e6ac2f5536d3976d53"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Documentary">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:label xml:lang="uk">Документальний фільм</rdfs:label>
+    <rdfs:comment xml:lang="uk">Неігрове документальне кіно</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_SpaceTime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme"/>
+    <rdfs:label xml:lang="uk">Космос і час</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Francis_Ford_Coppola">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <rdfs:label xml:lang="uk">Френсіс Форд Коппола</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Френсіс Форд Коппола</fullName>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q56094"/>
+    <birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1939</birthYear>
+    <citizenship>Сполучені Штати Америки</citizenship>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="uk">Сеанс перегляду</rdfs:label>
+    <rdfs:comment xml:lang="uk">Проміжний клас-подія, що пов'язує користувача та відеоконтент</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Animation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre"/>
+    <rdfs:label xml:lang="uk">Анімація</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5441258a18c642c1ad5b55cf46ea2077">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#producedIn"/>
+    <owl:someValuesFrom rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#hasGenre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Content"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre"/>
+    <rdfs:label xml:lang="uk">має жанр</rdfs:label>
+    <rdfs:comment xml:lang="uk">Визначає жанрову належність контенту</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Christian_Bale">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Actor"/>
+    <rdfs:label xml:lang="uk">Крістіан Бейл</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Крістіан Бейл</fullName>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb7b57e9ee1bd4986890ecdbd5dee3d3a">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Lana_Wachowski"/>
+    <rdf:rest rdf:nodeID="N7078f274bcdd4a9faf8032fbf7244001"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#NarrativeStyle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="uk">Стиль оповіді</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Maria">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FreeUser"/>
+    <prefersGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Thriller"/>
+    <prefersGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Crime"/>
+    <watchedContent rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Dark_Knight"/>
+    <rdfs:label xml:lang="uk">Марія Савченко</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Марія Савченко</fullName>
+    <userAge rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</userAge>
+    <watchedCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</watchedCount>
+    <activeStreams rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</activeStreams>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Arrival">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm"/>
+    <directedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Denis_Villeneuve"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_SciFi"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Drama"/>
+    <hasTheme rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_SpaceTime"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Philosophical"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Atmospheric"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_USA"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_Canada"/>
+    <rdfs:label xml:lang="uk">Прибуття</rdfs:label>
+    <hasTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Прибуття</hasTitle>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2016</releaseYear>
+    <durationMin rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">116</durationMin>
+    <imdbRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7.9</imdbRating>
+    <ageLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</ageLimit>
+    <isPremiumOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isPremiumOnly>
+    <rdfs:comment xml:lang="uk">Камерна фантастична драма про лінгвістку, яку військові залучають до розшифрування мови прибульців після появи таємничих інопланетних кораблів над Землею.</rdfs:comment>
+    <studio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paramount Pictures</studio>
+    <boxOfficeMln rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">203</boxOfficeMln>
+    <hasNarrativeStyle rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_Nonlinear"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_IsolatedSpace"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N75d03de95fc44f9683f07090c1b513b2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#directedBy"/>
+    <owl:onClass rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_ClassicEpic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#NarrativeStyle"/>
+    <rdfs:label xml:lang="uk">класична драматична сага</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N090e8df17f1a4189966e646d0fd412b8">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.5</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#ClassicFilm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm"/>
+    <owl:equivalentClass rdf:nodeID="N8d3a5b8664e44e3da8a06c50e52edd40"/>
+    <rdfs:label xml:lang="uk">Класичний фільм</rdfs:label>
+    <rdfs:comment xml:lang="uk">Визнаний класичний кінофільм минулих десятиліть</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Pulp_Fiction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#ClassicFilm"/>
+    <directedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Quentin_Tarantino"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Crime"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Drama"/>
+    <hasTheme rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_FamilyHonor"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Tense"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_USA"/>
+    <rdfs:label xml:lang="uk">Кримінальне чтиво</rdfs:label>
+    <hasTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Кримінальне чтиво</hasTitle>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1994</releaseYear>
+    <durationMin rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">154</durationMin>
+    <imdbRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.9</imdbRating>
+    <ageLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</ageLimit>
+    <isPremiumOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isPremiumOnly>
+    <rdfs:comment xml:lang="uk">Культова чорна комедія з нелінійним сюжетом, що переплітає історії двох найманих убивць, старіючого боксера та дружини кримінального боса в Лос-Анджелесі.</rdfs:comment>
+    <studio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Miramax</studio>
+    <boxOfficeMln rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">214</boxOfficeMln>
+    <hasNarrativeStyle rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_Nonlinear"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_Metropolis"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb7f2fa4a01c247c593044a7413b3e7a1">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Christopher_Nolan"/>
+    <rdf:rest rdf:nodeID="Nb7b57e9ee1bd4986890ecdbd5dee3d3a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Session_4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <sessionUser rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Maria"/>
+    <sessionContent rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Godfather"/>
+    <watchedMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">175</watchedMinutes>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Session_5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <sessionUser rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Ivan"/>
+    <sessionContent rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Parasite"/>
+    <watchedMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</watchedMinutes>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne676e9c4afff4a57865ff2d8c30dae25">
+    <rdf:first rdf:nodeID="Nbcba227aaad94bc899543b6429a3e2d2"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndeac58d0658540aba989519a6f9db098">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="Ne47045c4380d488fa2d47cc92648e026"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Hayao_Miyazaki">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <rdfs:label xml:lang="uk">Хаяо Міядзакі</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Хаяо Міядзакі</fullName>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q55400"/>
+    <birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1941</birthYear>
+    <citizenship>Японія</citizenship>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na0f3d1cfe886421c902671a077a87b66">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Blade_Runner_2049"/>
+    <rdf:rest rdf:nodeID="Nfc5c3140a9214f4fb779e994744313df"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#userAge">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="uk">вік користувача</rdfs:label>
+    <rdfs:comment xml:lang="uk">Вік користувача у роках</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#watchedCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="uk">кількість переглядів</rdfs:label>
+    <rdfs:comment xml:lang="uk">Загальна кількість переглянутих творів</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N87d3771bb2154fb290ed5b5acab6d48c">
+    <rdf:first rdf:nodeID="N42d52446d1de402ea60af31366ff176e"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N89e1f228a3f3452eac2bbc4af79eb6ae">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Hayao_Miyazaki"/>
+    <rdf:rest rdf:nodeID="N6bf290e8c32a4afea04ee1a58ba1725f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Session_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <sessionUser rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Taras"/>
+    <sessionContent rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Matrix"/>
+    <watchedMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">136</watchedMinutes>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Series">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:label xml:lang="uk">Серіал</rdfs:label>
+    <rdfs:comment xml:lang="uk">Багатосерійний відеопроєкт</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="uk">Жанр</rdfs:label>
+    <rdfs:comment xml:lang="uk">Тематико-стилістична категорія контенту</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_DystopianNoir">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#NarrativeStyle"/>
+    <rdfs:label xml:lang="uk">антиутопія та нео-нуар</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#ClassicViewer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdfs:label xml:lang="uk">Поціновувач класики</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb823028f45d9460ea79b2b84a293d869">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N77aec142d11f46a5a3a74aa8925e423b"/>
+    <swrl:head rdf:nodeID="N25807d3342544d49a6b52a34d7b09dc6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc8673bc828c6451badea603a7d4dc030">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#watchedCount"/>
+    <owl:someValuesFrom rdf:nodeID="N286df017c3c34edd9b71604ede96008f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Peter_Weir">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <rdfs:label xml:lang="uk">Пітер Вір</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Пітер Вір</fullName>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q55424"/>
+    <birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1944</birthYear>
+    <citizenship>Австралія</citizenship>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#FreeUser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <owl:disjointWith rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#PremiumUser"/>
+    <rdfs:label xml:lang="uk">Безкоштовний користувач</rdfs:label>
+    <rdfs:comment xml:lang="uk">Користувач із базовим безкоштовним тарифом</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndc004cfa0c8245a288b8a0dc3d2615cd">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#PremiumContentRequester"/>
+    <swrl:argument1 rdf:resource="urn:swrl#u"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5f161c4dc67d4ac5850f5719b67fb994">
+    <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</xsd:maxExclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#releaseYear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="uk">рік випуску</rdfs:label>
+    <rdfs:comment xml:lang="uk">Рік прем'єри відеоконтенту</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2fc29e93e1bd4a9d8a5ab9ef73abd6b7">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood"/>
+    <rdf:rest rdf:nodeID="Naa4ba6a11e1f4ed9a021e055091ddb8f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf855e9bbb6d14017b2fe4610a00b0435">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#sessionUser"/>
+    <swrl:argument1 rdf:resource="urn:swrl#s"/>
+    <swrl:argument2 rdf:resource="urn:swrl#u"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N347bcefeaeb4490fbc9919559074f3a2">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <rdf:rest rdf:nodeID="N64f584d770f040a4bf583ec4a2b89cd4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#directed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <owl:inverseOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#directedBy"/>
+    <rdfs:label xml:lang="uk">зняв фільм</rdfs:label>
+    <rdfs:comment xml:lang="uk">Обернена властивість до directedBy</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Crime">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre"/>
+    <rdfs:label xml:lang="uk">Кримінал</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne1d41f2f4b1440e4aee4f2cac7a0cf56">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Godfather"/>
+    <rdf:rest rdf:nodeID="Nac1ba6eb5c3f454794ced3d200c1b0c8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#birthYear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="uk">рік народження</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#citizenship">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="uk">громадянство</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfe80222a3d31474ca427ba2bc0a4fb18">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#PremiumFilm"/>
+    <swrl:argument1 rdf:resource="urn:swrl#f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6545ec25941c4c44a77a30979ca1546d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="Nb7f2fa4a01c247c593044a7413b3e7a1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N080ff61130ec4f1f860445426cf243cf">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N74a2a446534840b584e8015608aff247"/>
+    <swrl:head rdf:nodeID="N02e66f6834d94afea2c9dec48784e9f7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Country">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="uk">Країна</rdfs:label>
+    <rdfs:comment xml:lang="uk">Країна виробництва контенту</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Godfather">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#ClassicFilm"/>
+    <directedBy rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Francis_Ford_Coppola"/>
+    <starsActor rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Al_Pacino"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Crime"/>
+    <hasGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Drama"/>
+    <hasTheme rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_FamilyHonor"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Epic"/>
+    <hasMood rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Tense"/>
+    <producedIn rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_USA"/>
+    <rdfs:label xml:lang="uk">Хрещений батько</rdfs:label>
+    <hasTitle rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Хрещений батько</hasTitle>
+    <releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1972</releaseYear>
+    <durationMin rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">175</durationMin>
+    <imdbRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9.2</imdbRating>
+    <ageLimit rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</ageLimit>
+    <isPremiumOnly rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isPremiumOnly>
+    <rdfs:comment xml:lang="uk">Монументальна гангстерська сага про могутній італо-американський мафіозний клан Корлеоне, боротьбу за вплив у Нью-Йорку та передачу родинної влади молодшому синові.</rdfs:comment>
+    <studio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paramount Pictures</studio>
+    <boxOfficeMln rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">250</boxOfficeMln>
+    <hasNarrativeStyle rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_ClassicEpic"/>
+    <hasSetting rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_Metropolis"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="uk">Середовище дії</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#User">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Person"/>
+    <rdfs:subClassOf rdf:nodeID="N1d0eede2bb264293aabf71960de15395"/>
+    <rdfs:label xml:lang="uk">Користувач</rdfs:label>
+    <rdfs:comment xml:lang="uk">Зареєстрований глядач стрімінгового сервісу</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5a328faec63f4165a02ac99f5c3754b5">
+    <rdf:first rdf:nodeID="Nf391557649c747769804b3f2fdf8b62c"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N40dab78a14a742fdaa8175d0731f0924">
+    <rdf:first rdf:nodeID="N7438480a737840f6b66741a502dec7a6"/>
+    <rdf:rest rdf:nodeID="Nb943707c79e748d3bc4fc061b94e191c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9d2589507e0341348b470b839785fd76">
+    <rdf:first rdf:nodeID="N88c232d119b04ab7a0013e93f409b32a"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#MinorUser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdfs:subClassOf rdf:nodeID="N1c54adfd6cc8434d88aef453074f17eb"/>
+    <rdfs:label xml:lang="uk">Неповнолітній користувач</rdfs:label>
+    <rdfs:comment xml:lang="uk">Користувач віком до 18 років із віковим фільтром</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_Japan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country"/>
+    <rdfs:label xml:lang="uk">Японія</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_FuturisticWorld">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting"/>
+    <rdfs:label xml:lang="uk">світ майбутнього</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb4c92c9af7fd436f9563c9712bc0ee2f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#hasGenre"/>
+    <swrl:argument1 rdf:resource="urn:swrl#f"/>
+    <swrl:argument2 rdf:resource="urn:swrl#g"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8c269849cd8e4ed9a1f5a325d957b21e">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#hasSession"/>
+    <rdf:rest rdf:nodeID="N0e36096c168a4e05809ff95f69744cb6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="uk">Особа</rdfs:label>
+    <rdfs:comment xml:lang="uk">Будь-яка фізична особа в системі (творець або користувач)</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_MagicalRealism">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#NarrativeStyle"/>
+    <rdfs:label xml:lang="uk">магічний реалізм</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Matthew_McConaughey">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Actor"/>
+    <rdfs:label xml:lang="uk">Меттью Макконагі</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Меттью Макконагі</fullName>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6ed4680d9c9142e6ac2f5536d3976d53">
+    <rdf:first rdf:nodeID="N2c4d66b0145c46a1bd53d6d53ffe2fd3"/>
+    <rdf:rest rdf:nodeID="N4dbf94e622bd4e1ebe0a249add79bae6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nac1ba6eb5c3f454794ced3d200c1b0c8">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Pulp_Fiction"/>
+    <rdf:rest rdf:nodeID="Nfd996e9c13484214ad0e607c8fdcf7d9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Style_Nonlinear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#NarrativeStyle"/>
+    <rdfs:label xml:lang="uk">нелінійна оповідь</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#influencedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:label xml:lang="uk">натхненний твором</rdfs:label>
+    <rdfs:comment xml:lang="uk">Транзитивний ідейно-стилістичний вплив ранішого твору на пізніший</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Director">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Creator"/>
+    <rdfs:label xml:lang="uk">Режисер</rdfs:label>
+    <rdfs:comment xml:lang="uk">Постановник фільму або серіалу</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Bong_Joon_Ho">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <rdfs:label xml:lang="uk">Пон Джун Хо</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Пон Джун Хо</fullName>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q495980"/>
+    <birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1969</birthYear>
+    <citizenship>Південна Корея</citizenship>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#watchedMinutes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="uk">переглянуто хвилин</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N503053a193644caf9edb3071cffe3ea1">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <swrl:argument1 rdf:resource="urn:swrl#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9348f3ba5d9544d490b106eef05ce77e">
+    <rdf:first rdf:nodeID="Nf855e9bbb6d14017b2fe4610a00b0435"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N92bb03002edf4d959369baf4f00db046">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Truman_Show"/>
+    <rdf:rest rdf:nodeID="N384470073e77460aa323a73f42ab5270"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Dmytro">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FreeUser"/>
+    <rdfs:label xml:lang="uk">Дмитро Коваленко</rdfs:label>
+    <fullName>Дмитро Коваленко</fullName>
+    <userAge rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</userAge>
+    <watchedCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</watchedCount>
+    <activeStreams rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</activeStreams>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Christopher_Nolan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <collaboratedWith rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Leonardo_DiCaprio"/>
+    <collaboratedWith rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Matthew_McConaughey"/>
+    <collaboratedWith rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Christian_Bale"/>
+    <rdfs:label xml:lang="uk">Крістофер Нолан</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Крістофер Нолан</fullName>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q25191"/>
+    <birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1970</birthYear>
+    <citizenship>Сполучене Королівство</citizenship>
+    <citizenship>Сполучені Штати Америки</citizenship>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N93a9fe0b93a4454c9a50335b62ef44bd">
+    <rdf:first rdf:nodeID="N5f161c4dc67d4ac5850f5719b67fb994"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc1c1cbbd4cac45e8a4328505931702e0">
+    <rdf:first rdf:nodeID="N8f12b87f9152401d9338d029bd5f760f"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Frank_Darabont">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <rdfs:label xml:lang="uk">Френк Дарабонт</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Френк Дарабонт</fullName>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q295445"/>
+    <birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1959</birthYear>
+    <citizenship>Сполучені Штати Америки</citizenship>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N22464dffe3a4431a948942f89165c3b1">
+    <rdf:first rdf:nodeID="Ne25e2fc2c3824cf3aea5c7418bdc7717"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Lana_Wachowski">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <rdfs:label xml:lang="uk">Лана Вачовські</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Лана Вачовські</fullName>
+    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q9545711"/>
+    <birthYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1965</birthYear>
+    <citizenship>Сполучені Штати Америки</citizenship>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#AgePolicyViolator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdfs:label xml:lang="uk">Порушник вікового обмеження</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Thriller">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre"/>
+    <rdfs:label xml:lang="uk">Трилер</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Content"/>
+    <rdfs:subClassOf rdf:nodeID="N75d03de95fc44f9683f07090c1b513b2"/>
+    <rdfs:subClassOf rdf:nodeID="N0190beac46274e139f8a27fe92a2327a"/>
+    <rdfs:subClassOf rdf:nodeID="Nd607b363c9264dcf96941059861e11c6"/>
+    <rdfs:label xml:lang="uk">Відеоконтент</rdfs:label>
+    <rdfs:comment xml:lang="uk">Аудіовізуальний контент каталогу платформи</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N88c232d119b04ab7a0013e93f409b32a">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#prefersGenre"/>
+    <swrl:argument1 rdf:resource="urn:swrl#u"/>
+    <swrl:argument2 rdf:resource="urn:swrl#g"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#isPremiumOnly">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Content"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:label xml:lang="uk">лише для преміум</rdfs:label>
+    <rdfs:comment xml:lang="uk">Ознака платного преміум-доступу</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#activeStreams">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="uk">активних потоків</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N74a2a446534840b584e8015608aff247">
+    <rdf:first rdf:nodeID="Nf27e936333a444d99b0ab29cec0dc7d0"/>
+    <rdf:rest rdf:nodeID="N9348f3ba5d9544d490b106eef05ce77e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#hasMood">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Content"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood"/>
+    <rdfs:label xml:lang="uk">має настрій</rdfs:label>
+    <rdfs:comment xml:lang="uk">Передає емоційний настрій контенту</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Ivan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FreeUser"/>
+    <prefersGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Thriller"/>
+    <rdfs:label xml:lang="uk">Іван Бондаренко</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Іван Бондаренко</fullName>
+    <userAge rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">22</userAge>
+    <watchedCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</watchedCount>
+    <activeStreams rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</activeStreams>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_Metropolis">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting"/>
+    <rdfs:label xml:lang="uk">сучасний мегаполіс</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N65da9261b0384468ad5cb51247db0ef4">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="Nac3722b34ae540f99544b289521fd84a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl#f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8f12b87f9152401d9338d029bd5f760f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#imdbRating"/>
+    <owl:someValuesFrom rdf:nodeID="N6e067b3ef27e4e48bb79298c8fdbb81d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne106ff82059a494b9270fcedea3e0f26">
+    <rdf:first rdf:nodeID="N448a3a5173a94626bd1aa9dc4d991959"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N52a645991c5b4d53ab9115f54911c454">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#prefersGenre">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre"/>
+    <rdfs:label xml:lang="uk">віддає перевагу жанру</rdfs:label>
+    <rdfs:comment xml:lang="uk">Описує улюблені жанри користувача</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbee41b7f657748f2aa4f001469ec8881">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="Nd41cb0ee5aaa4fe0a6a77d4c78d76c43"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7078f274bcdd4a9faf8032fbf7244001">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Denis_Villeneuve"/>
+    <rdf:rest rdf:nodeID="Nce474c6cdb234e0aaab9a9460b0169f4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5ab435193bf442e8b4f230af75b0bcd8">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#watchedContent"/>
+    <swrl:argument1 rdf:resource="urn:swrl#u"/>
+    <swrl:argument2 rdf:resource="urn:swrl#f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na3abb48668b740429658c4246bfc22da">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#AgePolicyViolator"/>
+    <swrl:argument1 rdf:resource="urn:swrl#u"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#PremiumUser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdfs:label xml:lang="uk">Преміум-користувач</rdfs:label>
+    <rdfs:comment xml:lang="uk">Користувач із платною підпискою без обмежень каталогу</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_Dreams">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme"/>
+    <rdfs:label xml:lang="uk">Свідомість і сни</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#PremiumFilm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <owl:equivalentClass rdf:nodeID="N371eaaf01d8c4ace975fdfd96000ca8e"/>
+    <rdfs:label xml:lang="uk">Преміум-фільм</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2c4d66b0145c46a1bd53d6d53ffe2fd3">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#sessionContent"/>
+    <swrl:argument1 rdf:resource="urn:swrl#s"/>
+    <swrl:argument2 rdf:resource="urn:swrl#f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_IsolatedSpace">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting"/>
+    <rdfs:label xml:lang="uk">замкнений простір</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0bd4186cfc3146beb5580fb808ccbd03">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#sessionContent"/>
+    <swrl:argument1 rdf:resource="urn:swrl#s"/>
+    <swrl:argument2 rdf:resource="urn:swrl#f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="uk">Настрій</rdfs:label>
+    <rdfs:comment xml:lang="uk">Емоційна тональність перегляду</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#hasTitle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Content"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label xml:lang="uk">назва</rdfs:label>
+    <rdfs:comment xml:lang="uk">Офіційна назва контенту українською мовою</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#directedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Director"/>
+    <rdfs:label xml:lang="uk">знято режисером</rdfs:label>
+    <rdfs:comment xml:lang="uk">Вказує основного режисера відеоконтенту</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Session_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <sessionUser rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Olena"/>
+    <sessionContent rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Inception"/>
+    <watchedMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">148</watchedMinutes>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8d3a5b8664e44e3da8a06c50e52edd40">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N4226bbf39d454e8b93d0a802c461545a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#starsActor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Actor"/>
+    <rdfs:label xml:lang="uk">у ролях</rdfs:label>
+    <rdfs:comment xml:lang="uk">Зв'язує відеоконтент із ключовим актором</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N586e687d294c4b3194c8f93367e5e213">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1895</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#boxOfficeMln">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfd996e9c13484214ad0e607c8fdcf7d9">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Parasite"/>
+    <rdf:rest rdf:nodeID="N818df704be67426cb11f9eb4a34bb99b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#PremiumContentRequester">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdfs:label xml:lang="uk">Запитувач преміум-контенту</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N553180620ebe40e5bbbbe1cb3ff07554">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="N93a9fe0b93a4454c9a50335b62ef44bd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb943707c79e748d3bc4fc061b94e191c">
+    <rdf:first rdf:nodeID="Nee5d5c249d63487c9312536e052159dd"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N371eaaf01d8c4ace975fdfd96000ca8e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N3d964a3fc83247f19bf7021677ef6bbc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_SimulatedReality">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme"/>
+    <rdfs:label xml:lang="uk">Симульована реальність</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8e36caa234de45efbb7dc15801219a63">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm"/>
+    <rdf:rest rdf:nodeID="Nc1c1cbbd4cac45e8a4328505931702e0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1c54adfd6cc8434d88aef453074f17eb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#userAge"/>
+    <owl:allValuesFrom rdf:nodeID="N553180620ebe40e5bbbbe1cb3ff07554"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#watchedContent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:label xml:lang="uk">переглянув контент</rdfs:label>
+    <rdfs:comment xml:lang="uk">Фіксує історію переглядів користувача</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Session_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <sessionUser rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Taras"/>
+    <sessionContent rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Blade_Runner_2049"/>
+    <watchedMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</watchedMinutes>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc8d34601c5b54143835b24999b139755">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#durationMin"/>
+    <owl:someValuesFrom rdf:nodeID="Nb9f0ba74b2ba42ac84ba1a4c93313c3c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Olena">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#PremiumUser"/>
+    <prefersGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_SciFi"/>
+    <prefersGenre rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_Drama"/>
+    <watchedContent rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Interstellar"/>
+    <rdfs:label xml:lang="uk">Олена Ковальчук</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Олена Ковальчук</fullName>
+    <userAge rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">26</userAge>
+    <watchedCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">65</watchedCount>
+    <activeStreams rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</activeStreams>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N397d29069e2d4941a33278a9ad52befe">
+    <rdf:first rdf:nodeID="N090e8df17f1a4189966e646d0fd412b8"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6fd3d55ef3de46eca014005f55f96d1c">
+    <rdf:first rdf:nodeID="N9f290851eed24317bc7805b0b4e9aef4"/>
+    <rdf:rest rdf:nodeID="Ne4f6c14b20a64f2ab951cbbeda9e2c9a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#hasSetting">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting"/>
+    <rdfs:label xml:lang="uk">середовище дії</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#durationMin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:label xml:lang="uk">тривалість (хв)</rdfs:label>
+    <rdfs:comment xml:lang="uk">Тривалість відеоконтенту у хвилинах</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf2e25ad1b55d4a28bb0313adaae90b96">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Matrix"/>
+    <rdf:rest rdf:nodeID="Na0f3d1cfe886421c902671a077a87b66"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Atmospheric">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood"/>
+    <rdfs:label xml:lang="uk">Атмосферний</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9a9d8796d1644f98923cb3be260d0674">
+    <rdf:first rdf:nodeID="N52a645991c5b4d53ab9115f54911c454"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N61dd66abab684890a3d76ee688e6732b">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <owl:withRestrictions rdf:nodeID="Nd2f1b0f04ff041b0a3b7040cbce36693"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N696712e97d594260acd5aaed07ed49a9">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Content"/>
+    <rdf:rest rdf:nodeID="N3ec7d701e56a4fa4a16b6fb9ed26831f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nac3722b34ae540f99544b289521fd84a">
+    <rdf:first rdf:nodeID="N1362a0f0926a45d180173961775bc0e9"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N25807d3342544d49a6b52a34d7b09dc6">
+    <rdf:first rdf:nodeID="Ndc004cfa0c8245a288b8a0dc3d2615cd"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#sessionContent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <rdfs:range rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdfs:label xml:lang="uk">контент сеансу</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#AgeViolationSession">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <rdfs:label xml:lang="uk">Сеанс із порушенням вікового цензу</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N448a3a5173a94626bd1aa9dc4d991959">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#ClassicFilm"/>
+    <swrl:argument1 rdf:resource="urn:swrl#f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nee5d5c249d63487c9312536e052159dd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#imdbRating"/>
+    <owl:someValuesFrom rdf:nodeID="N61dd66abab684890a3d76ee688e6732b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6bf290e8c32a4afea04ee1a58ba1725f">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Peter_Weir"/>
+    <rdf:rest rdf:nodeID="N79d3e8594878487685adcf457b292233"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N79d3e8594878487685adcf457b292233">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Frank_Darabont"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd41cb0ee5aaa4fe0a6a77d4c78d76c43">
+    <rdf:first rdf:nodeID="N586e687d294c4b3194c8f93367e5e213"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9564efcfda82417fb2673744f9b369bd">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Olena"/>
+    <rdf:rest rdf:nodeID="Nffc33ebdfff541a79aefa672d5f3d44b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Keanu_Reeves">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Actor"/>
+    <rdfs:label xml:lang="uk">Кіану Рівз</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Кіану Рівз</fullName>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2a37ef6563ab4823ad1dfaf82c25488f">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N6fd3d55ef3de46eca014005f55f96d1c"/>
+    <swrl:head rdf:nodeID="N5a328faec63f4165a02ac99f5c3754b5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3a713f8781044bd587c4f7f4b96a5dfd">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Ivan"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_FamilyHonor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme"/>
+    <rdfs:label xml:lang="uk">Сім'я і влада</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#studio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbcba227aaad94bc899543b6429a3e2d2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#isPremiumOnly"/>
+    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_SocialInequality">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme"/>
+    <rdfs:label xml:lang="uk">Соціальна нерівність</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N111e5a78adc541b98f99e86432fa1ac5">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#sessionUser"/>
+    <swrl:argument1 rdf:resource="urn:swrl#s"/>
+    <swrl:argument2 rdf:resource="urn:swrl#u"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6f52b00758484e0ebf843e0e8976ebe6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N8e36caa234de45efbb7dc15801219a63"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf27e936333a444d99b0ab29cec0dc7d0">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#AgeViolationSession"/>
+    <swrl:argument1 rdf:resource="urn:swrl#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#MatchedPreferenceUser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User"/>
+    <rdfs:label xml:lang="uk">Користувач зі збігом уподобань</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne25e2fc2c3824cf3aea5c7418bdc7717">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#MatchedPreferenceUser"/>
+    <swrl:argument1 rdf:resource="urn:swrl#u"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3ec7d701e56a4fa4a16b6fb9ed26831f">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Person"/>
+    <rdf:rest rdf:nodeID="N347bcefeaeb4490fbc9919559074f3a2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0e36096c168a4e05809ff95f69744cb6">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#sessionContent"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_SouthKorea">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country"/>
+    <rdfs:label xml:lang="uk">Південна Корея</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6e067b3ef27e4e48bb79298c8fdbb81d">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    <owl:withRestrictions rdf:nodeID="N397d29069e2d4941a33278a9ad52befe"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9f290851eed24317bc7805b0b4e9aef4">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#WatchSession"/>
+    <swrl:argument1 rdf:resource="urn:swrl#s"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf391557649c747769804b3f2fdf8b62c">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+    <swrl:classPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#ClassicViewer"/>
+    <swrl:argument1 rdf:resource="urn:swrl#u"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme_ComingOfAge">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme"/>
+    <rdfs:label xml:lang="uk">Дорослішання</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Leonardo_DiCaprio">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Actor"/>
+    <rdfs:label xml:lang="uk">Леонардо Ді Капріо</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Леонардо Ді Капріо</fullName>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl#g">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nffc33ebdfff541a79aefa672d5f3d44b">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Taras"/>
+    <rdf:rest rdf:nodeID="N7cb197842f924fd4980a4b73bb3f712a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl#u">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Tim_Robbins">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Actor"/>
+    <rdfs:label xml:lang="uk">Тім Роббінс</rdfs:label>
+    <fullName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Тім Роббінс</fullName>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N64f584d770f040a4bf583ec4a2b89cd4">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre"/>
+    <rdf:rest rdf:nodeID="N211ee6f6500c4199b8c61d976e910ff4"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7cb197842f924fd4980a4b73bb3f712a">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#User_Maria"/>
+    <rdf:rest rdf:nodeID="N3a713f8781044bd587c4f7f4b96a5dfd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf4860f9942a3418d8dcbb7af01f21263">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N696712e97d594260acd5aaed07ed49a9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb9f0ba74b2ba42ac84ba1a4c93313c3c">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="N87d3771bb2154fb290ed5b5acab6d48c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1d0eede2bb264293aabf71960de15395">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#userAge"/>
+    <owl:someValuesFrom rdf:nodeID="N65da9261b0384468ad5cb51247db0ef4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood_Tense">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Mood"/>
+    <rdfs:label xml:lang="uk">Напружений</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne47045c4380d488fa2d47cc92648e026">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Interstellar"/>
+    <rdf:rest rdf:nodeID="N8de0b6cf1f204f618f469b00b00ff96c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N211ee6f6500c4199b8c61d976e910ff4">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Theme"/>
+    <rdf:rest rdf:nodeID="N2fc29e93e1bd4a9d8a5ab9ef73abd6b7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncdc09e98bad34a669e230e5fcccf4df6">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.0</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N384470073e77460aa323a73f42ab5270">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Green_Mile"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_UK">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country"/>
+    <rdfs:label xml:lang="uk">Велика Британія</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre_SciFi">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Genre"/>
+    <rdfs:label xml:lang="uk">Наукова фантастика</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndfc8775e347c4f16a959c0cdaf0b871b">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+    <swrl:propertyPredicate rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#sessionUser"/>
+    <swrl:argument1 rdf:resource="urn:swrl#s"/>
+    <swrl:argument2 rdf:resource="urn:swrl#u"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8af55e1aa13c4d2b955a3b80f89acbef">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Quentin_Tarantino"/>
+    <rdf:rest rdf:nodeID="N1900ceb6455246809df86b4a95b7af82"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N42d52446d1de402ea60af31366ff176e">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1900ceb6455246809df86b4a95b7af82">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Bong_Joon_Ho"/>
+    <rdf:rest rdf:nodeID="N89e1f228a3f3452eac2bbc4af79eb6ae"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4dbf94e622bd4e1ebe0a249add79bae6">
+    <rdf:first rdf:nodeID="Nfe80222a3d31474ca427ba2bc0a4fb18"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfc5c3140a9214f4fb779e994744313df">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Arrival"/>
+    <rdf:rest rdf:nodeID="N4b462203af6d48a3a9145e1739a6c531"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4aa2e8a9de834b7baefb197ab1c3a022">
+    <rdf:first rdf:nodeID="Nb4c92c9af7fd436f9563c9712bc0ee2f"/>
+    <rdf:rest rdf:nodeID="N9d2589507e0341348b470b839785fd76"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N492ce1c7b61b49ceabee4cd71d4685dc">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+    <swrl:body rdf:nodeID="N55ff2c7ab6ed4a8c83d49b7231f82fa9"/>
+    <swrl:head rdf:nodeID="N22464dffe3a4431a948942f89165c3b1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Country_Canada">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Country"/>
+    <rdfs:label xml:lang="uk">Канада</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N02e66f6834d94afea2c9dec48784e9f7">
+    <rdf:first rdf:nodeID="Na3abb48668b740429658c4246bfc22da"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Creator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Person"/>
+    <rdfs:label xml:lang="uk">Творець контенту</rdfs:label>
+    <rdfs:comment xml:lang="uk">Учасник створення кінотвору</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N75b737e5d61b4ca19196a7df3cf40cd5">
+    <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2000</xsd:maxExclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4226bbf39d454e8b93d0a802c461545a">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#FeatureFilm"/>
+    <rdf:rest rdf:nodeID="N40dab78a14a742fdaa8175d0731f0924"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2098c996f4c5472a8b17bbc3834c2999">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+    <owl:distinctMembers rdf:nodeID="N9564efcfda82417fb2673744f9b369bd"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4b462203af6d48a3a9145e1739a6c531">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#The_Dark_Knight"/>
+    <rdf:rest rdf:nodeID="Ne1d41f2f4b1440e4aee4f2cac7a0cf56"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ned8b0c0cf5ea49dc9b630f10139666ff">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N4d63940fc6c544838374b499d1e1f9c9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1362a0f0926a45d180173961775bc0e9">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N818df704be67426cb11f9eb4a34bb99b">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Spirited_Away"/>
+    <rdf:rest rdf:nodeID="N92bb03002edf4d959369baf4f00db046"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne4f6c14b20a64f2ab951cbbeda9e2c9a">
+    <rdf:first rdf:nodeID="Ndfc8775e347c4f16a959c0cdaf0b871b"/>
+    <rdf:rest rdf:nodeID="Nf18a043d8ea445fba17ca7534ce433df"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3d964a3fc83247f19bf7021677ef6bbc">
+    <rdf:first rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#VideoContent"/>
+    <rdf:rest rdf:nodeID="Ne676e9c4afff4a57865ff2d8c30dae25"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N705d61e2ab8c425dbb0183f10d8e5dcd">
+    <rdf:first rdf:nodeID="Nc8673bc828c6451badea603a7d4dc030"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:swrl#s">
+    <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting_SurrealRealm">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.hntu.edu.ua/ontologies/cinema.owl#Setting"/>
+    <rdfs:label xml:lang="uk">сюрреалістичний світ</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#exactMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>

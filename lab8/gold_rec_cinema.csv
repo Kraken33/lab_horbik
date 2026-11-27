@@ -1,0 +1,11 @@
+# об'єкт;схожі на нього об'єкти через кому (визначено до запуску рекомендацій)
+Interstellar;Arrival, Inception, Blade_Runner_2049
+Inception;The_Matrix, Interstellar, The_Dark_Knight
+The_Matrix;Blade_Runner_2049, Inception, The_Truman_Show
+Blade_Runner_2049;The_Matrix, Arrival, The_Truman_Show
+Arrival;Interstellar, Blade_Runner_2049
+The_Dark_Knight;Inception, Pulp_Fiction, The_Godfather
+The_Godfather;Pulp_Fiction, The_Green_Mile
+Pulp_Fiction;The_Godfather, The_Dark_Knight
+Parasite;The_Truman_Show, The_Green_Mile
+The_Green_Mile;The_Godfather, Spirited_Away, Parasite

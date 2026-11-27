@@ -1,0 +1,45 @@
+=== FEATURE WEIGHTS ln(12 / df) ===
+має жанр         | Драма                        | df=10 | w=0.1823
+має жанр         | Наукова фантастика           | df= 6 | w=0.6931
+середовище дії   | сучасний мегаполіс           | df= 5 | w=0.8755
+має жанр         | Кримінал                     | df= 4 | w=1.0986
+стиль оповіді    | нелінійна оповідь            | df= 4 | w=1.0986
+знято режисером  | Крістофер Нолан              | df= 3 | w=1.3863
+має жанр         | Бойовик                      | df= 3 | w=1.3863
+має тему         | Симульована реальність       | df= 3 | w=1.3863
+має тему         | Соціальна нерівність         | df= 3 | w=1.3863
+середовище дії   | замкнений простір            | df= 3 | w=1.3863
+середовище дії   | світ майбутнього             | df= 3 | w=1.3863
+середовище дії   | сюрреалістичний світ         | df= 3 | w=1.3863
+стиль оповіді    | антиутопія та нео-нуар       | df= 3 | w=1.3863
+знято режисером  | Дені Вільньов                | df= 2 | w=1.7918
+має жанр         | Трилер                       | df= 2 | w=1.7918
+має тему         | Космос і час                 | df= 2 | w=1.7918
+має тему         | Сім'я і влада                | df= 2 | w=1.7918
+стиль оповіді    | класична драматична сага     | df= 2 | w=1.7918
+стиль оповіді    | магічний реалізм             | df= 2 | w=1.7918
+стиль оповіді    | соціальна сатира             | df= 2 | w=1.7918
+знято режисером  | Квентін Тарантіно            | df= 1 | w=2.4849
+знято режисером  | Лана Вачовські               | df= 1 | w=2.4849
+знято режисером  | Пон Джун Хо                  | df= 1 | w=2.4849
+знято режисером  | Пітер Вір                    | df= 1 | w=2.4849
+знято режисером  | Френк Дарабонт               | df= 1 | w=2.4849
+знято режисером  | Френсіс Форд Коппола         | df= 1 | w=2.4849
+знято режисером  | Хаяо Міядзакі                | df= 1 | w=2.4849
+має жанр         | Анімація                     | df= 1 | w=2.4849
+має тему         | Дорослішання                 | df= 1 | w=2.4849
+має тему         | Свідомість і сни             | df= 1 | w=2.4849
+
+=== JACCARD vs IDF RANK DIFF CHECK ===
+DIFF Arrival: jaccard=['Interstellar', 'Blade_Runner_2049', 'The_Truman_Show', 'Pulp_Fiction', 'The_Green_Mile'] vs idf=['Interstellar', 'Blade_Runner_2049', 'The_Truman_Show', 'Inception', 'The_Green_Mile']
+DIFF Inception: jaccard=['Interstellar', 'The_Dark_Knight', 'The_Matrix', 'Arrival', 'Parasite'] vs idf=['The_Dark_Knight', 'Interstellar', 'The_Matrix', 'Parasite', 'Pulp_Fiction']
+DIFF Interstellar: jaccard=['Arrival', 'Blade_Runner_2049', 'Inception', 'Pulp_Fiction', 'The_Truman_Show'] vs idf=['Arrival', 'Inception', 'Blade_Runner_2049', 'The_Matrix', 'The_Dark_Knight']
+DIFF Parasite: jaccard=['The_Dark_Knight', 'Pulp_Fiction', 'The_Godfather', 'The_Truman_Show', 'The_Green_Mile'] vs idf=['The_Dark_Knight', 'Inception', 'The_Truman_Show', 'The_Green_Mile', 'Pulp_Fiction']
+DIFF Pulp_Fiction: jaccard=['The_Godfather', 'The_Dark_Knight', 'Arrival', 'Interstellar', 'Parasite'] vs idf=['The_Godfather', 'The_Dark_Knight', 'Inception', 'Interstellar', 'Arrival']
+DIFF Spirited_Away: jaccard=['The_Green_Mile', 'Arrival', 'Blade_Runner_2049', 'Interstellar', 'Parasite'] vs idf=['The_Green_Mile', 'The_Matrix', 'Inception', 'Interstellar', 'Blade_Runner_2049']
+DIFF The_Dark_Knight: jaccard=['Parasite', 'Pulp_Fiction', 'The_Godfather', 'The_Green_Mile', 'Inception'] vs idf=['Inception', 'The_Matrix', 'Parasite', 'The_Green_Mile', 'Pulp_Fiction']
+DIFF The_Godfather: jaccard=['Pulp_Fiction', 'The_Dark_Knight', 'The_Green_Mile', 'Parasite', 'Arrival'] vs idf=['Pulp_Fiction', 'The_Green_Mile', 'The_Dark_Knight', 'Parasite', 'Inception']
+DIFF The_Green_Mile: jaccard=['The_Godfather', 'The_Dark_Knight', 'Arrival', 'Parasite', 'Pulp_Fiction'] vs idf=['The_Godfather', 'The_Dark_Knight', 'Spirited_Away', 'Arrival', 'The_Truman_Show']
+DIFF The_Matrix: jaccard=['Blade_Runner_2049', 'Inception', 'Interstellar', 'The_Truman_Show', 'The_Dark_Knight'] vs idf=['Blade_Runner_2049', 'Inception', 'The_Dark_Knight', 'Interstellar', 'The_Truman_Show']
+DIFF The_Truman_Show: jaccard=['Arrival', 'Blade_Runner_2049', 'Interstellar', 'Parasite', 'The_Green_Mile'] vs idf=['Blade_Runner_2049', 'Arrival', 'Parasite', 'The_Matrix', 'The_Green_Mile']
+ABLATION_SAVED

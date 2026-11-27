@@ -1,0 +1,359 @@
+=== WITHOUT directedBy ===
+hybrid = RRF(idf, vector); k = 3
+
+Interstellar еталон: Arrival, Blade_Runner_2049, Inception
+   jaccard P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Arrival, Blade_Runner_2049, Pulp_Fiction
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Arrival, Blade_Runner_2049, The_Matrix
+   text    P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Inception, Arrival, Blade_Runner_2049
+   vector  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, Blade_Runner_2049, Inception
+   hybrid  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, Blade_Runner_2049, Inception
+Inception еталон: Interstellar, The_Dark_Knight, The_Matrix
+   jaccard P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 The_Matrix, Arrival, Interstellar
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 The_Matrix, Parasite, The_Dark_Knight
+   text    P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Matrix, Interstellar, The_Dark_Knight
+   vector  P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 The_Matrix, The_Truman_Show, Arrival
+   hybrid  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 The_Matrix, Arrival, The_Dark_Knight
+The_Matrix еталон: Blade_Runner_2049, Inception, The_Truman_Show
+   jaccard P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Blade_Runner_2049, Inception, Interstellar
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Blade_Runner_2049, Inception, The_Dark_Knight
+   text    P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 Inception, Interstellar, The_Dark_Knight
+   vector  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Inception, Blade_Runner_2049, Arrival
+   hybrid  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Blade_Runner_2049, Inception, The_Dark_Knight
+Blade_Runner_2049 еталон: Arrival, The_Matrix, The_Truman_Show
+   jaccard P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 The_Matrix, Interstellar, The_Truman_Show
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 The_Matrix, Interstellar, The_Truman_Show
+   text    P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 Arrival, Interstellar, The_Truman_Show
+   vector  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 The_Truman_Show, The_Matrix, Inception
+   hybrid  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 The_Matrix, The_Truman_Show, Interstellar
+Arrival еталон: Blade_Runner_2049, Interstellar
+   jaccard P@3=0.67 R@3=1.00 RR=1.00 nDCG=0.92 Interstellar, The_Truman_Show, Blade_Runner_2049
+   idf     P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 Interstellar, The_Truman_Show, Pulp_Fiction
+   text    P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Blade_Runner_2049, Interstellar, The_Truman_Show
+   vector  P@3=0.67 R@3=1.00 RR=1.00 nDCG=0.92 Interstellar, Inception, Blade_Runner_2049
+   hybrid  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 Interstellar, Inception, The_Truman_Show
+The_Dark_Knight еталон: Inception, Pulp_Fiction, The_Godfather
+   jaccard P@3=0.67 R@3=0.67 RR=0.50 nDCG=0.53 Parasite, Pulp_Fiction, The_Godfather
+   idf     P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 The_Matrix, Parasite, The_Green_Mile
+   text    P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Inception, Pulp_Fiction, The_Matrix
+   vector  P@3=0.33 R@3=0.33 RR=0.50 nDCG=0.30 Blade_Runner_2049, Pulp_Fiction, The_Truman_Show
+   hybrid  P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 Pulp_Fiction, The_Matrix, Blade_Runner_2049
+The_Godfather еталон: Pulp_Fiction, The_Green_Mile
+   jaccard P@3=0.67 R@3=1.00 RR=1.00 nDCG=0.92 Pulp_Fiction, The_Dark_Knight, The_Green_Mile
+   idf     P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Pulp_Fiction, The_Green_Mile, The_Dark_Knight
+   text    P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 Pulp_Fiction, The_Dark_Knight, Parasite
+   vector  P@3=0.33 R@3=0.50 RR=0.33 nDCG=0.31 The_Dark_Knight, Blade_Runner_2049, The_Green_Mile
+   hybrid  P@3=0.67 R@3=1.00 RR=0.50 nDCG=0.69 The_Dark_Knight, Pulp_Fiction, The_Green_Mile
+Pulp_Fiction еталон: The_Dark_Knight, The_Godfather
+   jaccard P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 The_Godfather, The_Dark_Knight, Arrival
+   idf     P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 The_Godfather, The_Dark_Knight, Inception
+   text    P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Dark_Knight, Blade_Runner_2049, The_Green_Mile
+   vector  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Dark_Knight, The_Truman_Show, The_Green_Mile
+   hybrid  P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 The_Dark_Knight, The_Godfather, The_Green_Mile
+Parasite еталон: The_Green_Mile, The_Truman_Show
+   jaccard P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 The_Dark_Knight, Pulp_Fiction, The_Godfather
+   idf     P@3=0.33 R@3=0.50 RR=0.50 nDCG=0.39 The_Dark_Knight, The_Truman_Show, Inception
+   text    P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 Inception, The_Godfather, The_Matrix
+   vector  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Truman_Show, The_Godfather, The_Dark_Knight
+   hybrid  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Truman_Show, The_Dark_Knight, The_Godfather
+The_Green_Mile еталон: Parasite, Spirited_Away, The_Godfather
+   jaccard P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 The_Godfather, The_Dark_Knight, Arrival
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 The_Godfather, The_Dark_Knight, Spirited_Away
+   text    P@3=0.33 R@3=0.33 RR=0.33 nDCG=0.23 Pulp_Fiction, The_Truman_Show, Spirited_Away
+   vector  P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 Pulp_Fiction, Blade_Runner_2049, The_Truman_Show
+   hybrid  P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 The_Godfather, The_Dark_Knight, Pulp_Fiction
+
+Середнє за 10 об'єктами; покриття – частка каталогу у видачах:
+    метод      P@3    R@3    MRR   nDCG  покриття
+    jaccard   0.57   0.67   0.88   0.68      0.92
+    idf       0.53   0.63   0.88   0.66      1.00
+    text      0.53   0.60   0.86   0.64      1.00
+    vector    0.47   0.55   0.81   0.57      0.83
+    hybrid    0.57   0.67   0.95   0.71      0.83
+
+=== WITHOUT hasGenre ===
+hybrid = RRF(idf, vector); k = 3
+
+Interstellar еталон: Arrival, Blade_Runner_2049, Inception
+   jaccard P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, Inception, Blade_Runner_2049
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Arrival, Inception, The_Dark_Knight
+   text    P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Inception, Arrival, Blade_Runner_2049
+   vector  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, Blade_Runner_2049, Inception
+   hybrid  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, Inception, Blade_Runner_2049
+Inception еталон: Interstellar, The_Dark_Knight, The_Matrix
+   jaccard P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 Interstellar, Pulp_Fiction, The_Dark_Knight
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Interstellar, The_Dark_Knight, Pulp_Fiction
+   text    P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Matrix, Interstellar, The_Dark_Knight
+   vector  P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 The_Matrix, The_Truman_Show, Arrival
+   hybrid  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Matrix, Interstellar, The_Dark_Knight
+The_Matrix еталон: Blade_Runner_2049, Inception, The_Truman_Show
+   jaccard P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 Blade_Runner_2049, Interstellar, Spirited_Away
+   idf     P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 Blade_Runner_2049, The_Dark_Knight, Interstellar
+   text    P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 Inception, Interstellar, The_Dark_Knight
+   vector  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Inception, Blade_Runner_2049, Arrival
+   hybrid  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Blade_Runner_2049, Inception, The_Dark_Knight
+Blade_Runner_2049 еталон: Arrival, The_Matrix, The_Truman_Show
+   jaccard P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 The_Matrix, Arrival, Interstellar
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 The_Matrix, Arrival, The_Dark_Knight
+   text    P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 Arrival, Interstellar, The_Truman_Show
+   vector  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 The_Truman_Show, The_Matrix, Inception
+   hybrid  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Matrix, The_Truman_Show, Arrival
+Arrival еталон: Blade_Runner_2049, Interstellar
+   jaccard P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Interstellar, Blade_Runner_2049, Pulp_Fiction
+   idf     P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Interstellar, Blade_Runner_2049, The_Truman_Show
+   text    P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Blade_Runner_2049, Interstellar, The_Truman_Show
+   vector  P@3=0.67 R@3=1.00 RR=1.00 nDCG=0.92 Interstellar, Inception, Blade_Runner_2049
+   hybrid  P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Interstellar, Blade_Runner_2049, Inception
+The_Dark_Knight еталон: Inception, Pulp_Fiction, The_Godfather
+   jaccard P@3=0.33 R@3=0.33 RR=0.50 nDCG=0.30 Parasite, Inception, Blade_Runner_2049
+   idf     P@3=0.33 R@3=0.33 RR=0.50 nDCG=0.30 Parasite, Inception, Interstellar
+   text    P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Inception, Pulp_Fiction, The_Matrix
+   vector  P@3=0.33 R@3=0.33 RR=0.50 nDCG=0.30 Blade_Runner_2049, Pulp_Fiction, The_Truman_Show
+   hybrid  P@3=0.67 R@3=0.67 RR=0.50 nDCG=0.53 Blade_Runner_2049, Inception, Pulp_Fiction
+The_Godfather еталон: Pulp_Fiction, The_Green_Mile
+   jaccard P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 Pulp_Fiction, Parasite, The_Dark_Knight
+   idf     P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Pulp_Fiction, The_Green_Mile, The_Dark_Knight
+   text    P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 Pulp_Fiction, The_Dark_Knight, Parasite
+   vector  P@3=0.33 R@3=0.50 RR=0.33 nDCG=0.31 The_Dark_Knight, Blade_Runner_2049, The_Green_Mile
+   hybrid  P@3=0.67 R@3=1.00 RR=0.50 nDCG=0.69 The_Dark_Knight, Pulp_Fiction, The_Green_Mile
+Pulp_Fiction еталон: The_Dark_Knight, The_Godfather
+   jaccard P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Godfather, Inception, Arrival
+   idf     P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Godfather, Inception, Interstellar
+   text    P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Dark_Knight, Blade_Runner_2049, The_Green_Mile
+   vector  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Dark_Knight, The_Truman_Show, The_Green_Mile
+   hybrid  P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 The_Dark_Knight, The_Godfather, Inception
+Parasite еталон: The_Green_Mile, The_Truman_Show
+   jaccard P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 The_Dark_Knight, Pulp_Fiction, The_Godfather
+   idf     P@3=0.67 R@3=1.00 RR=0.50 nDCG=0.69 The_Dark_Knight, The_Truman_Show, The_Green_Mile
+   text    P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 Inception, The_Godfather, The_Matrix
+   vector  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Truman_Show, The_Godfather, The_Dark_Knight
+   hybrid  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Truman_Show, The_Dark_Knight, The_Godfather
+The_Green_Mile еталон: Parasite, Spirited_Away, The_Godfather
+   jaccard P@3=0.67 R@3=0.67 RR=0.50 nDCG=0.53 Arrival, Parasite, Spirited_Away
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 The_Godfather, Spirited_Away, The_Dark_Knight
+   text    P@3=0.33 R@3=0.33 RR=0.33 nDCG=0.23 Pulp_Fiction, The_Truman_Show, Spirited_Away
+   vector  P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 Pulp_Fiction, Blade_Runner_2049, The_Truman_Show
+   hybrid  P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 The_Godfather, The_Dark_Knight, The_Truman_Show
+
+Середнє за 10 об'єктами; покриття – частка каталогу у видачах:
+    метод      P@3    R@3    MRR   nDCG  покриття
+    jaccard   0.50   0.57   0.82   0.60      0.83
+    idf       0.57   0.68   0.90   0.71      1.00
+    text      0.53   0.60   0.86   0.64      1.00
+    vector    0.47   0.55   0.81   0.57      0.83
+    hybrid    0.70   0.82   0.90   0.81      0.83
+
+=== WITHOUT hasTheme ===
+hybrid = RRF(idf, vector); k = 3
+
+Interstellar еталон: Arrival, Blade_Runner_2049, Inception
+   jaccard P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, Blade_Runner_2049, Inception
+   idf     P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Inception, Blade_Runner_2049, Arrival
+   text    P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Inception, Arrival, Blade_Runner_2049
+   vector  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, Blade_Runner_2049, Inception
+   hybrid  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, Inception, Blade_Runner_2049
+Inception еталон: Interstellar, The_Dark_Knight, The_Matrix
+   jaccard P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Interstellar, The_Dark_Knight, The_Matrix
+   idf     P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Dark_Knight, Interstellar, The_Matrix
+   text    P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Matrix, Interstellar, The_Dark_Knight
+   vector  P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 The_Matrix, The_Truman_Show, Arrival
+   hybrid  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Matrix, The_Dark_Knight, Interstellar
+The_Matrix еталон: Blade_Runner_2049, Inception, The_Truman_Show
+   jaccard P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Blade_Runner_2049, Inception, Interstellar
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Blade_Runner_2049, Inception, The_Dark_Knight
+   text    P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 Inception, Interstellar, The_Dark_Knight
+   vector  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Inception, Blade_Runner_2049, Arrival
+   hybrid  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Blade_Runner_2049, Inception, Arrival
+Blade_Runner_2049 еталон: Arrival, The_Matrix, The_Truman_Show
+   jaccard P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 Arrival, Interstellar, The_Matrix
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Arrival, The_Matrix, Interstellar
+   text    P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 Arrival, Interstellar, The_Truman_Show
+   vector  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 The_Truman_Show, The_Matrix, Inception
+   hybrid  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Matrix, Arrival, The_Truman_Show
+Arrival еталон: Blade_Runner_2049, Interstellar
+   jaccard P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Blade_Runner_2049, Interstellar, The_Truman_Show
+   idf     P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Blade_Runner_2049, Interstellar, The_Truman_Show
+   text    P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Blade_Runner_2049, Interstellar, The_Truman_Show
+   vector  P@3=0.67 R@3=1.00 RR=1.00 nDCG=0.92 Interstellar, Inception, Blade_Runner_2049
+   hybrid  P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Interstellar, Blade_Runner_2049, Inception
+The_Dark_Knight еталон: Inception, Pulp_Fiction, The_Godfather
+   jaccard P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Pulp_Fiction, The_Godfather, Inception
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 Inception, The_Matrix, Pulp_Fiction
+   text    P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Inception, Pulp_Fiction, The_Matrix
+   vector  P@3=0.33 R@3=0.33 RR=0.50 nDCG=0.30 Blade_Runner_2049, Pulp_Fiction, The_Truman_Show
+   hybrid  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Pulp_Fiction, Inception, Blade_Runner_2049
+The_Godfather еталон: Pulp_Fiction, The_Green_Mile
+   jaccard P@3=0.67 R@3=1.00 RR=1.00 nDCG=0.92 Pulp_Fiction, The_Dark_Knight, The_Green_Mile
+   idf     P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 The_Green_Mile, Pulp_Fiction, The_Dark_Knight
+   text    P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 Pulp_Fiction, The_Dark_Knight, Parasite
+   vector  P@3=0.33 R@3=0.50 RR=0.33 nDCG=0.31 The_Dark_Knight, Blade_Runner_2049, The_Green_Mile
+   hybrid  P@3=0.67 R@3=1.00 RR=0.50 nDCG=0.69 The_Dark_Knight, The_Green_Mile, Pulp_Fiction
+Pulp_Fiction еталон: The_Dark_Knight, The_Godfather
+   jaccard P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 The_Godfather, The_Dark_Knight, Arrival
+   idf     P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 The_Dark_Knight, The_Godfather, Inception
+   text    P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Dark_Knight, Blade_Runner_2049, The_Green_Mile
+   vector  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Dark_Knight, The_Truman_Show, The_Green_Mile
+   hybrid  P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 The_Dark_Knight, The_Godfather, The_Green_Mile
+Parasite еталон: The_Green_Mile, The_Truman_Show
+   jaccard P@3=0.33 R@3=0.50 RR=0.33 nDCG=0.31 Pulp_Fiction, The_Godfather, The_Truman_Show
+   idf     P@3=0.33 R@3=0.50 RR=0.50 nDCG=0.39 Inception, The_Truman_Show, Pulp_Fiction
+   text    P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 Inception, The_Godfather, The_Matrix
+   vector  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Truman_Show, The_Godfather, The_Dark_Knight
+   hybrid  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Truman_Show, The_Godfather, Pulp_Fiction
+The_Green_Mile еталон: Parasite, Spirited_Away, The_Godfather
+   jaccard P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 The_Godfather, Arrival, Pulp_Fiction
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 The_Godfather, Spirited_Away, Arrival
+   text    P@3=0.33 R@3=0.33 RR=0.33 nDCG=0.23 Pulp_Fiction, The_Truman_Show, Spirited_Away
+   vector  P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 Pulp_Fiction, Blade_Runner_2049, The_Truman_Show
+   hybrid  P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 The_Godfather, Pulp_Fiction, The_Truman_Show
+
+Середнє за 10 об'єктами; покриття – частка каталогу у видачах:
+    метод      P@3    R@3    MRR   nDCG  покриття
+    jaccard   0.70   0.82   0.93   0.82      0.83
+    idf       0.70   0.82   0.95   0.84      0.92
+    text      0.53   0.60   0.86   0.64      1.00
+    vector    0.47   0.55   0.81   0.57      0.83
+    hybrid    0.70   0.82   0.95   0.83      0.83
+
+=== WITHOUT hasNarrativeStyle ===
+hybrid = RRF(idf, vector); k = 3
+
+Interstellar еталон: Arrival, Blade_Runner_2049, Inception
+   jaccard P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Arrival, Blade_Runner_2049, The_Truman_Show
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Arrival, Blade_Runner_2049, The_Matrix
+   text    P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Inception, Arrival, Blade_Runner_2049
+   vector  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, Blade_Runner_2049, Inception
+   hybrid  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, Blade_Runner_2049, Inception
+Inception еталон: Interstellar, The_Dark_Knight, The_Matrix
+   jaccard P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Dark_Knight, The_Matrix, Interstellar
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 The_Dark_Knight, The_Matrix, Parasite
+   text    P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Matrix, Interstellar, The_Dark_Knight
+   vector  P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 The_Matrix, The_Truman_Show, Arrival
+   hybrid  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Matrix, The_Dark_Knight, Interstellar
+The_Matrix еталон: Blade_Runner_2049, Inception, The_Truman_Show
+   jaccard P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Blade_Runner_2049, Inception, Interstellar
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Blade_Runner_2049, Inception, Interstellar
+   text    P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 Inception, Interstellar, The_Dark_Knight
+   vector  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Inception, Blade_Runner_2049, Arrival
+   hybrid  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Blade_Runner_2049, Inception, Interstellar
+Blade_Runner_2049 еталон: Arrival, The_Matrix, The_Truman_Show
+   jaccard P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 Arrival, Interstellar, The_Truman_Show
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 The_Matrix, Arrival, Interstellar
+   text    P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 Arrival, Interstellar, The_Truman_Show
+   vector  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 The_Truman_Show, The_Matrix, Inception
+   hybrid  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Matrix, The_Truman_Show, Arrival
+Arrival еталон: Blade_Runner_2049, Interstellar
+   jaccard P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Blade_Runner_2049, Interstellar, The_Truman_Show
+   idf     P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Blade_Runner_2049, Interstellar, The_Truman_Show
+   text    P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Blade_Runner_2049, Interstellar, The_Truman_Show
+   vector  P@3=0.67 R@3=1.00 RR=1.00 nDCG=0.92 Interstellar, Inception, Blade_Runner_2049
+   hybrid  P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Interstellar, Blade_Runner_2049, Inception
+The_Dark_Knight еталон: Inception, Pulp_Fiction, The_Godfather
+   jaccard P@3=0.67 R@3=0.67 RR=0.50 nDCG=0.53 Parasite, Pulp_Fiction, The_Godfather
+   idf     P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 Inception, The_Green_Mile, Parasite
+   text    P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Inception, Pulp_Fiction, The_Matrix
+   vector  P@3=0.33 R@3=0.33 RR=0.50 nDCG=0.30 Blade_Runner_2049, Pulp_Fiction, The_Truman_Show
+   hybrid  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Inception, Pulp_Fiction, Blade_Runner_2049
+The_Godfather еталон: Pulp_Fiction, The_Green_Mile
+   jaccard P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 Pulp_Fiction, The_Dark_Knight, Parasite
+   idf     P@3=0.67 R@3=1.00 RR=1.00 nDCG=0.92 Pulp_Fiction, The_Dark_Knight, The_Green_Mile
+   text    P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 Pulp_Fiction, The_Dark_Knight, Parasite
+   vector  P@3=0.33 R@3=0.50 RR=0.33 nDCG=0.31 The_Dark_Knight, Blade_Runner_2049, The_Green_Mile
+   hybrid  P@3=0.67 R@3=1.00 RR=0.50 nDCG=0.69 The_Dark_Knight, Pulp_Fiction, The_Green_Mile
+Pulp_Fiction еталон: The_Dark_Knight, The_Godfather
+   jaccard P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 The_Godfather, The_Dark_Knight, Parasite
+   idf     P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 The_Godfather, The_Dark_Knight, The_Green_Mile
+   text    P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Dark_Knight, Blade_Runner_2049, The_Green_Mile
+   vector  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Dark_Knight, The_Truman_Show, The_Green_Mile
+   hybrid  P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 The_Dark_Knight, The_Godfather, The_Green_Mile
+Parasite еталон: The_Green_Mile, The_Truman_Show
+   jaccard P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 The_Dark_Knight, Pulp_Fiction, The_Godfather
+   idf     P@3=0.33 R@3=0.50 RR=0.33 nDCG=0.31 The_Dark_Knight, Inception, The_Green_Mile
+   text    P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 Inception, The_Godfather, The_Matrix
+   vector  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Truman_Show, The_Godfather, The_Dark_Knight
+   hybrid  P@3=0.33 R@3=0.50 RR=0.33 nDCG=0.31 The_Dark_Knight, The_Godfather, The_Green_Mile
+The_Green_Mile еталон: Parasite, Spirited_Away, The_Godfather
+   jaccard P@3=0.33 R@3=0.33 RR=0.33 nDCG=0.23 The_Dark_Knight, Arrival, Parasite
+   idf     P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 The_Dark_Knight, Arrival, The_Truman_Show
+   text    P@3=0.33 R@3=0.33 RR=0.33 nDCG=0.23 Pulp_Fiction, The_Truman_Show, Spirited_Away
+   vector  P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 Pulp_Fiction, Blade_Runner_2049, The_Truman_Show
+   hybrid  P@3=0.00 R@3=0.00 RR=0.17 nDCG=0.00 Pulp_Fiction, The_Dark_Knight, The_Truman_Show
+
+Середнє за 10 об'єктами; покриття – частка каталогу у видачах:
+    метод      P@3    R@3    MRR   nDCG  покриття
+    jaccard   0.57   0.65   0.81   0.66      0.83
+    idf       0.53   0.65   0.86   0.68      0.92
+    text      0.53   0.60   0.86   0.64      1.00
+    vector    0.47   0.55   0.81   0.57      0.83
+    hybrid    0.67   0.78   0.80   0.75      0.83
+
+=== WITHOUT hasSetting ===
+hybrid = RRF(idf, vector); k = 3
+
+Interstellar еталон: Arrival, Blade_Runner_2049, Inception
+   jaccard P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, Inception, Blade_Runner_2049
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Arrival, Inception, The_Dark_Knight
+   text    P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Inception, Arrival, Blade_Runner_2049
+   vector  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, Blade_Runner_2049, Inception
+   hybrid  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, Inception, Blade_Runner_2049
+Inception еталон: Interstellar, The_Dark_Knight, The_Matrix
+   jaccard P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 Interstellar, Arrival, The_Matrix
+   idf     P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Interstellar, The_Dark_Knight, The_Matrix
+   text    P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Matrix, Interstellar, The_Dark_Knight
+   vector  P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 The_Matrix, The_Truman_Show, Arrival
+   hybrid  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 The_Matrix, Interstellar, Arrival
+The_Matrix еталон: Blade_Runner_2049, Inception, The_Truman_Show
+   jaccard P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Blade_Runner_2049, The_Truman_Show, Inception
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 Blade_Runner_2049, The_Dark_Knight, The_Truman_Show
+   text    P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 Inception, Interstellar, The_Dark_Knight
+   vector  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Inception, Blade_Runner_2049, Arrival
+   hybrid  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Blade_Runner_2049, Inception, The_Truman_Show
+Blade_Runner_2049 еталон: Arrival, The_Matrix, The_Truman_Show
+   jaccard P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 Arrival, The_Matrix, The_Truman_Show
+   idf     P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Matrix, Arrival, The_Truman_Show
+   text    P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 Arrival, Interstellar, The_Truman_Show
+   vector  P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 The_Truman_Show, The_Matrix, Inception
+   hybrid  P@3=1.00 R@3=1.00 RR=1.00 nDCG=1.00 The_Matrix, The_Truman_Show, Arrival
+Arrival еталон: Blade_Runner_2049, Interstellar
+   jaccard P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Interstellar, Blade_Runner_2049, Pulp_Fiction
+   idf     P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Interstellar, Blade_Runner_2049, Inception
+   text    P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Blade_Runner_2049, Interstellar, The_Truman_Show
+   vector  P@3=0.67 R@3=1.00 RR=1.00 nDCG=0.92 Interstellar, Inception, Blade_Runner_2049
+   hybrid  P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Interstellar, Blade_Runner_2049, Inception
+The_Dark_Knight еталон: Inception, Pulp_Fiction, The_Godfather
+   jaccard P@3=0.00 R@3=0.00 RR=0.20 nDCG=0.00 The_Green_Mile, Blade_Runner_2049, Interstellar
+   idf     P@3=0.33 R@3=0.33 RR=0.50 nDCG=0.30 The_Matrix, Inception, The_Green_Mile
+   text    P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.77 Inception, Pulp_Fiction, The_Matrix
+   vector  P@3=0.33 R@3=0.33 RR=0.50 nDCG=0.30 Blade_Runner_2049, Pulp_Fiction, The_Truman_Show
+   hybrid  P@3=0.33 R@3=0.33 RR=0.33 nDCG=0.23 Blade_Runner_2049, The_Matrix, Inception
+The_Godfather еталон: Pulp_Fiction, The_Green_Mile
+   jaccard P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Pulp_Fiction, The_Green_Mile, The_Dark_Knight
+   idf     P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 Pulp_Fiction, The_Green_Mile, The_Dark_Knight
+   text    P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 Pulp_Fiction, The_Dark_Knight, Parasite
+   vector  P@3=0.33 R@3=0.50 RR=0.33 nDCG=0.31 The_Dark_Knight, Blade_Runner_2049, The_Green_Mile
+   hybrid  P@3=0.67 R@3=1.00 RR=0.50 nDCG=0.69 The_Dark_Knight, Pulp_Fiction, The_Green_Mile
+Pulp_Fiction еталон: The_Dark_Knight, The_Godfather
+   jaccard P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Godfather, Arrival, Interstellar
+   idf     P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Godfather, Interstellar, Arrival
+   text    P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Dark_Knight, Blade_Runner_2049, The_Green_Mile
+   vector  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Dark_Knight, The_Truman_Show, The_Green_Mile
+   hybrid  P@3=0.67 R@3=1.00 RR=1.00 nDCG=1.00 The_Dark_Knight, The_Godfather, The_Green_Mile
+Parasite еталон: The_Green_Mile, The_Truman_Show
+   jaccard P@3=0.67 R@3=1.00 RR=1.00 nDCG=0.92 The_Truman_Show, The_Dark_Knight, The_Green_Mile
+   idf     P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Truman_Show, Inception, The_Dark_Knight
+   text    P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 Inception, The_Godfather, The_Matrix
+   vector  P@3=0.33 R@3=0.50 RR=1.00 nDCG=0.61 The_Truman_Show, The_Godfather, The_Dark_Knight
+   hybrid  P@3=0.67 R@3=1.00 RR=1.00 nDCG=0.92 The_Truman_Show, The_Dark_Knight, The_Green_Mile
+The_Green_Mile еталон: Parasite, Spirited_Away, The_Godfather
+   jaccard P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 The_Godfather, The_Dark_Knight, Parasite
+   idf     P@3=0.67 R@3=0.67 RR=1.00 nDCG=0.70 The_Godfather, The_Dark_Knight, Spirited_Away
+   text    P@3=0.33 R@3=0.33 RR=0.33 nDCG=0.23 Pulp_Fiction, The_Truman_Show, Spirited_Away
+   vector  P@3=0.00 R@3=0.00 RR=0.25 nDCG=0.00 Pulp_Fiction, Blade_Runner_2049, The_Truman_Show
+   hybrid  P@3=0.33 R@3=0.33 RR=1.00 nDCG=0.47 The_Godfather, Pulp_Fiction, The_Dark_Knight
+
+Середнє за 10 об'єктами; покриття – частка каталогу у видачах:
+    метод      P@3    R@3    MRR   nDCG  покриття
+    jaccard   0.67   0.78   0.92   0.79      0.92
+    idf       0.63   0.73   0.95   0.77      0.92
+    text      0.53   0.60   0.86   0.64      1.00
+    vector    0.47   0.55   0.81   0.57      0.83
+    hybrid    0.70   0.83   0.88   0.81      0.83

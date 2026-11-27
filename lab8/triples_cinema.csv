@@ -1,0 +1,79 @@
+subject;predicate;object
+# --- 2 нові класи й 2 нові об'єктні властивості-ознаки для рекомендацій ---
+NarrativeStyle;a;Class
+NarrativeStyle;label;Стиль оповіді
+hasNarrativeStyle;a;ObjectProperty
+hasNarrativeStyle;domain;VideoContent
+hasNarrativeStyle;range;NarrativeStyle
+hasNarrativeStyle;label;стиль оповіді
+Setting;a;Class
+Setting;label;Середовище дії
+hasSetting;a;ObjectProperty
+hasSetting;domain;VideoContent
+hasSetting;range;Setting
+hasSetting;label;середовище дії
+# --- значення ознак NarrativeStyle ---
+Style_Nonlinear;a;NarrativeStyle
+Style_Nonlinear;label;нелінійна оповідь
+Style_DystopianNoir;a;NarrativeStyle
+Style_DystopianNoir;label;антиутопія та нео-нуар
+Style_SocialSatire;a;NarrativeStyle
+Style_SocialSatire;label;соціальна сатира
+Style_ClassicEpic;a;NarrativeStyle
+Style_ClassicEpic;label;класична драматична сага
+Style_MagicalRealism;a;NarrativeStyle
+Style_MagicalRealism;label;магічний реалізм
+# --- значення ознак Setting ---
+Setting_FuturisticWorld;a;Setting
+Setting_FuturisticWorld;label;світ майбутнього
+Setting_Metropolis;a;Setting
+Setting_Metropolis;label;сучасний мегаполіс
+Setting_IsolatedSpace;a;Setting
+Setting_IsolatedSpace;label;замкнений простір
+Setting_SurrealRealm;a;Setting
+Setting_SurrealRealm;label;сюрреалістичний світ
+# --- новий користувач без історії переглядів (перевірка холодного старту) ---
+User_Dmytro;a;FreeUser
+User_Dmytro;label;Дмитро Коваленко
+User_Dmytro;fullName;Дмитро Коваленко
+User_Dmytro;userAge;24
+User_Dmytro;watchedCount;0
+User_Dmytro;activeStreams;0
+# --- 9 перевірених посилань skos:exactMatch на Wikidata для всіх 9 режисерів ---
+Christopher_Nolan;skos:exactMatch;http://www.wikidata.org/entity/Q25191
+Lana_Wachowski;skos:exactMatch;http://www.wikidata.org/entity/Q9545711
+Denis_Villeneuve;skos:exactMatch;http://www.wikidata.org/entity/Q548823
+Francis_Ford_Coppola;skos:exactMatch;http://www.wikidata.org/entity/Q56094
+Quentin_Tarantino;skos:exactMatch;http://www.wikidata.org/entity/Q3772
+Bong_Joon_Ho;skos:exactMatch;http://www.wikidata.org/entity/Q495980
+Hayao_Miyazaki;skos:exactMatch;http://www.wikidata.org/entity/Q55400
+Peter_Weir;skos:exactMatch;http://www.wikidata.org/entity/Q55424
+Frank_Darabont;skos:exactMatch;http://www.wikidata.org/entity/Q295445
+# --- зв'язки фільмів з ознаками hasNarrativeStyle та hasSetting ---
+Interstellar;hasNarrativeStyle;Style_Nonlinear
+Interstellar;hasSetting;Setting_FuturisticWorld
+Inception;hasNarrativeStyle;Style_Nonlinear
+Inception;hasSetting;Setting_Metropolis
+Inception;hasSetting;Setting_SurrealRealm
+The_Matrix;hasNarrativeStyle;Style_DystopianNoir
+The_Matrix;hasSetting;Setting_FuturisticWorld
+The_Matrix;hasSetting;Setting_SurrealRealm
+Blade_Runner_2049;hasNarrativeStyle;Style_DystopianNoir
+Blade_Runner_2049;hasSetting;Setting_FuturisticWorld
+Arrival;hasNarrativeStyle;Style_Nonlinear
+Arrival;hasSetting;Setting_IsolatedSpace
+The_Dark_Knight;hasNarrativeStyle;Style_DystopianNoir
+The_Dark_Knight;hasSetting;Setting_Metropolis
+The_Godfather;hasNarrativeStyle;Style_ClassicEpic
+The_Godfather;hasSetting;Setting_Metropolis
+Pulp_Fiction;hasNarrativeStyle;Style_Nonlinear
+Pulp_Fiction;hasSetting;Setting_Metropolis
+Parasite;hasNarrativeStyle;Style_SocialSatire
+Parasite;hasSetting;Setting_Metropolis
+Spirited_Away;hasNarrativeStyle;Style_MagicalRealism
+Spirited_Away;hasSetting;Setting_SurrealRealm
+The_Truman_Show;hasNarrativeStyle;Style_SocialSatire
+The_Truman_Show;hasSetting;Setting_IsolatedSpace
+The_Green_Mile;hasNarrativeStyle;Style_ClassicEpic
+The_Green_Mile;hasNarrativeStyle;Style_MagicalRealism
+The_Green_Mile;hasSetting;Setting_IsolatedSpace
