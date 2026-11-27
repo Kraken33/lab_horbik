@@ -27,7 +27,10 @@ from cinema_models import (
 )
 
 
-OUTPUT_PATH = Path(__file__).resolve().parent / "Звіт_Лаб_1.docx"
+STUDENT_NAME = "Горбик Станіслав Олегович"
+BASE_DIR = Path(__file__).resolve().parent
+SCREENSHOTS_DIR = BASE_DIR / "screenshots"
+OUTPUT_PATH = BASE_DIR / "Звіт_Лаб_1.docx"
 
 
 def set_cell_shading(cell, fill_hex: str) -> None:
@@ -147,6 +150,28 @@ def add_code_block(doc: Document, code_text: str) -> None:
     doc.add_paragraph().paragraph_format.space_after = Pt(2)
 
 
+def add_screenshot(
+    doc: Document,
+    img_path: Path,
+    caption: str,
+    width_cm: float = 15.5,
+) -> None:
+    p_img = doc.add_paragraph()
+    p_img.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_img.paragraph_format.space_before = Pt(4)
+    p_img.paragraph_format.space_after = Pt(2)
+    p_img.paragraph_format.keep_with_next = True
+    p_img.add_run().add_picture(str(img_path), width=Cm(width_cm))
+
+    p_cap = doc.add_paragraph()
+    p_cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_cap.paragraph_format.space_after = Pt(6)
+    rc = p_cap.add_run(caption)
+    rc.italic = True
+    rc.font.name = "Times New Roman"
+    rc.font.size = Pt(10.5)
+
+
 def add_styled_table(
     doc: Document,
     headers: list[str],
@@ -250,7 +275,7 @@ def build_report() -> Path:
     p_meta.alignment = WD_ALIGN_PARAGRAPH.RIGHT
     p_meta.paragraph_format.space_after = Pt(10)
     rm = p_meta.add_run(
-        "Виконав: студент групи ______________ ПІБ ____________________\n"
+        f"Виконав: {STUDENT_NAME}, студент групи ______________\n"
         "Предметна область: Рекомендаційна система контенту (стрімінг фільмів)\n"
         "Файл реалізації: lab1/cinema_models.py"
     )
@@ -386,6 +411,11 @@ def build_report() -> Path:
             break
         prod_lines.append(line)
     add_code_block(doc, "\n".join(prod_lines))
+    add_screenshot(
+        doc,
+        SCREENSHOTS_DIR / "01_production_iter1.jpg",
+        "Рис. 1. Виконання скрипту lab1/cinema_models.py: продукційна модель (ітерація 1)",
+    )
 
     add_heading_2(
         doc,
@@ -463,6 +493,11 @@ def build_report() -> Path:
         if capture:
             frame_lines.append(line)
     add_code_block(doc, "\n".join(frame_lines))
+    add_screenshot(
+        doc,
+        SCREENSHOTS_DIR / "02_production_iter2_frames.jpg",
+        "Рис. 2. Виведення ітерації 2 продукційної моделі та результатів фреймової моделі",
+    )
 
     add_body(
         doc,
@@ -501,6 +536,11 @@ def build_report() -> Path:
         if capture:
             sem_lines.append(line)
     add_code_block(doc, "\n".join(sem_lines))
+    add_screenshot(
+        doc,
+        SCREENSHOTS_DIR / "03_semantic_net_cqs.jpg",
+        "Рис. 3. Результати обходу семантичної мережі та відповідей на компетентнісні питання CQ1–CQ5",
+    )
 
     # --- 6. Порівняльний аналіз, CQ та Обмеження (Етап 6) ---
     add_heading_1(doc, "6. Порівняльний аналіз моделей, відповіді на CQ та обмеження")
