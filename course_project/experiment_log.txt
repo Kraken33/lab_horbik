@@ -1,0 +1,110 @@
+=== VERIFY LAB 8 BASELINE REPRODUCTION (drop=0.0, k=3) ===
+  jaccard      P@3=0.63 R@3=0.73 MRR=0.88 nDCG=0.75 cov=0.92
+  idf          P@3=0.67 R@3=0.78 MRR=0.93 nDCG=0.80 cov=1.00
+  text         P@3=0.53 R@3=0.62 MRR=0.87 nDCG=0.64 cov=0.92
+  vector       P@3=0.47 R@3=0.55 MRR=0.81 nDCG=0.57 cov=0.83
+  hybrid_lab8  P@3=0.70 R@3=0.82 MRR=0.90 nDCG=0.81 cov=0.83
+
+=== SPARSITY drop_rate=0.0 (kept=77.0, dropped=0.0, k=3) ===
+  jaccard             P@3=0.633±0.00 R@3=0.733±0.00 MRR=0.875±0.00 nDCG=0.745±0.00
+  idf                 P@3=0.667±0.00 R@3=0.783±0.00 MRR=0.933±0.00 nDCG=0.801±0.00
+  text                P@3=0.533±0.00 R@3=0.617±0.00 MRR=0.867±0.00 nDCG=0.641±0.00
+  vector              P@3=0.467±0.00 R@3=0.550±0.00 MRR=0.808±0.00 nDCG=0.575±0.00
+  hybrid_lab8         P@3=0.700±0.00 R@3=0.817±0.00 MRR=0.900±0.00 nDCG=0.808±0.00
+  node2vec            P@3=0.673±0.05 R@3=0.787±0.05 MRR=0.902±0.05 nDCG=0.778±0.05
+  transe              P@3=0.233±0.07 R@3=0.277±0.09 MRR=0.423±0.06 nDCG=0.238±0.07
+  distmult            P@3=0.307±0.07 R@3=0.347±0.10 MRR=0.530±0.03 nDCG=0.324±0.06
+  rotate              P@3=0.293±0.10 R@3=0.340±0.11 MRR=0.460±0.12 nDCG=0.298±0.11
+  hybrid_kge_n2v      P@3=0.700±0.06 R@3=0.820±0.06 MRR=0.937±0.04 nDCG=0.827±0.04
+  hybrid_kge_transe   P@3=0.480±0.03 R@3=0.560±0.03 MRR=0.786±0.10 nDCG=0.565±0.04
+  hybrid_kge_distmult P@3=0.567±0.06 R@3=0.653±0.07 MRR=0.817±0.11 nDCG=0.643±0.07
+
+=== SPARSITY drop_rate=0.3 (kept=53.0, dropped=24.0, k=3) ===
+  jaccard             P@3=0.500±0.05 R@3=0.590±0.05 MRR=0.798±0.08 nDCG=0.604±0.07
+  idf                 P@3=0.520±0.07 R@3=0.610±0.09 MRR=0.734±0.08 nDCG=0.589±0.09
+  text                P@3=0.533±0.00 R@3=0.617±0.00 MRR=0.867±0.00 nDCG=0.641±0.00
+  vector              P@3=0.467±0.00 R@3=0.550±0.00 MRR=0.808±0.00 nDCG=0.575±0.00
+  hybrid_lab8         P@3=0.587±0.06 R@3=0.687±0.08 MRR=0.834±0.06 nDCG=0.694±0.07
+  node2vec            P@3=0.493±0.05 R@3=0.563±0.05 MRR=0.821±0.06 nDCG=0.599±0.06
+  transe              P@3=0.287±0.10 R@3=0.330±0.13 MRR=0.518±0.12 nDCG=0.313±0.12
+  distmult            P@3=0.327±0.07 R@3=0.387±0.09 MRR=0.582±0.11 nDCG=0.371±0.11
+  rotate              P@3=0.267±0.08 R@3=0.300±0.08 MRR=0.476±0.07 nDCG=0.280±0.07
+  hybrid_kge_n2v      P@3=0.513±0.09 R@3=0.593±0.10 MRR=0.805±0.06 nDCG=0.611±0.10
+  hybrid_kge_transe   P@3=0.473±0.01 R@3=0.550±0.01 MRR=0.729±0.07 nDCG=0.539±0.02
+  hybrid_kge_distmult P@3=0.493±0.04 R@3=0.577±0.04 MRR=0.761±0.06 nDCG=0.570±0.04
+
+=== SPARSITY drop_rate=0.5 (kept=37.0, dropped=40.0, k=3) ===
+  jaccard             P@3=0.347±0.07 R@3=0.407±0.09 MRR=0.659±0.11 nDCG=0.439±0.09
+  idf                 P@3=0.367±0.08 R@3=0.437±0.10 MRR=0.653±0.11 nDCG=0.454±0.10
+  text                P@3=0.533±0.00 R@3=0.617±0.00 MRR=0.867±0.00 nDCG=0.641±0.00
+  vector              P@3=0.467±0.00 R@3=0.550±0.00 MRR=0.808±0.00 nDCG=0.575±0.00
+  hybrid_lab8         P@3=0.473±0.05 R@3=0.553±0.06 MRR=0.785±0.06 nDCG=0.567±0.06
+  node2vec            P@3=0.413±0.07 R@3=0.477±0.08 MRR=0.715±0.10 nDCG=0.489±0.07
+  transe              P@3=0.300±0.08 R@3=0.347±0.09 MRR=0.557±0.17 nDCG=0.333±0.11
+  distmult            P@3=0.347±0.08 R@3=0.403±0.10 MRR=0.625±0.11 nDCG=0.398±0.10
+  rotate              P@3=0.227±0.10 R@3=0.257±0.12 MRR=0.413±0.14 nDCG=0.231±0.12
+  hybrid_kge_n2v      P@3=0.433±0.09 R@3=0.510±0.11 MRR=0.761±0.05 nDCG=0.532±0.09
+  hybrid_kge_transe   P@3=0.393±0.09 R@3=0.467±0.11 MRR=0.685±0.12 nDCG=0.472±0.11
+  hybrid_kge_distmult P@3=0.400±0.07 R@3=0.473±0.10 MRR=0.691±0.12 nDCG=0.482±0.11
+
+=== SPARSITY drop_rate=0.7 (kept=24.0, dropped=53.0, k=3) ===
+  jaccard             P@3=0.173±0.04 R@3=0.220±0.06 MRR=0.454±0.13 nDCG=0.263±0.07
+  idf                 P@3=0.187±0.05 R@3=0.233±0.06 MRR=0.470±0.13 nDCG=0.278±0.08
+  text                P@3=0.533±0.00 R@3=0.617±0.00 MRR=0.867±0.00 nDCG=0.641±0.00
+  vector              P@3=0.467±0.00 R@3=0.550±0.00 MRR=0.808±0.00 nDCG=0.575±0.00
+  hybrid_lab8         P@3=0.467±0.07 R@3=0.560±0.08 MRR=0.766±0.10 nDCG=0.566±0.09
+  node2vec            P@3=0.400±0.09 R@3=0.463±0.11 MRR=0.754±0.10 nDCG=0.496±0.11
+  transe              P@3=0.247±0.07 R@3=0.277±0.07 MRR=0.515±0.12 nDCG=0.281±0.09
+  distmult            P@3=0.260±0.07 R@3=0.290±0.07 MRR=0.520±0.10 nDCG=0.296±0.07
+  rotate              P@3=0.267±0.06 R@3=0.307±0.07 MRR=0.525±0.10 nDCG=0.300±0.05
+  hybrid_kge_n2v      P@3=0.380±0.09 R@3=0.447±0.11 MRR=0.693±0.12 nDCG=0.465±0.12
+  hybrid_kge_transe   P@3=0.287±0.07 R@3=0.337±0.07 MRR=0.607±0.10 nDCG=0.361±0.07
+  hybrid_kge_distmult P@3=0.320±0.08 R@3=0.377±0.10 MRR=0.590±0.10 nDCG=0.374±0.09
+
+=== EXPERIMENT 1 TRAINING TIMES (dense, 5 seeds) ===
+  node2vec    : 2.113 ± 0.326 s
+  transe      : 7.619 ± 0.336 s
+  distmult    : 7.515 ± 0.200 s
+  rotate      : 7.732 ± 0.328 s
+
+=== EXPERIMENT 3: NODE2VEC SENSITIVITY ===
+  DFS (p=1.0, q=0.5)        drop=0.0 -> node2vec nDCG=0.778±0.05 MRR=0.902
+  DFS (p=1.0, q=0.5)        drop=0.5 -> node2vec nDCG=0.489±0.07 MRR=0.715
+  Balanced (p=1.0, q=1.0)   drop=0.0 -> node2vec nDCG=0.762±0.05 MRR=0.862
+  Balanced (p=1.0, q=1.0)   drop=0.5 -> node2vec nDCG=0.550±0.06 MRR=0.745
+  BFS (p=0.5, q=2.0)        drop=0.0 -> node2vec nDCG=0.686±0.03 MRR=0.917
+  BFS (p=0.5, q=2.0)        drop=0.5 -> node2vec nDCG=0.551±0.04 MRR=0.785
+  dim=16 (p=1.0, q=0.5)     drop=0.0 -> node2vec nDCG=0.807±0.06 MRR=0.910
+  dim=16 (p=1.0, q=0.5)     drop=0.5 -> node2vec nDCG=0.551±0.11 MRR=0.766
+  dim=64 (p=1.0, q=0.5)     drop=0.0 -> node2vec nDCG=0.712±0.06 MRR=0.865
+  dim=64 (p=1.0, q=0.5)     drop=0.5 -> node2vec nDCG=0.481±0.07 MRR=0.684
+
+=== EXPERIMENT 4: QUALITATIVE CASES (dense seed=42) ===
+  Item: Parasite
+    idf             : [('The_Dark_Knight', 0.1775), ('Inception', 0.1574), ('The_Truman_Show', 0.1365)]
+    vector          : [('The_Truman_Show', 0.5337), ('The_Godfather', 0.5099), ('The_Dark_Knight', 0.5032)]
+    node2vec        : [('The_Truman_Show', 0.3846), ('The_Dark_Knight', 0.3336), ('Arrival', 0.2535)]
+    transe          : [('Spirited_Away', 0.2031), ('The_Dark_Knight', 0.1894), ('Pulp_Fiction', 0.0086)]
+    distmult        : [('The_Dark_Knight', 0.1858), ('Spirited_Away', 0.1611), ('The_Godfather', 0.1499)]
+    hybrid_kge_n2v  : [('The_Dark_Knight', 0.0325), ('The_Truman_Show', 0.0323), ('The_Green_Mile', 0.0308)]
+  Item: The_Green_Mile
+    idf             : [('The_Godfather', 0.2012), ('The_Dark_Knight', 0.176), ('Spirited_Away', 0.1041)]
+    vector          : [('Pulp_Fiction', 0.6041), ('Blade_Runner_2049', 0.5888), ('The_Truman_Show', 0.5733)]
+    node2vec        : [('The_Truman_Show', 0.4246), ('Arrival', 0.4006), ('Spirited_Away', 0.36)]
+    transe          : [('The_Matrix', 0.1432), ('The_Dark_Knight', 0.1302), ('The_Godfather', 0.0788)]
+    distmult        : [('Arrival', 0.2911), ('Spirited_Away', 0.2858), ('The_Matrix', 0.2658)]
+    hybrid_kge_n2v  : [('The_Truman_Show', 0.0318), ('Arrival', 0.0318), ('Spirited_Away', 0.0317)]
+  Item: The_Dark_Knight
+    idf             : [('Inception', 0.2407), ('The_Matrix', 0.1844), ('Parasite', 0.1775)]
+    vector          : [('Blade_Runner_2049', 0.6463), ('Pulp_Fiction', 0.6352), ('The_Truman_Show', 0.6345)]
+    node2vec        : [('The_Godfather', 0.4287), ('Pulp_Fiction', 0.3973), ('Inception', 0.3963)]
+    transe          : [('Parasite', 0.1894), ('The_Green_Mile', 0.1302), ('The_Godfather', 0.1096)]
+    distmult        : [('The_Godfather', 0.3446), ('Arrival', 0.2523), ('Spirited_Away', 0.2422)]
+    hybrid_kge_n2v  : [('Inception', 0.0323), ('The_Godfather', 0.0315), ('Pulp_Fiction', 0.0315)]
+  User User_Olena (seen=['Inception']): node2vec=[('The_Dark_Knight', 0.396), ('Interstellar', 0.392), ('The_Matrix', 0.27)]
+  User User_Taras (seen=['Blade_Runner_2049', 'The_Matrix']): node2vec=[('The_Truman_Show', 0.557), ('Arrival', 0.509), ('Interstellar', 0.405)]
+  User User_Maria (seen=['The_Godfather']): node2vec=[('Pulp_Fiction', 0.512), ('The_Dark_Knight', 0.429), ('The_Green_Mile', 0.278)]
+  User User_Dmytro (seen=[]): node2vec=[]
+  Sparse70 Interstellar feats=2: idf=[('Blade_Runner_2049', 0.184), ('Pulp_Fiction', 0.184), ('The_Godfather', 0.184)], n2v=[('Pulp_Fiction', 0.491), ('The_Godfather', 0.485), ('Inception', 0.466)], distmult=[('The_Dark_Knight', 0.661), ('The_Truman_Show', 0.657), ('Blade_Runner_2049', 0.643)]
+  Sparse70 The_Godfather feats=2: idf=[('Pulp_Fiction', 1.0), ('Parasite', 0.342), ('Blade_Runner_2049', 0.24)], n2v=[('Pulp_Fiction', 0.703), ('Interstellar', 0.485), ('The_Dark_Knight', 0.412)], distmult=[('Parasite', 0.657), ('Pulp_Fiction', 0.641), ('The_Dark_Knight', 0.534)]
+  Sparse70 Parasite feats=2: idf=[('Pulp_Fiction', 0.342), ('The_Godfather', 0.342), ('The_Dark_Knight', 0.316)], n2v=[('Pulp_Fiction', 0.412), ('The_Dark_Knight', 0.366), ('Arrival', 0.357)], distmult=[('The_Godfather', 0.657), ('Pulp_Fiction', 0.544), ('The_Dark_Knight', 0.486)]

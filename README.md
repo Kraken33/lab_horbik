@@ -16,6 +16,7 @@
 - `lab6/` — Лабораторна робота № 6: граф знань у Neo4j (`onto_to_neo4j.py`, `check_graph.py`, `queries_cinema.cypher`, `run_queries.py`, `scale_graph.py`, звіт `.docx`, шпаргалка).
 - `lab7/` — Лабораторна робота № 7: семантичний пошук у GraphDB + SPARQL + TF-IDF/BM25/n-грами + векторний (Sentence-BERT) і гібридний пошук RRF (`store.py`, `run_sparql.py`, `add_texts.py`, `search.py`, `queries_cinema.rq`, `gold_cinema.csv`, звіт `.docx`, шпаргалка).
 - `lab8/` — Лабораторна робота № 8: прототип інтелектуальної пошукової та рекомендаційної системи, інтеграція з Wikidata (`skos:exactMatch`, `linked_data.py`), ознаки схожості, персональні рекомендації, консольний прототип `app.py`, оцінювання й ablation study (`add_triples.py`, `recommend.py`, звіт `.docx`, шпаргалка).
+- `course_project/` — Курсовий проєкт (Напрям Б — Knowledge Graph Embeddings): дослідження та промислове розширення рекомендатора на базі `Node2Vec` (PyTorch) і `PyKEEN` (`TransE`, `DistMult`, `RotatE`) в умовах розрідженого графа знань (`kg_dataset.py`, `kge_recommender.py`, `run_experiments.py`, `build_report.py`, `Пояснювальна_записка_КП.docx`, шпаргалка).
 - `docker-compose.yml` — контейнери Neo4j 5 Community та Ontotext GraphDB 10.8.14 Free для Лаб. 6–8.
 - `ontology/` — послідовні версії онтології OWL (`cinema_v2.owl` → `cinema_v8.owl`).
 
@@ -28,6 +29,7 @@
 - [x] Лабораторна робота № 6 — Граф знань у Neo4j (`lab6/`, `docker-compose.yml`)
 - [x] Лабораторна робота № 7 — Семантичний пошук (GraphDB + SPARQL + векторний/гібридний пошук) (`lab7/`, `ontology/cinema_v7.owl`)
 - [x] Лабораторна робота № 8 — Прототип пошукової/рекомендаційної системи + Wikidata (`lab8/`, `ontology/cinema_v8.owl`)
+- [x] Курсовий проєкт — Напрям Б: Knowledge Graph Embeddings (`course_project/`)
 
 ## Швидкий запуск
 ```bash
@@ -85,4 +87,8 @@ cd lab8 && ../.venv/bin/python linked_data.py search_cinema.json links
 cd lab8 && ../.venv/bin/python recommend.py search_cinema.json eval gold_rec_cinema.csv --k 3
 cd lab8 && ../.venv/bin/python app.py search_cinema.json < commands_cinema.txt
 .venv/bin/python lab8/build_report.py
+
+# Курсовий проєкт (Напрям Б — Knowledge Graph Embeddings)
+.venv/bin/python course_project/run_experiments.py
+.venv/bin/python course_project/build_report.py
 ```
