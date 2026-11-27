@@ -1,0 +1,44 @@
+Вузлів: 57, зв'язків: 129 (виведено: 6)
+Записано в Neo4j
+мітка  Actor                  онтологія:    6 Neo4j:    6      OK
+мітка  AgePolicyViolator      онтологія:    1 Neo4j:    1      OK
+мітка  AgeViolationSession    онтологія:    1 Neo4j:    1      OK
+мітка  AnimatedFilm           онтологія:    1 Neo4j:    1      OK
+мітка  ClassicFilm            онтологія:    5 Neo4j:    5      OK
+мітка  ClassicViewer          онтологія:    2 Neo4j:    2      OK
+мітка  CompletedSession       онтологія:    3 Neo4j:    3      OK
+мітка  Content                онтологія:   12 Neo4j:   12      OK
+мітка  Country                онтологія:    5 Neo4j:    5      OK
+мітка  Creator                онтологія:   15 Neo4j:   15      OK
+мітка  Director               онтологія:    9 Neo4j:    9      OK
+мітка  FeatureFilm            онтологія:   11 Neo4j:   11      OK
+мітка  FreeUser               онтологія:    2 Neo4j:    2      OK
+мітка  Genre                  онтологія:    6 Neo4j:    6      OK
+мітка  LoyalUser              онтологія:    1 Neo4j:    1      OK
+мітка  MatchedPreferenceUser  онтологія:    3 Neo4j:    3      OK
+мітка  MinorUser              онтологія:    1 Neo4j:    1      OK
+мітка  Mood                   онтологія:    4 Neo4j:    4      OK
+мітка  Person                 онтологія:   19 Neo4j:   19      OK
+мітка  PremiumContentRequester онтологія:    3 Neo4j:    3      OK
+мітка  PremiumFilm            онтологія:    4 Neo4j:    4      OK
+мітка  PremiumUser            онтологія:    1 Neo4j:    1      OK
+мітка  Resource               онтологія:   57 Neo4j:   57      OK
+мітка  Theme                  онтологія:    6 Neo4j:    6      OK
+мітка  TopRatedFilm           онтологія:    8 Neo4j:    8      OK
+мітка  User                   онтологія:    4 Neo4j:    4      OK
+мітка  VideoContent           онтологія:   12 Neo4j:   12      OK
+мітка  WatchSession           онтологія:    5 Neo4j:    5      OK
+тип    ACCESSED_CONTENT       онтологія:    5 Neo4j:    5      OK
+тип    COLLABORATED_WITH      онтологія:    6 Neo4j:    6      OK
+тип    DIRECTED_BY            онтологія:   12 Neo4j:   12      OK
+тип    HAS_GENRE              онтологія:   26 Neo4j:   26      OK
+тип    HAS_MOOD               онтологія:   22 Neo4j:   22      OK
+тип    HAS_THEME              онтологія:   12 Neo4j:   12      OK
+тип    INFLUENCED_BY          онтологія:    3 Neo4j:    3      OK
+тип    PREFERS_GENRE          онтологія:    7 Neo4j:    7      OK
+тип    PRODUCED_IN            онтологія:   17 Neo4j:   17      OK
+тип    SESSION_CONTENT        онтологія:    5 Neo4j:    5      OK
+тип    SESSION_USER           онтологія:    5 Neo4j:    5      OK
+тип    STARS_ACTOR            онтологія:    6 Neo4j:    6      OK
+тип    WATCHED_CONTENT        онтологія:    3 Neo4j:    3      OK
+Перенесення повне

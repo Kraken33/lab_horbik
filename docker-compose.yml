@@ -9,6 +9,14 @@ services:
       NEO4J_AUTH: "neo4j/${NEO4J_PASSWORD:-cinema_lab_2026}"
     volumes:
       - neo4j_data:/data
+  graphdb:
+    image: ontotext/graphdb:10.8.14
+    container_name: cinema_graphdb
+    ports:
+      - "7200:7200"
+    volumes:
+      - graphdb_data:/opt/graphdb/home
 
 volumes:
   neo4j_data:
+  graphdb_data:

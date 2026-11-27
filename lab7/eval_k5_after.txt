@@ -1,0 +1,82 @@
+hybrid = RRF(bm25, vector) + фільтр SPARQL, якщо заданий; k = 5
+
+«Крістофер Нолан» еталон: Inception, Interstellar, The_Dark_Knight
+   words   P@5=0.60 R@5=1.00 RR=1.00 nDCG=1.00 Interstellar, The_Dark_Knight, Inception
+   chars   P@5=0.60 R@5=1.00 RR=1.00 nDCG=1.00 Interstellar, The_Dark_Knight, Inception, Parasite, Pulp_Fiction
+   bm25    P@5=0.60 R@5=1.00 RR=1.00 nDCG=1.00 Interstellar, Inception, The_Dark_Knight
+   vector  P@5=0.60 R@5=1.00 RR=1.00 nDCG=0.97 Inception, Interstellar, The_Godfather, The_Dark_Knight, The_Green_Mile
+   hybrid  P@5=0.60 R@5=1.00 RR=1.00 nDCG=1.00 Inception, Interstellar, The_Dark_Knight, The_Godfather, The_Green_Mile
+«Хрещений батько» еталон: The_Godfather
+   words   P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 The_Godfather
+   chars   P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 The_Godfather, Spirited_Away, The_Dark_Knight, Parasite, Inception
+   bm25    P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 The_Godfather
+   vector  P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 The_Godfather, The_Green_Mile, Parasite, The_Truman_Show, Inception
+   hybrid  P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 The_Godfather, The_Green_Mile, Parasite, The_Truman_Show, Inception
+«Дені Вільньов» еталон: Arrival, Blade_Runner_2049
+   words   P@5=0.40 R@5=1.00 RR=1.00 nDCG=1.00 Arrival, Blade_Runner_2049
+   chars   P@5=0.40 R@5=1.00 RR=1.00 nDCG=1.00 Arrival, Blade_Runner_2049, The_Truman_Show, Spirited_Away, Parasite
+   bm25    P@5=0.40 R@5=1.00 RR=1.00 nDCG=1.00 Arrival, Blade_Runner_2049
+   vector  P@5=0.40 R@5=1.00 RR=0.33 nDCG=0.57 Parasite, The_Matrix, Blade_Runner_2049, Arrival, The_Godfather
+   hybrid  P@5=0.40 R@5=1.00 RR=1.00 nDCG=1.00 Arrival, Blade_Runner_2049, Parasite, The_Matrix, The_Godfather
+«космос і галактика» еталон: Interstellar
+   words   P@5=0.20 R@5=1.00 RR=0.50 nDCG=0.63 Arrival, Interstellar
+   chars   P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 Interstellar, Arrival, Blade_Runner_2049, The_Matrix, Inception
+   bm25    P@5=0.20 R@5=1.00 RR=0.50 nDCG=0.63 Arrival, Interstellar
+   vector  P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 Interstellar, Arrival, Blade_Runner_2049, The_Matrix, The_Truman_Show
+   hybrid  P@5=0.20 R@5=1.00 RR=0.50 nDCG=0.63 Arrival, Interstellar, Blade_Runner_2049, The_Matrix, The_Truman_Show
+«мафія в Нью-Йорку» еталон: The_Godfather
+   words   P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 The_Godfather
+   chars   P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 The_Godfather, Spirited_Away, The_Matrix, Blade_Runner_2049, Arrival
+   bm25    P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 The_Godfather
+   vector  P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 The_Godfather, Pulp_Fiction, Blade_Runner_2049, Parasite, The_Green_Mile
+   hybrid  P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 The_Godfather, Pulp_Fiction, Blade_Runner_2049, Parasite, The_Green_Mile
+«прибульці і мова» еталон: Arrival
+   words   P@5=0.00 R@5=0.00 RR=0.00 nDCG=0.00 –
+   chars   P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 Arrival, Inception, The_Matrix, Blade_Runner_2049, The_Dark_Knight
+   bm25    P@5=0.00 R@5=0.00 RR=0.00 nDCG=0.00 –
+   vector  P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 Arrival, Inception, Spirited_Away, Parasite, The_Green_Mile
+   hybrid  P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 Arrival, Inception, Spirited_Away, Parasite, The_Green_Mile
+«магічна казка про порятунок мами й тата» еталон: Spirited_Away
+   words   P@5=0.00 R@5=0.00 RR=0.00 nDCG=0.00 –
+   chars   P@5=0.20 R@5=1.00 RR=0.25 nDCG=0.43 Blade_Runner_2049, Interstellar, Arrival, Spirited_Away, The_Truman_Show
+   bm25    P@5=0.00 R@5=0.00 RR=0.00 nDCG=0.00 –
+   vector  P@5=0.20 R@5=1.00 RR=0.50 nDCG=0.63 Pulp_Fiction, Spirited_Away, The_Godfather, Interstellar, The_Green_Mile
+   hybrid  P@5=0.20 R@5=1.00 RR=0.50 nDCG=0.63 Pulp_Fiction, Spirited_Away, The_Godfather, Interstellar, The_Green_Mile
+«невинний в'язень із дивовижними здібностями» еталон: The_Green_Mile
+   words   P@5=0.00 R@5=0.00 RR=0.00 nDCG=0.00 –
+   chars   P@5=0.00 R@5=0.00 RR=0.17 nDCG=0.00 The_Godfather, Spirited_Away, Inception, Parasite, Pulp_Fiction
+   bm25    P@5=0.00 R@5=0.00 RR=0.00 nDCG=0.00 –
+   vector  P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 The_Green_Mile, Pulp_Fiction, The_Dark_Knight, Inception, Blade_Runner_2049
+   hybrid  P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 The_Green_Mile, Pulp_Fiction, The_Dark_Knight, Inception, Blade_Runner_2049
+«класова прірва між мільйонерами та безробітними» еталон: Parasite
+   words   P@5=0.00 R@5=0.00 RR=0.00 nDCG=0.00 –
+   chars   P@5=0.00 R@5=0.00 RR=0.09 nDCG=0.00 The_Truman_Show, The_Godfather, Pulp_Fiction, Spirited_Away, The_Dark_Knight
+   bm25    P@5=0.00 R@5=0.00 RR=0.00 nDCG=0.00 –
+   vector  P@5=0.20 R@5=1.00 RR=0.50 nDCG=0.63 The_Green_Mile, Parasite, Blade_Runner_2049, The_Truman_Show, The_Godfather
+   hybrid  P@5=0.20 R@5=1.00 RR=0.50 nDCG=0.63 The_Green_Mile, Parasite, Blade_Runner_2049, The_Truman_Show, The_Godfather
+«фантастика про штучну реальність» [фільтр free_catalog] еталон: The_Matrix, The_Truman_Show
+   words   P@5=0.40 R@5=1.00 RR=1.00 nDCG=1.00 The_Matrix, The_Truman_Show, Blade_Runner_2049, Arrival, Interstellar
+   chars   P@5=0.40 R@5=1.00 RR=0.50 nDCG=0.69 Blade_Runner_2049, The_Truman_Show, The_Matrix, Interstellar, Arrival
+   bm25    P@5=0.40 R@5=1.00 RR=1.00 nDCG=1.00 The_Matrix, The_Truman_Show, Blade_Runner_2049, Arrival, Interstellar
+   vector  P@5=0.40 R@5=1.00 RR=0.50 nDCG=0.69 Blade_Runner_2049, The_Matrix, The_Truman_Show, Inception, Arrival
+   hybrid  P@5=0.40 R@5=1.00 RR=1.00 nDCG=1.00 The_Matrix, The_Truman_Show, Arrival, Interstellar, Spirited_Away
+«наукова фантастика минулого століття» [фільтр before2000] еталон: The_Matrix, The_Truman_Show
+   words   P@5=0.40 R@5=1.00 RR=0.33 nDCG=0.54 Arrival, Interstellar, The_Matrix, Inception, The_Truman_Show
+   chars   P@5=0.20 R@5=0.50 RR=0.33 nDCG=0.31 Interstellar, Arrival, The_Truman_Show, Blade_Runner_2049, Inception
+   bm25    P@5=0.40 R@5=1.00 RR=0.25 nDCG=0.50 Arrival, Interstellar, Inception, The_Matrix, The_Truman_Show
+   vector  P@5=0.20 R@5=0.50 RR=0.20 nDCG=0.24 Blade_Runner_2049, Interstellar, Arrival, Inception, The_Matrix
+   hybrid  P@5=0.40 R@5=1.00 RR=1.00 nDCG=1.00 The_Matrix, The_Truman_Show, The_Green_Mile, Pulp_Fiction, The_Godfather
+«анімація про дівчинку» [фільтр family_12] еталон: Spirited_Away
+   words   P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 Spirited_Away
+   chars   P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 Spirited_Away, Blade_Runner_2049, The_Dark_Knight, Pulp_Fiction, The_Matrix
+   bm25    P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 Spirited_Away
+   vector  P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 Spirited_Away, The_Matrix, Pulp_Fiction, Blade_Runner_2049, The_Truman_Show
+   hybrid  P@5=0.20 R@5=1.00 RR=1.00 nDCG=1.00 Spirited_Away, The_Truman_Show, Arrival, Inception, Interstellar
+
+Середнє за 12 запитами:
+    метод      P@5    R@5    MRR   nDCG
+    words     0.22   0.67   0.57   0.60
+    chars     0.23   0.79   0.70   0.70
+    bm25      0.22   0.67   0.56   0.59
+    vector    0.27   0.96   0.75   0.81
+    hybrid    0.28   1.00   0.88   0.91

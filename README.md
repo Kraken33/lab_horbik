@@ -14,7 +14,8 @@
 - `lab4/` — Лабораторна робота № 4: гібридна база знань (OWL + SWRL без/з `swrlb:` + продукційний рушій `kb_engine.py`, `kb_cinema.py`, тести `test_kb_cinema.py`, звіт `.docx`, шпаргалка).
 - `lab5/` — Лабораторна робота № 5: перевірка й налагодження онтології reasoner-ами (`build_ontology_v5.py`, `defects_experiments.py`, `reason_check.py`, `scale_benchmark.py`, `test_onto_cinema.py`, звіт `.docx`, шпаргалка).
 - `lab6/` — Лабораторна робота № 6: граф знань у Neo4j (`onto_to_neo4j.py`, `check_graph.py`, `queries_cinema.cypher`, `run_queries.py`, `scale_graph.py`, звіт `.docx`, шпаргалка).
-- `docker-compose.yml` — контейнер Neo4j 5 Community для Лаб. 6–8.
+- `lab7/` — Лабораторна робота № 7: семантичний пошук у GraphDB + SPARQL + TF-IDF/BM25/n-грами + векторний (Sentence-BERT) і гібридний пошук RRF (`store.py`, `run_sparql.py`, `add_texts.py`, `search.py`, `queries_cinema.rq`, `gold_cinema.csv`, звіт `.docx`, шпаргалка).
+- `docker-compose.yml` — контейнери Neo4j 5 Community та Ontotext GraphDB 10.8.14 Free для Лаб. 6–8.
 - `ontology/` — послідовні версії онтології OWL (`cinema_v2.owl` → `cinema_v8.owl`).
 
 ## Прогрес виконання
@@ -24,7 +25,7 @@
 - [x] Лабораторна робота № 4 — Гібридна база знань і механізм виведення (SWRL + Python) (`lab4/`, `ontology/cinema_v4.owl`, `ontology/cinema_rules.swrl`)
 - [x] Лабораторна робота № 5 — Перевірка й налагодження онтології reasoner-ами (`lab5/`, `ontology/cinema_v5.owl`)
 - [x] Лабораторна робота № 6 — Граф знань у Neo4j (`lab6/`, `docker-compose.yml`)
-- [ ] Лабораторна робота № 7 — Семантичний пошук (GraphDB + SPARQL + векторний/гібридний пошук)
+- [x] Лабораторна робота № 7 — Семантичний пошук (GraphDB + SPARQL + векторний/гібридний пошук) (`lab7/`, `ontology/cinema_v7.owl`)
 - [ ] Лабораторна робота № 8 — Прототип пошукової/рекомендаційної системи + Wikidata
 
 ## Швидкий запуск
@@ -65,4 +66,15 @@ export NEO4J_URI="neo4j://localhost:7687" NEO4J_USER="neo4j" NEO4J_PASSWORD="cin
 .venv/bin/python lab6/run_queries.py lab6/queries_cinema.cypher
 .venv/bin/python lab6/run_profile_experiment.py
 .venv/bin/python lab6/build_report.py
+
+# Лаб. 7 (GraphDB Free у Docker + SPARQL + семантичний/векторний/гібридний пошук)
+docker compose up -d neo4j graphdb
+.venv/bin/python lab7/add_texts.py ontology/cinema_v5.owl lab7/texts_cinema.csv ontology/cinema_v7.owl ontology/cinema_rules.swrl
+export SPARQL_ENDPOINT="http://localhost:7200/repositories/cinema"
+.venv/bin/python lab7/store.py
+.venv/bin/python lab7/run_sparql.py lab7/queries_cinema.rq
+.venv/bin/python lab7/run_sparql.py lab7/queries_cinema.rq --explicit
+cd lab7 && ../.venv/bin/python search.py search_cinema.json build --vectors
+cd lab7 && ../.venv/bin/python search.py search_cinema.json eval gold_cinema.csv --k 3
+.venv/bin/python lab7/build_report.py
 ```

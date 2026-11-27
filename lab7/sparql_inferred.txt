@@ -1,0 +1,76 @@
+
+--- S1. Шаблон трійок з кількома властивостями: класичні фільми з назвою, студією та роком (рядків: 2)
+    film=The_Godfather | title=Хрещений батько | studio=Paramount Pictures | year=1972
+    film=Pulp_Fiction | title=Кримінальне чтиво | studio=Miramax | year=1994
+
+--- S2. Кількість повнометражних фільмів без шляху (залежить від виведення) (рядків: 1)
+    films=11
+
+--- S3. Кількість одиниць відеоконтенту через шлях rdf:type/rdfs:subClassOf* (не залежить від виведення) (рядків: 1)
+    contents=12
+
+--- S4. КП (CQ6, Лаб. 2): «Які фільми є безкоштовними і мають віковий ценз не вище 12+?» – числовий FILTER (рядків: 4)
+    title=Шоу Трумена | year=1998 | age=12
+    title=Віднесені привидами | year=2001 | age=6
+    title=Інтерстеллар | year=2014 | age=12
+    title=Прибуття | year=2016 | age=12
+
+--- S5. Пошук підрядка в описі rdfs:comment (FILTER CONTAINS + LCASE) (рядків: 2)
+    title=Зелена миля
+    title=Прибуття
+
+--- S6. Перехід через проміжний вузол WatchSession: користувач <- сеанс -> фільм (≈ Cypher Q2) (рядків: 5)
+    user=User_Olena | session=Session_1 | film=Inception
+    user=User_Taras | session=Session_2 | film=Blade_Runner_2049
+    user=User_Taras | session=Session_3 | film=The_Matrix
+    user=User_Maria | session=Session_4 | film=The_Godfather
+    user=User_Ivan | session=Session_5 | film=Parasite
+
+--- S7. Порівняння двох властивостей різних вузлів у межах сеансу (≈ Cypher Q3) (рядків: 1)
+    user=User_Taras | session=Session_2 | film=Blade_Runner_2049 | userAge=16 | ageLimit=18
+
+--- S8. Межа OWL 2 RL (SWRL): клас AgeViolationSession, виведений правилом SWRL (≈ Cypher Q4) (рядків: 0)
+
+--- S9. GROUP BY з COUNT: кількість фільмів у кожному жанрі (≈ Cypher Q5) (рядків: 6)
+    genre=Genre_Drama | filmsCount=10
+    genre=Genre_SciFi | filmsCount=6
+    genre=Genre_Crime | filmsCount=4
+    genre=Genre_Action | filmsCount=3
+    genre=Genre_Thriller | filmsCount=2
+    genre=Genre_Animation | filmsCount=1
+
+--- S10. GROUP BY і HAVING: режисери, які зняли більше одного фільму в каталозі (рядків: 2)
+    director=Christopher_Nolan | name=Крістофер Нолан | filmsCount=3
+    director=Denis_Villeneuve | name=Дені Вільньов | filmsCount=2
+
+--- S11. OPTIONAL: усі користувачі та кількість сеансів із віковим порушенням (≈ Cypher Q6; залежить від виведення) (рядків: 4)
+    user=User_Ivan | violations=0
+    user=User_Maria | violations=0
+    user=User_Olena | violations=0
+    user=User_Taras | violations=1
+
+--- S12. КП (CQ3, Лаб. 2): «Які фільми зняв режисер Christopher_Nolan?» через обернену властивість directed (≈ Cypher Q9) (рядків: 3)
+    film=The_Dark_Knight | title=Темний лицар | year=2008
+    film=Inception | title=Початок | year=2010
+    film=Interstellar | title=Інтерстеллар | year=2014
+
+--- S13. Виведений зв'язок із ланцюжка властивостей accessedContent = hasSession o sessionContent (рядків: 5)
+    user=User_Ivan | film=Parasite
+    user=User_Maria | film=The_Godfather
+    user=User_Olena | film=Inception
+    user=User_Taras | film=Blade_Runner_2049
+    user=User_Taras | film=The_Matrix
+
+--- S14. КП (CQ4, Лаб. 2): «Які фільми належать одночасно до жанру Genre_SciFi і мають настрій Mood_Philosophical?» (≈ Cypher Q10) (рядків: 6)
+    film=Arrival | title=Прибуття
+    film=Blade_Runner_2049 | title=Той, хто біжить по лезу 2049
+    film=Inception | title=Початок
+    film=Interstellar | title=Інтерстеллар
+    film=The_Matrix | title=Матриця
+    film=The_Truman_Show | title=Шоу Трумена
+
+--- S15. FILTER NOT EXISTS: користувачі, які не мали сеансів перегляду контенту з віковим цензом 18+ (рядків: 1)
+    user=User_Olena
+
+--- S16. ASK + КП (CQ8, Лаб. 2) + межа OWL 2 RL: чи є фільм The_Matrix (IMDb 8.7) автоматично TopRatedFilm? (рядків: 1)
+    ask=false

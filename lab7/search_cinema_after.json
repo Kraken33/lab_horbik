@@ -1,0 +1,55 @@
+{
+ "name": "cinema",
+ "namespace": "http://www.hntu.edu.ua/ontologies/cinema.owl#",
+ "doc_class": "VideoContent",
+ "fields": [
+  "directedBy",
+  "hasGenre",
+  "hasTheme",
+  "hasMood",
+  "studio"
+ ],
+ "class_names": {
+  "ClassicFilm": "класичний фільм",
+  "AnimatedFilm": "анімаційний фільм",
+  "PremiumFilm": "преміум-фільм"
+ },
+ "stop_words": [
+  "і",
+  "й",
+  "в",
+  "у",
+  "з",
+  "із",
+  "зі",
+  "та",
+  "а",
+  "але",
+  "про",
+  "на",
+  "до",
+  "від",
+  "для",
+  "через",
+  "серед",
+  "над",
+  "під",
+  "проти",
+  "який",
+  "яка",
+  "яке",
+  "які",
+  "яку",
+  "що",
+  "щоб",
+  "фільм",
+  "фільми",
+  "кіно"
+ ],
+ "filters": {
+  "free_catalog": "FILTER NOT EXISTS { ?s rdf:type/rdfs:subClassOf* ns:PremiumFilm }",
+  "before2000": "?s ns:releaseYear ?y . FILTER(?y < 2000)",
+  "family_12": "?s ns:ageLimit ?a . FILTER(?a <= 12)"
+ },
+ "model": "paraphrase-multilingual-MiniLM-L12-v2"
+}

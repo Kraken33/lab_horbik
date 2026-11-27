@@ -1,0 +1,5 @@
+Оновлено індивідів: 12, створено: 0 
+Нові властивості даних: studio (str), boxOfficeMln (int)
+Збережено: ontology/cinema_v7.owl
+Консистентна; невиконувані класи: немає
+Індивіди без rdfs:label: ['Session_1', 'Session_2', 'Session_3', 'Session_4', 'Session_5']

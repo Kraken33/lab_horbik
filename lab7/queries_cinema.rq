@@ -1,0 +1,154 @@
+# S1. Шаблон трійок з кількома властивостями: класичні фільми з назвою, студією та роком
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT ?film ?title ?studio ?year WHERE {
+  ?film a cinema:ClassicFilm ;
+        rdfs:label ?title ;
+        cinema:studio ?studio ;
+        cinema:releaseYear ?year .
+} ORDER BY ?year
+# очікувано: The_Godfather | Хрещений батько | Paramount Pictures | 1972;
+#            Pulp_Fiction | Кримінальне чтиво | Miramax | 1994
+#---
+# S2. Кількість повнометражних фільмів без шляху (залежить від виведення)
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT (COUNT(DISTINCT ?f) AS ?films) WHERE {
+  ?f a cinema:FeatureFilm .
+}
+# очікувано з виведенням (OWL 2 RL): 11 (ураховано 2 ClassicFilm)
+# очікувано без виведення (явні трійки): 9
+#---
+# S3. Кількість одиниць відеоконтенту через шлях rdf:type/rdfs:subClassOf* (не залежить від виведення)
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT (COUNT(DISTINCT ?f) AS ?contents) WHERE {
+  ?f rdf:type/rdfs:subClassOf* cinema:VideoContent .
+}
+# очікувано: 12 в обох режимах (включає ClassicFilm та AnimatedFilm)
+#---
+# S4. КП (CQ6, Лаб. 2): «Які фільми є безкоштовними і мають віковий ценз не вище 12+?» – числовий FILTER
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT DISTINCT ?title ?year ?age WHERE {
+  ?f rdf:type/rdfs:subClassOf* cinema:VideoContent ;
+     rdfs:label ?title ;
+     cinema:releaseYear ?year ;
+     cinema:ageLimit ?age ;
+     cinema:isPremiumOnly ?prem .
+  FILTER(?prem = false && ?age <= 12)
+} ORDER BY ?year
+# очікувано: Шоу Трумена 1998 12; Віднесені привидами 2001 6; Інтерстеллар 2014 12; Прибуття 2016 12
+#---
+# S5. Пошук підрядка в описі rdfs:comment (FILTER CONTAINS + LCASE)
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT ?title WHERE {
+  ?f rdfs:label ?title ;
+     rdfs:comment ?desc .
+  FILTER(CONTAINS(LCASE(STR(?desc)), "драма"))
+} ORDER BY ?title
+# очікувано: Зелена миля; Прибуття
+#---
+# S6. Перехід через проміжний вузол WatchSession: користувач <- сеанс -> фільм (≈ Cypher Q2)
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT ?user ?session ?film WHERE {
+  ?session cinema:sessionUser ?user ;
+           cinema:sessionContent ?film .
+} ORDER BY ?session
+# очікувано: User_Olena|Session_1|Inception; User_Taras|Session_2|Blade_Runner_2049;
+#            User_Taras|Session_3|The_Matrix; User_Maria|Session_4|The_Godfather; User_Ivan|Session_5|Parasite
+#---
+# S7. Порівняння двох властивостей різних вузлів у межах сеансу (≈ Cypher Q3)
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT ?user ?session ?film ?userAge ?ageLimit WHERE {
+  ?session cinema:sessionUser ?user ;
+           cinema:sessionContent ?film .
+  ?user cinema:userAge ?userAge .
+  ?film cinema:ageLimit ?ageLimit .
+  FILTER(?userAge < ?ageLimit)
+} ORDER BY ?session
+# очікувано: User_Taras | Session_2 | Blade_Runner_2049 | 16 | 18
+#---
+# S8. Межа OWL 2 RL (SWRL): клас AgeViolationSession, виведений правилом SWRL (≈ Cypher Q4)
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT ?session WHERE {
+  ?session a cinema:AgeViolationSession .
+}
+# очікувано: порожньо в обох режимах (GraphDB OWL2-RL не виконує SWRL із swrlb:lessThan; у Neo4j Q4 -> Session_2)
+#---
+# S9. GROUP BY з COUNT: кількість фільмів у кожному жанрі (≈ Cypher Q5)
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT ?genre (COUNT(?f) AS ?filmsCount) WHERE {
+  ?f cinema:hasGenre ?genre .
+} GROUP BY ?genre ORDER BY DESC(?filmsCount) ?genre
+# очікувано: Genre_Drama 10; Genre_SciFi 6; Genre_Crime 4; Genre_Action 3; Genre_Thriller 2; Genre_Animation 1
+#---
+# S10. GROUP BY і HAVING: режисери, які зняли більше одного фільму в каталозі
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT ?director ?name (COUNT(?f) AS ?filmsCount) WHERE {
+  ?f cinema:directedBy ?director .
+  ?director rdfs:label ?name .
+} GROUP BY ?director ?name HAVING (COUNT(?f) > 1) ORDER BY DESC(?filmsCount)
+# очікувано: Christopher_Nolan (Крістофер Нолан) 3; Denis_Villeneuve (Дені Вільньов) 2
+#---
+# S11. OPTIONAL: усі користувачі та кількість сеансів із віковим порушенням (≈ Cypher Q6; залежить від виведення)
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT ?user (COUNT(?session) AS ?violations) WHERE {
+  ?user a cinema:User .
+  OPTIONAL {
+    ?session cinema:sessionUser ?user ;
+             cinema:sessionContent ?film .
+    ?user cinema:userAge ?ua .
+    ?film cinema:ageLimit ?al .
+    FILTER(?ua < ?al)
+  }
+} GROUP BY ?user ORDER BY ?user
+# очікувано з виведенням: User_Ivan 0; User_Maria 0; User_Olena 0; User_Taras 1
+# очікувано без виведення: порожньо (усі 4 користувачі явно належать до підкласів FreeUser, PremiumUser, MinorUser)
+#---
+# S12. КП (CQ3, Лаб. 2): «Які фільми зняв режисер Christopher_Nolan?» через обернену властивість directed (≈ Cypher Q9)
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT ?film ?title ?year WHERE {
+  cinema:Christopher_Nolan cinema:directed ?film .
+  ?film rdfs:label ?title ;
+        cinema:releaseYear ?year .
+} ORDER BY ?year
+# очікувано з виведенням: The_Dark_Knight 2008; Inception 2010; Interstellar 2014
+# очікувано без виведення: порожньо (у файлі утверджено лише directedBy)
+#---
+# S13. Виведений зв'язок із ланцюжка властивостей accessedContent = hasSession o sessionContent
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT ?user ?film WHERE {
+  ?user cinema:accessedContent ?film .
+} ORDER BY ?user ?film
+# очікувано з виведенням: 5 пар (User_Ivan-Parasite, User_Maria-The_Godfather, User_Olena-Inception,
+#   User_Taras-Blade_Runner_2049, User_Taras-The_Matrix)
+# очікувано без виведення: порожньо
+#---
+# S14. КП (CQ4, Лаб. 2): «Які фільми належать одночасно до жанру Genre_SciFi і мають настрій Mood_Philosophical?» (≈ Cypher Q10)
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT ?film ?title WHERE {
+  ?f a cinema:Genre .
+  FILTER(?f = cinema:Genre_SciFi)
+  ?film cinema:hasGenre ?f ;
+        cinema:hasMood cinema:Mood_Philosophical ;
+        rdfs:label ?title .
+} ORDER BY ?film
+# очікувано: Arrival; Blade_Runner_2049; Inception; Interstellar; The_Matrix; The_Truman_Show
+#---
+# S15. FILTER NOT EXISTS: користувачі, які не мали сеансів перегляду контенту з віковим цензом 18+
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+SELECT DISTINCT ?user WHERE {
+  ?user rdf:type/rdfs:subClassOf* cinema:User .
+  FILTER NOT EXISTS {
+    ?session cinema:sessionUser ?user ;
+             cinema:sessionContent ?film .
+    ?film cinema:ageLimit ?age .
+    FILTER(?age >= 18)
+  }
+} ORDER BY ?user
+# очікувано: User_Olena (Inception має 12+, решта користувачів дивилися фільми 18+)
+#---
+# S16. ASK + КП (CQ8, Лаб. 2) + межа OWL 2 RL: чи є фільм The_Matrix (IMDb 8.7) автоматично TopRatedFilm?
+PREFIX cinema: <http://www.hntu.edu.ua/ontologies/cinema.owl#>
+ASK {
+  cinema:The_Matrix a cinema:TopRatedFilm .
+}
+# очікувано: false в обох режимах GraphDB OWL2-RL (обмеження xsd:decimal[>= 8.5] поза профілем OWL 2 RL;
+# у HermiT та Pellet дає true)
